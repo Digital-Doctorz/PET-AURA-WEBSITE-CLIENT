@@ -188,8 +188,8 @@ export function HoverFooter() {
     },
     {
       icon: <Phone size={16} className="text-[#FF6B6B]" />,
-      text: "+1 (800) COPET-CARE",
-      href: "tel:+18002673822",
+      text: "+919-9555-9555-95",
+      href: "tel:+9199555955595",
     },
     {
       icon: <MapPin size={16} className="text-[#FF6B6B]" />,
@@ -334,9 +334,14 @@ export function HoverFooter() {
             </div>
 
             {/* Copyright */}
-            <p className="text-white/30 font-semibold tracking-tight text-xs text-center sm:text-right">
-              &copy; {new Date().getFullYear()} COPET. Purely Natural. Purely Animal.
-            </p>
+            <div className="flex flex-col items-center sm:items-end gap-1.5">
+              <p className="text-white/30 font-semibold tracking-tight text-xs text-center sm:text-right">
+                &copy; {new Date().getFullYear()} COPET. Purely Natural. Purely Animal.
+              </p>
+              <p className="text-white/20 font-bold tracking-widest text-[9px] uppercase text-center sm:text-right">
+                designed by Digital Doctors.
+              </p>
+            </div>
           </div>
         </div>
       </div>
