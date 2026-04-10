@@ -334,7 +334,7 @@ section {
 
   .hero-content {
     position: absolute;
-    top: 170px !important;  /* Shift text far enough down to clear floating nav entirely */
+    top: 100px !important;  /* Shifted text upwards safely away from the dog's face */
     left: 50%;
     transform: translateX(-50%) translateY(0);
     width: 90%;
