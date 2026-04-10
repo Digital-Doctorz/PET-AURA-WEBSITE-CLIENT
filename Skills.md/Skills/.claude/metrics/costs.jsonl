@@ -1,0 +1,8 @@
+{"timestamp":"2026-03-20T05:36:47.075Z","session_id":"default","model":"claude-sonnet-4-20250514","input_tokens":100,"output_tokens":50,"estimated_cost_usd":0.00105}
+{"timestamp":"2026-03-20T05:36:47.128Z","session_id":"default","model":"claude-sonnet-4-20250514","input_tokens":1000,"output_tokens":500,"estimated_cost_usd":0.0105}
+{"timestamp":"2026-03-20T05:36:47.178Z","session_id":"default","model":"unknown","input_tokens":0,"output_tokens":0,"estimated_cost_usd":0}
+{"timestamp":"2026-03-20T05:36:47.276Z","session_id":"default","model":"claude-sonnet-4-20250514","input_tokens":0,"output_tokens":0,"estimated_cost_usd":0}
+{"timestamp":"2026-03-20T05:38:16.033Z","session_id":"default","model":"claude-sonnet-4-20250514","input_tokens":100,"output_tokens":50,"estimated_cost_usd":0.00105}
+{"timestamp":"2026-03-20T05:38:16.080Z","session_id":"default","model":"claude-sonnet-4-20250514","input_tokens":1000,"output_tokens":500,"estimated_cost_usd":0.0105}
+{"timestamp":"2026-03-20T05:38:16.130Z","session_id":"default","model":"unknown","input_tokens":0,"output_tokens":0,"estimated_cost_usd":0}
+{"timestamp":"2026-03-20T05:38:16.229Z","session_id":"default","model":"claude-sonnet-4-20250514","input_tokens":0,"output_tokens":0,"estimated_cost_usd":0}

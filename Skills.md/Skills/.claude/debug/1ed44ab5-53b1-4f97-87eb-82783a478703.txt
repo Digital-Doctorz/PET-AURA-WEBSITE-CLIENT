@@ -1,0 +1,309 @@
+2026-03-20T05:37:33.830Z [DEBUG] [init] configureGlobalMTLS starting
+2026-03-20T05:37:33.830Z [DEBUG] [init] configureGlobalMTLS complete
+2026-03-20T05:37:33.830Z [DEBUG] [init] configureGlobalAgents starting
+2026-03-20T05:37:33.830Z [DEBUG] [init] configureGlobalAgents complete
+2026-03-20T05:37:33.858Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-03-20T05:37:33.864Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-03-20T05:37:33.874Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-03-20T05:37:33.875Z [DEBUG] [claudeai-mcp] Checking gate (cached)...
+2026-03-20T05:37:33.875Z [DEBUG] [claudeai-mcp] Gate returned: true
+2026-03-20T05:37:33.875Z [DEBUG] [claudeai-mcp] No access token
+2026-03-20T05:37:33.890Z [DEBUG] Git remote URL: https://github.com/affaan-m/everything-claude-code.git
+2026-03-20T05:37:33.891Z [DEBUG] Parsed repository: affaan-m/everything-claude-code from https://github.com/affaan-m/everything-claude-code.git
+2026-03-20T05:37:33.891Z [DEBUG] Parsed repository: affaan-m/everything-claude-code from URL: https://github.com/affaan-m/everything-claude-code.git
+2026-03-20T05:37:33.891Z [DEBUG] [ToolSearch:optimistic] mode=tst-auto, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-03-20T05:37:33.893Z [DEBUG] [STARTUP] Running setup()...
+2026-03-20T05:37:33.896Z [DEBUG] Loading skills from: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\trade\.claude\skills, project=[E:\work 2026\Antigravity builds\Everthing Claud Code- Install this in all project\everything-claude-code\.claude\skills]
+2026-03-20T05:37:33.901Z [WARN] Failed to parse YAML frontmatter in C:\Users\trade\.claude\skills\laravel-verification\SKILL.md: YAML Parse error: Unexpected token
+2026-03-20T05:37:33.903Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at FJ0 (B:/~BUN/root/claude.exe:176:1234)
+    at pAH (B:/~BUN/root/claude.exe:176:2112)
+    at Sf (B:/~BUN/root/claude.exe:176:2039)
+    at Nef (B:/~BUN/root/claude.exe:6191:5361)
+2026-03-20T05:37:33.903Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at MD (B:/~BUN/root/claude.exe:175:286486)
+    at en (B:/~BUN/root/claude.exe:176:2322)
+    at hV (B:/~BUN/root/claude.exe:6154:2374)
+    at <anonymous> (B:/~BUN/root/claude.exe:6167:7917)
+2026-03-20T05:37:33.903Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at aZA (B:/~BUN/root/claude.exe:2184:20591)
+    at b8f (B:/~BUN/root/claude.exe:2184:21496)
+    at <anonymous> (B:/~BUN/root/claude.exe:11435:510)
+    at <anonymous> (B:/~BUN/root/claude.exe:6183:1974)
+    at forEach (native:1:11)
+2026-03-20T05:37:33.903Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at MD (B:/~BUN/root/claude.exe:175:286486)
+    at YzH (B:/~BUN/root/claude.exe:316:1160)
+    at M9$ (B:/~BUN/root/claude.exe:316:1655)
+    at qtf (B:/~BUN/root/claude.exe:5835:18670)
+2026-03-20T05:37:33.903Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at MD (B:/~BUN/root/claude.exe:175:286486)
+    at ZzH (B:/~BUN/root/claude.exe:316:1765)
+    at M9$ (B:/~BUN/root/claude.exe:316:1727)
+    at qtf (B:/~BUN/root/claude.exe:5835:18670)
+2026-03-20T05:37:33.903Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at FJ0 (B:/~BUN/root/claude.exe:176:1234)
+    at pAH (B:/~BUN/root/claude.exe:176:2112)
+    at Sf (B:/~BUN/root/claude.exe:176:2039)
+    at ZR (B:/~BUN/root/claude.exe:809:5377)
+2026-03-20T05:37:33.903Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at MD (B:/~BUN/root/claude.exe:175:286486)
+    at T8A (B:/~BUN/root/claude.exe:800:54079)
+    at J8A (B:/~BUN/root/claude.exe:800:54572)
+    at UqE (B:/~BUN/root/claude.exe:11052:4345)
+    at async <anonymous> (B:/~BUN/root/claude.exe:11460:2312)
+2026-03-20T05:37:33.903Z [DEBUG] Error log sink initialized
+2026-03-20T05:37:33.906Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-03-20T05:37:33.906Z [DEBUG] Total plugin skills loaded: 0
+2026-03-20T05:37:33.906Z [DEBUG] Total plugin commands loaded: 0
+2026-03-20T05:37:33.908Z [DEBUG] [STARTUP] setup() completed in 15ms
+2026-03-20T05:37:33.908Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-03-20T05:37:33.909Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-03-20T05:37:33.958Z [DEBUG] Total plugin agents loaded: 0
+2026-03-20T05:37:33.965Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985053965
+2026-03-20T05:37:33.965Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:33.968Z [DEBUG] Temp file written successfully, size: 4607 bytes
+2026-03-20T05:37:33.968Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:33.968Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985053965 to C:\Users\trade\.claude.json
+2026-03-20T05:37:33.968Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:33.978Z [DEBUG] Loaded 116 unique skills (116 unconditional, 0 conditional, managed: 0, user: 58, project: 1, additional: 0, legacy commands: 57)
+2026-03-20T05:37:33.979Z [DEBUG] getSkills returning: 116 skill dir commands, 0 plugin skills, 3 bundled skills
+2026-03-20T05:37:33.980Z [DEBUG] [STARTUP] Commands and agents loaded in 72ms
+2026-03-20T05:37:33.980Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-03-20T05:37:33.980Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-03-20T05:37:33.980Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-03-20T05:37:33.982Z [DEBUG] Total LSP servers loaded: 0
+2026-03-20T05:37:33.982Z [DEBUG] [STARTUP] MCP configs loaded in 118ms
+2026-03-20T05:37:33.982Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-03-20T05:37:33.982Z [DEBUG] LSP manager initialized with 0 servers
+2026-03-20T05:37:33.982Z [DEBUG] LSP server manager initialized successfully
+2026-03-20T05:37:33.983Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-03-20T05:37:34.033Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at MD (B:/~BUN/root/claude.exe:175:286486)
+    at qhE (B:/~BUN/root/claude.exe:11430:259)
+    at <anonymous> (B:/~BUN/root/claude.exe:11464:3111)
+    at processTicksAndRejections (native:7:39)
+2026-03-20T05:37:34.173Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-03-20T05:37:34.173Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-03-20T05:37:34.174Z [DEBUG] [3P telemetry] Waiting for remote managed settings before telemetry init
+2026-03-20T05:37:34.174Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-03-20T05:37:34.202Z [DEBUG] Watching for changes in setting files C:\Users\trade\.claude\settings.json...
+2026-03-20T05:37:34.204Z [DEBUG] Plugin autoupdate: skipped (auto-updater disabled)
+2026-03-20T05:37:34.207Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at MD (B:/~BUN/root/claude.exe:175:286486)
+    at Ug (B:/~BUN/root/claude.exe:800:54195)
+    at q7 (B:/~BUN/root/claude.exe:3187:4961)
+    at zOE (B:/~BUN/root/claude.exe:11182:2199)
+2026-03-20T05:37:34.208Z [ERROR] Error: Error: ENOENT: no such file or directory, open 'C:\Users\trade\.claude\remote-settings.json'
+    at openSync (unknown)
+    at readSync (B:/~BUN/root/claude.exe:12:1441)
+    at JP (B:/~BUN/root/claude.exe:6150:113)
+    at bX (B:/~BUN/root/claude.exe:6152:226)
+    at iLA (B:/~BUN/root/claude.exe:175:283930)
+    at DE$ (B:/~BUN/root/claude.exe:175:284093)
+    at MD (B:/~BUN/root/claude.exe:175:286486)
+    at Ug (B:/~BUN/root/claude.exe:800:54195)
+    at a_E (B:/~BUN/root/claude.exe:3173:7780)
+    at FhA (B:/~BUN/root/claude.exe:3173:8181)
+    at async zOE (B:/~BUN/root/claude.exe:11182:2199)
+    at async YOE (B:/~BUN/root/claude.exe:11165:848)
+2026-03-20T05:37:34.208Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-03-20T05:37:34.208Z [DEBUG] Found 0 hook matchers in settings
+2026-03-20T05:37:34.208Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-03-20T05:37:34.208Z [DEBUG] [FileIndex] getProjectFiles called, respectGitignore=true
+2026-03-20T05:37:34.208Z [DEBUG] [FileIndex] getFilesUsingGit called
+2026-03-20T05:37:34.297Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054297
+2026-03-20T05:37:34.297Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.299Z [DEBUG] Temp file written successfully, size: 4607 bytes
+2026-03-20T05:37:34.299Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.299Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054297 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.300Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.304Z [DEBUG] Total plugin output styles loaded: 0
+2026-03-20T05:37:34.308Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054308
+2026-03-20T05:37:34.308Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.309Z [DEBUG] Temp file written successfully, size: 4659 bytes
+2026-03-20T05:37:34.309Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.309Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054308 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.310Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.312Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054312
+2026-03-20T05:37:34.312Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.314Z [DEBUG] Temp file written successfully, size: 4704 bytes
+2026-03-20T05:37:34.315Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.315Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054312 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.315Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.319Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054319
+2026-03-20T05:37:34.319Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.321Z [DEBUG] Temp file written successfully, size: 4728 bytes
+2026-03-20T05:37:34.321Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.321Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054319 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.322Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.324Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054324
+2026-03-20T05:37:34.324Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.326Z [DEBUG] Temp file written successfully, size: 4729 bytes
+2026-03-20T05:37:34.326Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.326Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054324 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.326Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.328Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054328
+2026-03-20T05:37:34.329Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.331Z [DEBUG] Temp file written successfully, size: 4761 bytes
+2026-03-20T05:37:34.331Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.331Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054328 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.335Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.337Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054337
+2026-03-20T05:37:34.337Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.340Z [DEBUG] Temp file written successfully, size: 4805 bytes
+2026-03-20T05:37:34.340Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.340Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054337 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.340Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.342Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054342
+2026-03-20T05:37:34.342Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.345Z [DEBUG] Temp file written successfully, size: 4840 bytes
+2026-03-20T05:37:34.345Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.345Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054342 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.345Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.348Z [DEBUG] Watching for changes in skill/command directories: C:\Users\trade\.claude\skills, C:\Users\trade\.claude\commands, E:\work 2026\Antigravity builds\Everthing Claud Code- Install this in all project\everything-claude-code\.claude\skills...
+2026-03-20T05:37:34.359Z [DEBUG] Policy limits: Fetched successfully
+2026-03-20T05:37:34.359Z [DEBUG] Writing to temp file: C:\Users\trade\.claude\policy-limits.json.tmp.19708.1773985054359
+2026-03-20T05:37:34.359Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.362Z [DEBUG] Temp file written successfully, size: 86 bytes
+2026-03-20T05:37:34.362Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.362Z [DEBUG] Renaming C:\Users\trade\.claude\policy-limits.json.tmp.19708.1773985054359 to C:\Users\trade\.claude\policy-limits.json
+2026-03-20T05:37:34.362Z [DEBUG] File C:\Users\trade\.claude\policy-limits.json written atomically
+2026-03-20T05:37:34.362Z [DEBUG] Policy limits: Saved to C:\Users\trade\.claude\policy-limits.json
+2026-03-20T05:37:34.362Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-03-20T05:37:34.425Z [DEBUG] Org fast mode: enabled
+2026-03-20T05:37:34.493Z [DEBUG] Remote settings: No settings found (404)
+2026-03-20T05:37:34.493Z [DEBUG] Programmatic settings change notification for policySettings
+2026-03-20T05:37:34.495Z [DEBUG] Plugin hooks: skipping reload, enabledPlugins unchanged
+2026-03-20T05:37:34.496Z [DEBUG] Settings changed from policySettings, updating app state
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all allow rules for destination 'userSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all deny rules for destination 'userSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all ask rules for destination 'userSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all allow rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all deny rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all ask rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all allow rules for destination 'localSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all deny rules for destination 'localSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] Replacing all ask rules for destination 'localSettings' with 0 rule(s): []
+2026-03-20T05:37:34.506Z [DEBUG] [3P telemetry] Remote managed settings loaded, initializing telemetry
+2026-03-20T05:37:34.525Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-03-20T05:37:34.525Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-03-20T05:37:34.531Z [DEBUG] installPluginsForHeadless: starting
+2026-03-20T05:37:34.531Z [DEBUG] Found 0 installed plugins (V2 format)
+2026-03-20T05:37:34.543Z [DEBUG] installPluginsForHeadless: no missing plugins or marketplaces configured
+2026-03-20T05:37:34.595Z [DEBUG] [FileIndex] git ls-files (tracked) took 386ms
+2026-03-20T05:37:34.596Z [DEBUG] [FileIndex] git ls-files: 1206 tracked files in 388ms
+2026-03-20T05:37:34.696Z [DEBUG] [FileIndex] using git ls-files result (1206 files)
+2026-03-20T05:37:34.701Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054701
+2026-03-20T05:37:34.702Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.704Z [DEBUG] Temp file written successfully, size: 4840 bytes
+2026-03-20T05:37:34.704Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.704Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054701 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.705Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.706Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-20T05:37:34.707Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-20T05:37:34.707Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-20T05:37:34.707Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-20T05:37:34.707Z [DEBUG] Sending 115 skills via attachment (initial, 115 total sent)
+2026-03-20T05:37:34.709Z [WARN] [3P telemetry] Event dropped (no event logger initialized): user_prompt
+2026-03-20T05:37:34.710Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-03-20T05:37:34.710Z [DEBUG] Found 0 hook matchers in settings
+2026-03-20T05:37:34.710Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-20T05:37:34.719Z [DEBUG] autocompact: tokens=3303 threshold=167000 effectiveWindow=180000
+2026-03-20T05:37:34.720Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-20T05:37:34.754Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985054754
+2026-03-20T05:37:34.754Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:34.757Z [DEBUG] Temp file written successfully, size: 4840 bytes
+2026-03-20T05:37:34.757Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:34.757Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985054754 to C:\Users\trade\.claude.json
+2026-03-20T05:37:34.758Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:34.760Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.47.b96; cc_entrypoint=sdk-cli; cch=00000;
+2026-03-20T05:37:34.760Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-03-20T05:37:34.761Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-20T05:37:34.761Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-20T05:37:34.761Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-03-20T05:37:34.761Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-20T05:37:34.762Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-03-20T05:37:34.785Z [DEBUG] [FileIndex] background untracked fetch: 0 files
+2026-03-20T05:37:34.785Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\trade\.local\bin\claude.exe)
+2026-03-20T05:37:34.807Z [WARN] Failed to parse YAML frontmatter in C:\Users\trade\.claude\skills\laravel-verification\SKILL.md: YAML Parse error: Unexpected token
+2026-03-20T05:37:35.373Z [DEBUG] [FileIndex] cache refresh completed in 1165ms (rust index)
+2026-03-20T05:37:35.385Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.19708.1773985055385
+2026-03-20T05:37:35.385Z [DEBUG] Preserving file permissions: 100666
+2026-03-20T05:37:35.388Z [DEBUG] Temp file written successfully, size: 4882 bytes
+2026-03-20T05:37:35.388Z [DEBUG] Applied original permissions to temp file
+2026-03-20T05:37:35.388Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.19708.1773985055385 to C:\Users\trade\.claude.json
+2026-03-20T05:37:35.388Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-20T05:37:35.389Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-20T05:37:35.389Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-20T05:37:35.389Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-20T05:37:36.723Z [DEBUG] Stream started - received first chunk
+2026-03-20T05:37:38.990Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-03-20T05:37:38.990Z [DEBUG] Found 0 hook matchers in settings
+2026-03-20T05:37:38.990Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-20T05:37:38.991Z [DEBUG] Getting matching hook commands for SessionEnd with query: other
+2026-03-20T05:37:38.991Z [DEBUG] Found 0 hook matchers in settings
+2026-03-20T05:37:38.991Z [DEBUG] Matched 0 unique hooks for query "other" (0 before deduplication)
+2026-03-20T05:37:38.999Z [DEBUG] LSP server manager shut down successfully
+2026-03-20T05:37:39.289Z [DEBUG] Metrics opt-out API response: enabled=true, vcsLinking=undefined
+2026-03-20T05:37:39.606Z [DEBUG] BigQuery metrics exported successfully
+2026-03-20T05:37:39.606Z [DEBUG] BigQuery API Response: {
+  "accepted_count": 6,
+  "rejected_count": 0
+}
+2026-03-20T05:37:39.607Z [DEBUG] BigQuery metrics exporter flush complete
+2026-03-20T05:37:39.607Z [DEBUG] BigQuery metrics exporter flush complete
+2026-03-20T05:37:39.607Z [DEBUG] BigQuery metrics exporter shutdown complete

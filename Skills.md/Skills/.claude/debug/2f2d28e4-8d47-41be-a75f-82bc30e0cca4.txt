@@ -1,0 +1,1781 @@
+2026-03-05T15:06:42.003Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.005Z [DEBUG] MDM settings load completed in 14ms
+2026-03-05T15:06:42.033Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.033Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.035Z [DEBUG] [init] configureGlobalMTLS starting
+2026-03-05T15:06:42.035Z [DEBUG] [init] configureGlobalMTLS complete
+2026-03-05T15:06:42.035Z [DEBUG] [init] configureGlobalAgents starting
+2026-03-05T15:06:42.035Z [DEBUG] [init] configureGlobalAgents complete
+2026-03-05T15:06:42.097Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-03-05T15:06:42.107Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.118Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.121Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.121Z [DEBUG] Applying permission update: Adding 1 allow rule(s) to destination 'localSettings': ["WebSearch"]
+2026-03-05T15:06:42.125Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-03-05T15:06:42.139Z [DEBUG] [ToolSearch:optimistic] mode=tst-auto, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-03-05T15:06:42.142Z [DEBUG] [STARTUP] Running setup()...
+2026-03-05T15:06:42.290Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.294Z [DEBUG] Loading skills from: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\trade\.claude\skills, project=[]
+2026-03-05T15:06:42.316Z [DEBUG] Error log sink initialized
+2026-03-05T15:06:42.363Z [DEBUG] [STARTUP] setup() completed in 221ms
+2026-03-05T15:06:42.363Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-03-05T15:06:42.366Z [DEBUG] Git remote URL: null
+2026-03-05T15:06:42.366Z [DEBUG] No git remote URL found
+2026-03-05T15:06:42.540Z [DEBUG] Loaded 12 unique skills (12 unconditional, 0 conditional, managed: 0, user: 12, project: 0, additional: 0, legacy commands: 0)
+2026-03-05T15:06:42.547Z [DEBUG] [Claude in Chrome] Found chrome profiles: Default, Profile 1, Profile 2, Profile 4, Profile 5, Profile 6, Profile 7
+2026-03-05T15:06:42.590Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\trade\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2026-03-05T15:06:42.593Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-03-05T15:06:42.593Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-03-05T15:06:42.593Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-03-05T15:06:42.593Z [DEBUG] Total plugin skills loaded: 0
+2026-03-05T15:06:42.593Z [DEBUG] Total plugin commands loaded: 0
+2026-03-05T15:06:42.593Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-03-05T15:06:42.593Z [DEBUG] getSkills returning: 12 skill dir commands, 0 plugin skills, 3 bundled skills
+2026-03-05T15:06:42.596Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.600Z [DEBUG] Total plugin agents loaded: 0
+2026-03-05T15:06:42.601Z [DEBUG] [STARTUP] Commands and agents loaded in 238ms
+2026-03-05T15:06:42.608Z [DEBUG] [STARTUP] Running showSetupScreens()...
+2026-03-05T15:06:42.613Z [DEBUG] [3P telemetry] Waiting for remote managed settings before telemetry init
+2026-03-05T15:06:42.613Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2026-03-05T15:06:42.613Z [DEBUG] [STARTUP] showSetupScreens() completed in 5ms
+2026-03-05T15:06:42.613Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-03-05T15:06:42.613Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-03-05T15:06:42.613Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-03-05T15:06:42.615Z [DEBUG] Total LSP servers loaded: 0
+2026-03-05T15:06:42.616Z [DEBUG] [STARTUP] MCP configs loaded in 491ms
+2026-03-05T15:06:42.616Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.620Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.620Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-03-05T15:06:42.620Z [DEBUG] LSP manager initialized with 0 servers
+2026-03-05T15:06:42.621Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.622Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T15:06:42.622Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-03-05T15:06:42.622Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:06:42.622Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-03-05T15:06:42.622Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-03-05T15:06:42.622Z [DEBUG] LSP server manager initialized successfully
+2026-03-05T15:06:42.622Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-03-05T15:06:42.624Z [DEBUG] [Reconnection] computeInitialTeamContext: No teammate context set (not a teammate)
+2026-03-05T15:06:42.630Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723202630
+2026-03-05T15:06:42.631Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:06:42.631Z [DEBUG] Temp file written successfully, size: 4208 bytes
+2026-03-05T15:06:42.632Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:06:42.632Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723202630 to C:\Users\trade\.claude.json
+2026-03-05T15:06:42.632Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:06:42.668Z [DEBUG] [keybindings] KeybindingSetup initialized with 102 bindings, 0 warnings
+2026-03-05T15:06:42.735Z [DEBUG] [REPL:mount] REPL mounted, disabled=false
+2026-03-05T15:06:42.740Z [DEBUG] Official marketplace auto-install skipped: already_attempted
+2026-03-05T15:06:42.741Z [DEBUG] performStartupChecks called
+2026-03-05T15:06:42.741Z [DEBUG] Starting background plugin installations
+2026-03-05T15:06:42.741Z [DEBUG] performBackgroundPluginInstallations called
+2026-03-05T15:06:42.747Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:06:42.747Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:06:42.747Z [DEBUG] No CLAUDE.md/rules files found
+2026-03-05T15:06:42.749Z [DEBUG] Watching for changes in setting files C:\Users\trade\.claude\settings.json, E:\work 2026\Antigravity builds\claud code\.claude\settings.json, E:\work 2026\Antigravity builds\claud code\.claude\settings.local.json...
+2026-03-05T15:06:42.765Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:06:42.777Z [DEBUG] [claudeai-mcp] Checking gate (cached)...
+2026-03-05T15:06:42.777Z [DEBUG] [claudeai-mcp] Gate returned: true
+2026-03-05T15:06:42.777Z [DEBUG] [claudeai-mcp] No access token
+2026-03-05T15:06:42.777Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:06:42.801Z [DEBUG] [keybindings] Watching for changes to C:\Users\trade\.claude\keybindings.json
+2026-03-05T15:06:42.945Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2026-03-05T15:06:42.949Z [DEBUG] Watching for changes in skill/command directories: C:\Users\trade\.claude\skills...
+2026-03-05T15:06:42.954Z [DEBUG] [Claude in Chrome] Found edge profiles: Default
+2026-03-05T15:06:42.954Z [DEBUG] Fetching plugin security messages from https://raw.githubusercontent.com/anthropics/claude-plugins-official/refs/heads/security/security.json
+2026-03-05T15:06:42.960Z [DEBUG] [Claude in Chrome] Extension not found in any browser
+2026-03-05T15:06:43.133Z [DEBUG] Security messages saved successfully
+2026-03-05T15:06:43.156Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2026-03-05T15:06:43.459Z [DEBUG] Remote settings: No settings found (404)
+2026-03-05T15:06:43.460Z [DEBUG] Policy limits: Fetched successfully
+2026-03-05T15:06:43.461Z [DEBUG] Writing to temp file: C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772723203461
+2026-03-05T15:06:43.461Z [DEBUG] Setting permissions for new file: 600
+2026-03-05T15:06:43.462Z [DEBUG] Temp file written successfully, size: 86 bytes
+2026-03-05T15:06:43.462Z [DEBUG] Renaming C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772723203461 to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T15:06:43.462Z [DEBUG] File C:\Users\trade\.claude\policy-limits.json written atomically
+2026-03-05T15:06:43.462Z [DEBUG] Policy limits: Saved to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T15:06:43.462Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-03-05T15:06:43.463Z [DEBUG] Programmatic settings change notification for policySettings
+2026-03-05T15:06:43.465Z [DEBUG] Plugin hooks: skipping reload, enabledPlugins unchanged
+2026-03-05T15:06:43.472Z [DEBUG] Settings changed from policySettings, updating app state
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all allow rules for destination 'userSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all deny rules for destination 'userSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all ask rules for destination 'userSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all allow rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all deny rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all ask rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all allow rules for destination 'localSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all deny rules for destination 'localSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all ask rules for destination 'localSettings' with 0 rule(s): []
+2026-03-05T15:06:43.475Z [DEBUG] Replacing all allow rules for destination 'localSettings' with 1 rule(s): ["WebSearch"]
+2026-03-05T15:06:43.476Z [DEBUG] [3P telemetry] Remote managed settings loaded, initializing telemetry
+2026-03-05T15:06:43.499Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-03-05T15:06:43.499Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-03-05T15:06:43.537Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723203537
+2026-03-05T15:06:43.537Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:06:43.539Z [DEBUG] Temp file written successfully, size: 4209 bytes
+2026-03-05T15:06:43.539Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:06:43.539Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723203537 to C:\Users\trade\.claude.json
+2026-03-05T15:06:43.540Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:06:43.542Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723203542
+2026-03-05T15:06:43.542Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:06:43.542Z [DEBUG] Temp file written successfully, size: 4242 bytes
+2026-03-05T15:06:43.542Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:06:43.542Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723203542 to C:\Users\trade\.claude.json
+2026-03-05T15:06:43.542Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:06:43.545Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723203545
+2026-03-05T15:06:43.545Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:06:43.545Z [DEBUG] Temp file written successfully, size: 4243 bytes
+2026-03-05T15:06:43.545Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:06:43.545Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723203545 to C:\Users\trade\.claude.json
+2026-03-05T15:06:43.546Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:06:43.552Z [DEBUG] Org fast mode: enabled
+2026-03-05T15:06:45.121Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2026-03-05T15:06:45.121Z [DEBUG] AutoUpdater: Using global update method
+2026-03-05T15:06:48.607Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723208607
+2026-03-05T15:06:48.607Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:06:48.607Z [DEBUG] Temp file written successfully, size: 4243 bytes
+2026-03-05T15:06:48.608Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:06:48.608Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723208607 to C:\Users\trade\.claude.json
+2026-03-05T15:06:48.608Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:07:13.229Z [DEBUG] High write ratio: blit=510, write=886 (63.5% writes), screen=18x156
+2026-03-05T15:07:54.748Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:07:54.749Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:07:54.749Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:07:54.749Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:07:54.750Z [DEBUG] Sending 14 skills via attachment (initial, 14 total sent)
+2026-03-05T15:07:54.752Z [WARN] [3P telemetry] Event dropped (no event logger initialized): user_prompt
+2026-03-05T15:07:54.754Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-03-05T15:07:54.754Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:07:54.754Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:07:54.756Z [DEBUG] FileHistory: Added snapshot for c317f19f-2535-4c4b-b113-1d30282dcbb2, tracking 0 files
+2026-03-05T15:07:54.757Z [DEBUG] [useDeferredValue] Messages deferred by 2 (0→2)
+2026-03-05T15:07:54.782Z [DEBUG] Plugin autoupdate: skipped (auto-updater disabled)
+2026-03-05T15:07:54.811Z [DEBUG] Total plugin output styles loaded: 0
+2026-03-05T15:07:54.835Z [DEBUG] High write ratio: blit=0, write=1107 (100.0% writes), screen=22x156
+2026-03-05T15:07:54.860Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723274860
+2026-03-05T15:07:54.860Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:07:54.861Z [DEBUG] Temp file written successfully, size: 4243 bytes
+2026-03-05T15:07:54.861Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:07:54.861Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723274860 to C:\Users\trade\.claude.json
+2026-03-05T15:07:54.862Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:07:54.865Z [DEBUG] autocompact: tokens=1148 threshold=167000 effectiveWindow=180000
+2026-03-05T15:07:54.868Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:07:54.878Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:07:54.878Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:07:54.878Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:07:54.879Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:07:56.278Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:07:57.870Z [DEBUG] [useDeferredValue] Messages deferred by 1 (2→3)
+2026-03-05T15:07:59.608Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:07:59.608Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:07:59.608Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:07:59.609Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:07:59.614Z [DEBUG] [useDeferredValue] Messages deferred by 1 (3→4)
+2026-03-05T15:07:59.620Z [DEBUG] High write ratio: blit=0, write=1123 (100.0% writes), screen=22x156
+2026-03-05T15:07:59.626Z [DEBUG] Read tool error (13ms): File does not exist. Note: your current working directory is E:\work 2026\Antigravity builds\claud code.
+2026-03-05T15:07:59.644Z [ERROR] Error: Error: File does not exist. Note: your current working directory is E:\work 2026\Antigravity builds\claud code.
+    at Object.call (file:///C:/Users/trade/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:1872:6270)
+    at async IrY (file:///C:/Users/trade/AppData/Roaming/npm/node_modules/@anthropic-ai/claude-code/cli.js:3586:15023)
+2026-03-05T15:07:59.646Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Read
+2026-03-05T15:07:59.646Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:07:59.646Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:08:00.333Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.341Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.344Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.347Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.351Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.355Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.360Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.362Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.364Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.368Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.369Z [DEBUG] [useDeferredValue] Messages deferred by 1 (4→5)
+2026-03-05T15:08:00.377Z [DEBUG] [useDeferredValue] Messages deferred by 3 (4→7)
+2026-03-05T15:08:00.379Z [DEBUG] [useDeferredValue] Messages deferred by 3 (4→7)
+2026-03-05T15:08:00.386Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:08:00.386Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:08:00.386Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:08:00.386Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:08:00.387Z [DEBUG] autocompact: tokens=21559 threshold=167000 effectiveWindow=180000
+2026-03-05T15:08:00.387Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:08:00.390Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:00.390Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:00.390Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:00.391Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:00.394Z [DEBUG] [useDeferredValue] Messages deferred by 3 (4→7)
+2026-03-05T15:08:00.398Z [DEBUG] High write ratio: blit=0, write=1162 (100.0% writes), screen=24x156
+2026-03-05T15:08:01.536Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:02.661Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:08:02.661Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:08:02.661Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:02.661Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:02.674Z [DEBUG] [useDeferredValue] Messages deferred by 1 (7→8)
+2026-03-05T15:08:02.682Z [DEBUG] High write ratio: blit=0, write=1215 (100.0% writes), screen=25x156
+2026-03-05T15:08:02.753Z [DEBUG] tree-sitter: loaded from disk
+2026-03-05T15:08:02.771Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "ollama list"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:08:02.771Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:08:02.772Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:08:02.772Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:02.772Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:02.790Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723282790
+2026-03-05T15:08:02.790Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:08:02.790Z [DEBUG] Temp file written successfully, size: 4283 bytes
+2026-03-05T15:08:02.790Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:08:02.790Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723282790 to C:\Users\trade\.claude.json
+2026-03-05T15:08:02.791Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:08:02.793Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723282792
+2026-03-05T15:08:02.793Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:08:02.793Z [DEBUG] Temp file written successfully, size: 4331 bytes
+2026-03-05T15:08:02.793Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:08:02.793Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723282792 to C:\Users\trade\.claude.json
+2026-03-05T15:08:02.793Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:08:08.791Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-03-05T15:08:08.791Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:08.791Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-03-05T15:08:16.087Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:08:16.198Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2026-03-05T15:08:16.198Z [DEBUG] Looking for shell config file: C:\Users\trade\.bashrc
+2026-03-05T15:08:16.199Z [DEBUG] Shell config file not found: C:\Users\trade\.bashrc, creating snapshot with Claude Code defaults only
+2026-03-05T15:08:16.199Z [DEBUG] Snapshots directory: C:\Users\trade\.claude\shell-snapshots
+2026-03-05T15:08:16.246Z [DEBUG] Creating snapshot at: C:\Users\trade\.claude\shell-snapshots\snapshot-bash-1772723296199-tkurjk.sh
+2026-03-05T15:08:16.246Z [DEBUG] Execution timeout: 10000ms
+2026-03-05T15:08:18.306Z [DEBUG] Shell snapshot created successfully (368 bytes)
+2026-03-05T15:08:18.308Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:08:18.308Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:08:19.916Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:08:19.917Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:19.918Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:19.918Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:19.919Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:08:19.919Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:08:19.920Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:19.920Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:19.923Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:08:19.923Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:08:19.923Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:08:19.923Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:08:19.923Z [DEBUG] autocompact: tokens=21940 threshold=167000 effectiveWindow=180000
+2026-03-05T15:08:19.924Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:08:19.927Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:19.927Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:19.927Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:19.927Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:19.933Z [DEBUG] [useDeferredValue] Messages deferred by 1 (8→9)
+2026-03-05T15:08:20.769Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:21.583Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:22.379Z [DEBUG] [useDeferredValue] Messages deferred by 1 (9→10)
+2026-03-05T15:08:22.384Z [DEBUG] [useDeferredValue] Messages deferred by 1 (9→10)
+2026-03-05T15:08:22.394Z [DEBUG] [useDeferredValue] Messages deferred by 1 (9→10)
+2026-03-05T15:08:23.764Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:08:23.765Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:08:23.765Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:23.765Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:23.773Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:08:23.774Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:08:23.774Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:23.774Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:23.774Z [DEBUG] [useDeferredValue] Messages deferred by 1 (10→11)
+2026-03-05T15:08:23.780Z [DEBUG] High write ratio: blit=0, write=1537 (100.0% writes), screen=36x156
+2026-03-05T15:08:23.785Z [DEBUG] [useDeferredValue] Messages deferred by 1 (10→11)
+2026-03-05T15:08:23.786Z [DEBUG] [useDeferredValue] Messages deferred by 1 (10→11)
+2026-03-05T15:08:29.797Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-03-05T15:08:29.797Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:29.797Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-03-05T15:08:34.133Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:08:34.134Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:08:34.134Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:08:34.964Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:08:34.964Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:34.964Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:34.964Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:34.965Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:08:34.965Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:08:34.965Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:34.965Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:34.968Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:08:34.968Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:08:34.968Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:08:34.968Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:08:34.969Z [DEBUG] autocompact: tokens=22822 threshold=167000 effectiveWindow=180000
+2026-03-05T15:08:34.969Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:08:34.972Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:34.972Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:34.972Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:34.972Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:34.975Z [DEBUG] [useDeferredValue] Messages deferred by 1 (11→12)
+2026-03-05T15:08:35.651Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:35.875Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:35.875Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:35.875Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:36.430Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:41.114Z [DEBUG] [useDeferredValue] Messages deferred by 1 (12→13)
+2026-03-05T15:08:41.270Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:08:41.271Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:08:41.271Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:41.271Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:41.280Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:08:41.281Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:08:41.281Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:41.281Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:41.282Z [DEBUG] [useDeferredValue] Messages deferred by 1 (13→14)
+2026-03-05T15:08:41.292Z [DEBUG] High write ratio: blit=0, write=1630 (100.0% writes), screen=39x156
+2026-03-05T15:08:41.300Z [DEBUG] [useDeferredValue] Messages deferred by 1 (13→14)
+2026-03-05T15:08:41.303Z [DEBUG] [useDeferredValue] Messages deferred by 1 (13→14)
+2026-03-05T15:08:47.021Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:08:47.022Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:08:47.022Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:08:47.639Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:08:47.639Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.fc5; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:47.639Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:47.639Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:47.640Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:08:47.640Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:08:47.640Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:47.640Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:47.642Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:08:47.642Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:08:47.642Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:08:47.642Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:08:47.644Z [DEBUG] autocompact: tokens=23365 threshold=167000 effectiveWindow=180000
+2026-03-05T15:08:47.644Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:08:47.647Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:47.647Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:47.647Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:47.647Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:47.650Z [DEBUG] [useDeferredValue] Messages deferred by 1 (14→15)
+2026-03-05T15:08:48.323Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:49.008Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:50.112Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:08:50.112Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:08:50.112Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:50.112Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:50.117Z [DEBUG] [useDeferredValue] Messages deferred by 1 (15→16)
+2026-03-05T15:08:50.124Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:08:50.124Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:08:50.125Z [DEBUG] [useDeferredValue] Messages deferred by 1 (15→16)
+2026-03-05T15:08:50.128Z [DEBUG] High write ratio: blit=0, write=1520 (100.0% writes), screen=33x156
+2026-03-05T15:08:50.630Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:08:50.630Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:50.630Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:50.630Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:50.632Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:08:50.632Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:08:50.632Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:50.632Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:50.635Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:08:50.635Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:08:50.635Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:08:50.635Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:08:50.638Z [DEBUG] autocompact: tokens=23666 threshold=167000 effectiveWindow=180000
+2026-03-05T15:08:50.639Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:08:50.641Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:50.641Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:50.641Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:50.642Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:50.645Z [DEBUG] [useDeferredValue] Messages deferred by 1 (16→17)
+2026-03-05T15:08:51.279Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:51.808Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:52.775Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:08:52.776Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:08:52.776Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:52.776Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:52.788Z [DEBUG] [useDeferredValue] Messages deferred by 1 (17→18)
+2026-03-05T15:08:52.797Z [DEBUG] High write ratio: blit=0, write=1521 (100.0% writes), screen=33x156
+2026-03-05T15:08:52.798Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:08:52.798Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:08:52.799Z [DEBUG] [useDeferredValue] Messages deferred by 1 (17→18)
+2026-03-05T15:08:53.292Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:08:53.292Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:53.292Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:53.292Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:53.293Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:08:53.293Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:08:53.293Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:53.293Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:53.295Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:08:53.295Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:08:53.295Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:08:53.295Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:08:53.296Z [DEBUG] autocompact: tokens=23861 threshold=167000 effectiveWindow=180000
+2026-03-05T15:08:53.296Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:08:53.300Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:08:53.300Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:08:53.300Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:08:53.301Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:08:53.304Z [DEBUG] [useDeferredValue] Messages deferred by 1 (18→19)
+2026-03-05T15:08:53.856Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:55.336Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:08:57.381Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:08:57.382Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:08:57.382Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:57.382Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:57.386Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:08:57.387Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:08:57.387Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:08:57.387Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:08:57.387Z [DEBUG] [useDeferredValue] Messages deferred by 1 (19→20)
+2026-03-05T15:08:57.394Z [DEBUG] High write ratio: blit=0, write=1776 (100.0% writes), screen=39x156
+2026-03-05T15:08:57.398Z [DEBUG] [useDeferredValue] Messages deferred by 1 (19→20)
+2026-03-05T15:09:01.666Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:09:01.666Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:09:01.666Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:09:02.471Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:09:02.471Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.00e; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:02.471Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:02.471Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:02.473Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:09:02.473Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:02.473Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:02.473Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:02.475Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:09:02.475Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:09:02.475Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:09:02.475Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:09:02.476Z [DEBUG] autocompact: tokens=24317 threshold=167000 effectiveWindow=180000
+2026-03-05T15:09:02.476Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:09:02.478Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:02.479Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:02.479Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:02.479Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:02.482Z [DEBUG] [useDeferredValue] Messages deferred by 1 (20→21)
+2026-03-05T15:09:03.267Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:03.960Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:04.767Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:09:04.768Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:09:04.768Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:04.768Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:09:04.774Z [DEBUG] [useDeferredValue] Messages deferred by 1 (21→22)
+2026-03-05T15:09:04.777Z [DEBUG] [useDeferredValue] Messages deferred by 1 (21→22)
+2026-03-05T15:09:04.789Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-03-05T15:09:04.789Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:04.789Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-03-05T15:09:04.975Z [DEBUG] [useDeferredValue] Messages deferred by 3 (22→25)
+2026-03-05T15:09:04.982Z [DEBUG] [useDeferredValue] Messages deferred by 3 (22→25)
+2026-03-05T15:09:04.984Z [DEBUG] [useDeferredValue] Messages deferred by 3 (22→25)
+2026-03-05T15:09:04.989Z [DEBUG] [useDeferredValue] Messages deferred by 3 (22→25)
+2026-03-05T15:09:05.052Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:09:05.052Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:09:05.052Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:05.052Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:09:05.055Z [DEBUG] [useDeferredValue] Messages deferred by 1 (25→26)
+2026-03-05T15:09:05.061Z [DEBUG] [useDeferredValue] Messages deferred by 1 (25→26)
+2026-03-05T15:09:05.067Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-03-05T15:09:05.067Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:05.067Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-03-05T15:09:05.069Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:09:05.069Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:09:05.069Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:09:05.069Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:09:05.073Z [DEBUG] autocompact: tokens=33316 threshold=167000 effectiveWindow=180000
+2026-03-05T15:09:05.073Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:09:05.076Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:05.076Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:05.076Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:05.076Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:05.079Z [DEBUG] [useDeferredValue] Messages deferred by 4 (26→30)
+2026-03-05T15:09:06.500Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:09.408Z [DEBUG] [useDeferredValue] Messages deferred by 1 (30→31)
+2026-03-05T15:09:09.414Z [DEBUG] [useDeferredValue] Messages deferred by 1 (30→31)
+2026-03-05T15:09:09.819Z [DEBUG] [useDeferredValue] Messages deferred by 1 (31→32)
+2026-03-05T15:09:09.825Z [DEBUG] [useDeferredValue] Messages deferred by 1 (31→32)
+2026-03-05T15:09:09.831Z [DEBUG] [useDeferredValue] Messages deferred by 1 (31→32)
+2026-03-05T15:09:10.631Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:09:10.632Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:09:10.632Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:10.632Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:09:10.637Z [DEBUG] [useDeferredValue] Messages deferred by 1 (32→33)
+2026-03-05T15:09:10.644Z [DEBUG] [useDeferredValue] Messages deferred by 1 (32→33)
+2026-03-05T15:09:10.652Z [DEBUG] High write ratio: blit=0, write=1634 (100.0% writes), screen=37x156
+2026-03-05T15:09:10.660Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-03-05T15:09:10.660Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:10.660Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-03-05T15:09:11.140Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.150Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.156Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.159Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.164Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.167Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.169Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.172Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.173Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.175Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.176Z [DEBUG] [useDeferredValue] Messages deferred by 3 (33→36)
+2026-03-05T15:09:11.178Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:09:11.178Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:09:11.178Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:11.178Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:09:11.181Z [DEBUG] [useDeferredValue] Messages deferred by 4 (33→37)
+2026-03-05T15:09:11.185Z [DEBUG] [useDeferredValue] Messages deferred by 4 (33→37)
+2026-03-05T15:09:11.187Z [DEBUG] [useDeferredValue] Messages deferred by 4 (33→37)
+2026-03-05T15:09:11.198Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-03-05T15:09:11.198Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:11.198Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-03-05T15:09:11.198Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:09:11.198Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:09:11.198Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:09:11.198Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:09:11.200Z [DEBUG] autocompact: tokens=40743 threshold=167000 effectiveWindow=180000
+2026-03-05T15:09:11.201Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:09:11.203Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:11.203Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:11.203Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:11.204Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:11.207Z [DEBUG] [useDeferredValue] Messages deferred by 3 (37→40)
+2026-03-05T15:09:12.440Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:27.477Z [DEBUG] [useDeferredValue] Messages deferred by 1 (40→41)
+2026-03-05T15:09:28.059Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:09:28.059Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:09:28.059Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:28.059Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:28.065Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 -c \"import ollama; print(''ollama package available'')\""
+      },
+      {
+        "toolName": "Bash",
+        "ruleContent": "pip show ollama"
+      },
+      {
+        "toolName": "Bash",
+        "ruleContent": "ollama --version"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:09:28.065Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:09:28.065Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:09:28.065Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:28.065Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:28.066Z [DEBUG] [useDeferredValue] Messages deferred by 1 (41→42)
+2026-03-05T15:09:28.079Z [DEBUG] High write ratio: blit=0, write=1981 (100.0% writes), screen=45x156
+2026-03-05T15:09:28.082Z [DEBUG] [useDeferredValue] Messages deferred by 1 (41→42)
+2026-03-05T15:09:28.089Z [DEBUG] [useDeferredValue] Messages deferred by 1 (41→42)
+2026-03-05T15:09:28.093Z [DEBUG] [useDeferredValue] Messages deferred by 1 (41→42)
+2026-03-05T15:09:28.098Z [DEBUG] [useDeferredValue] Messages deferred by 1 (41→42)
+2026-03-05T15:09:34.092Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-03-05T15:09:34.092Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:34.092Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-03-05T15:09:37.996Z [DEBUG] Full reset (shrink->below): prevHeight=47, nextHeight=40, viewport=41
+2026-03-05T15:09:38.002Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:09:38.003Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:09:38.003Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:09:38.863Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:09:38.864Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.2f2; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:38.864Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:38.864Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:38.865Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:09:38.865Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:38.865Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:38.865Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:38.868Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:09:38.868Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:09:38.868Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:09:38.868Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:09:38.869Z [DEBUG] autocompact: tokens=43061 threshold=167000 effectiveWindow=180000
+2026-03-05T15:09:38.869Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:09:38.873Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:38.873Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:38.873Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:38.874Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:38.877Z [DEBUG] [useDeferredValue] Messages deferred by 1 (42→43)
+2026-03-05T15:09:39.535Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:41.985Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:42.510Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:09:42.510Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:09:42.510Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:42.510Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:42.513Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "pip install ollama"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:09:42.513Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:09:42.514Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:09:42.514Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:42.514Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:42.514Z [DEBUG] [useDeferredValue] Messages deferred by 1 (43→44)
+2026-03-05T15:09:42.521Z [DEBUG] High write ratio: blit=0, write=1850 (100.0% writes), screen=48x156
+2026-03-05T15:09:42.524Z [DEBUG] [useDeferredValue] Messages deferred by 1 (43→44)
+2026-03-05T15:09:42.525Z [DEBUG] [useDeferredValue] Messages deferred by 1 (43→44)
+2026-03-05T15:09:42.527Z [DEBUG] [useDeferredValue] Messages deferred by 1 (43→44)
+2026-03-05T15:09:46.240Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:09:46.240Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:09:46.240Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:09:46.813Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:09:46.813Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:46.813Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:46.813Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:46.814Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:09:46.814Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:46.814Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:46.814Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:46.816Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:09:46.816Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:09:46.816Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:09:46.816Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:09:46.817Z [DEBUG] autocompact: tokens=43155 threshold=167000 effectiveWindow=180000
+2026-03-05T15:09:46.817Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:09:46.819Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:46.819Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:46.819Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:46.820Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:46.823Z [DEBUG] [useDeferredValue] Messages deferred by 1 (44→45)
+2026-03-05T15:09:47.483Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:48.571Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:49.082Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:09:49.083Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:09:49.083Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:49.083Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:49.086Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "pip3 install ollama"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:09:49.086Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:09:49.087Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:09:49.087Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:49.087Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:49.088Z [DEBUG] [useDeferredValue] Messages deferred by 1 (45→46)
+2026-03-05T15:09:49.095Z [DEBUG] High write ratio: blit=0, write=1952 (100.0% writes), screen=51x156
+2026-03-05T15:09:49.098Z [DEBUG] [useDeferredValue] Messages deferred by 1 (45→46)
+2026-03-05T15:09:49.100Z [DEBUG] [useDeferredValue] Messages deferred by 1 (45→46)
+2026-03-05T15:09:49.102Z [DEBUG] [useDeferredValue] Messages deferred by 1 (45→46)
+2026-03-05T15:09:52.953Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:09:52.954Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:09:52.954Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:09:53.420Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:09:53.420Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.ad2; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:53.421Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:53.421Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:53.422Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:09:53.422Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:09:53.422Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:53.422Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:53.424Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:09:53.424Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:09:53.424Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:09:53.424Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:09:53.425Z [DEBUG] autocompact: tokens=43273 threshold=167000 effectiveWindow=180000
+2026-03-05T15:09:53.425Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:09:53.428Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:09:53.428Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:09:53.428Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:09:53.428Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:09:53.432Z [DEBUG] [useDeferredValue] Messages deferred by 1 (46→47)
+2026-03-05T15:09:54.150Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:55.069Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:09:55.987Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:09:55.989Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:09:55.989Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:55.989Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:55.997Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 -m pip install ollama requests beautifulsoup4 lxml"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:09:55.998Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:09:55.999Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:09:55.999Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:09:55.999Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:09:56.000Z [DEBUG] [useDeferredValue] Messages deferred by 1 (47→48)
+2026-03-05T15:09:56.013Z [DEBUG] High write ratio: blit=0, write=2127 (100.0% writes), screen=54x156
+2026-03-05T15:09:56.016Z [DEBUG] [useDeferredValue] Messages deferred by 1 (47→48)
+2026-03-05T15:09:56.019Z [DEBUG] [useDeferredValue] Messages deferred by 1 (47→48)
+2026-03-05T15:09:56.023Z [DEBUG] [useDeferredValue] Messages deferred by 1 (47→48)
+2026-03-05T15:10:00.796Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:10:00.797Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:10:00.797Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:10:03.353Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:10:03.353Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.bf2; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:10:03.353Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:10:03.353Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:10:03.354Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:10:03.354Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:10:03.354Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:10:03.355Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:10:03.357Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:10:03.357Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:10:03.357Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:10:03.357Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:10:03.357Z [DEBUG] autocompact: tokens=43641 threshold=167000 effectiveWindow=180000
+2026-03-05T15:10:03.357Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:10:03.360Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:10:03.360Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:10:03.360Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:10:03.360Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:10:03.363Z [DEBUG] [useDeferredValue] Messages deferred by 1 (48→49)
+2026-03-05T15:10:04.065Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:10:05.088Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:10:05.482Z [DEBUG] [useDeferredValue] Messages deferred by 1 (49→50)
+2026-03-05T15:10:05.483Z [DEBUG] [useDeferredValue] Messages deferred by 1 (49→50)
+2026-03-05T15:10:05.899Z [DEBUG] [useDeferredValue] Messages deferred by 1 (50→51)
+2026-03-05T15:10:06.850Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:10:06.851Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:10:06.851Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:10:06.851Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:10:06.852Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 -c \"import ollama; models = ollama.list(); [print(m.model) for m in models.models]\""
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:10:06.853Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:10:06.853Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:10:06.853Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:10:06.853Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:10:06.853Z [DEBUG] [useDeferredValue] Messages deferred by 1 (51→52)
+2026-03-05T15:10:06.862Z [DEBUG] High write ratio: blit=0, write=2690 (100.0% writes), screen=64x156
+2026-03-05T15:10:06.864Z [DEBUG] [useDeferredValue] Messages deferred by 1 (51→52)
+2026-03-05T15:10:06.866Z [DEBUG] [useDeferredValue] Messages deferred by 1 (51→52)
+2026-03-05T15:10:06.867Z [DEBUG] [useDeferredValue] Messages deferred by 1 (51→52)
+2026-03-05T15:10:06.877Z [DEBUG] [useDeferredValue] Messages deferred by 1 (51→52)
+2026-03-05T15:10:10.566Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:10:10.567Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:10:10.567Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:10:12.144Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:10:12.144Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.2f2; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:10:12.145Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:10:12.145Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:10:12.145Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:10:12.145Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:10:12.145Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:10:12.146Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:10:12.148Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:10:12.148Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:10:12.148Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:10:12.148Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:10:12.148Z [DEBUG] autocompact: tokens=43988 threshold=167000 effectiveWindow=180000
+2026-03-05T15:10:12.148Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:10:12.151Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:10:12.151Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:10:12.151Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:10:12.151Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:10:12.154Z [DEBUG] [useDeferredValue] Messages deferred by 1 (52→53)
+2026-03-05T15:10:12.813Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:10:13.830Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:10:19.273Z [DEBUG] [useDeferredValue] Messages deferred by 1 (53→54)
+2026-03-05T15:10:19.290Z [DEBUG] [useDeferredValue] Messages deferred by 1 (54→55)
+2026-03-05T15:10:19.295Z [DEBUG] [useDeferredValue] Messages deferred by 1 (54→55)
+2026-03-05T15:10:19.299Z [DEBUG] [useDeferredValue] Messages deferred by 1 (54→55)
+2026-03-05T15:10:20.058Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:10:20.059Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:10:20.059Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:10:20.059Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:10:20.065Z [DEBUG] [useDeferredValue] Messages deferred by 1 (55→56)
+2026-03-05T15:10:20.080Z [DEBUG] High write ratio: blit=0, write=2828 (100.0% writes), screen=64x156
+2026-03-05T15:10:20.102Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-03-05T15:10:20.102Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:10:20.102Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-03-05T15:10:20.102Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:10:20.102Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:10:20.102Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:10:20.102Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:10:20.104Z [DEBUG] autocompact: tokens=47865 threshold=167000 effectiveWindow=180000
+2026-03-05T15:10:20.104Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:10:20.107Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:10:20.107Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:10:20.107Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:10:20.107Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:10:20.111Z [DEBUG] [useDeferredValue] Messages deferred by 4 (56→60)
+2026-03-05T15:10:21.883Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:10:29.306Z [DEBUG] [useDeferredValue] Messages deferred by 1 (60→61)
+2026-03-05T15:10:29.310Z [DEBUG] [useDeferredValue] Messages deferred by 1 (60→61)
+2026-03-05T15:10:29.324Z [DEBUG] [useDeferredValue] Messages deferred by 1 (61→62)
+2026-03-05T15:10:29.329Z [DEBUG] [useDeferredValue] Messages deferred by 1 (61→62)
+2026-03-05T15:11:12.348Z [DEBUG] High write ratio: blit=510, write=2643 (83.8% writes), screen=70x120
+2026-03-05T15:11:43.802Z [DEBUG] Metrics opt-out API response: enabled=true, vcsLinking=false
+2026-03-05T15:11:44.140Z [DEBUG] BigQuery metrics exported successfully
+2026-03-05T15:11:44.140Z [DEBUG] BigQuery API Response: {
+  "accepted_count": 13,
+  "rejected_count": 0
+}
+2026-03-05T15:12:33.498Z [WARN] Streaming stall detected: 123.5s gap between events (stall #1)
+2026-03-05T15:12:37.166Z [DEBUG] executePreToolHooks called for tool: Write
+2026-03-05T15:12:37.167Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-03-05T15:12:37.167Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:12:37.167Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-03-05T15:12:37.168Z [DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2026-03-05T15:12:37.169Z [DEBUG] executePermissionRequestHooks called for tool: Write
+2026-03-05T15:12:37.170Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Write
+2026-03-05T15:12:37.170Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:12:37.170Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-03-05T15:12:37.170Z [DEBUG] [useDeferredValue] Messages deferred by 1 (62→63)
+2026-03-05T15:12:37.550Z [DEBUG] High write ratio: blit=0, write=30662 (100.0% writes), screen=952x120
+2026-03-05T15:12:37.576Z [DEBUG] [useDeferredValue] Messages deferred by 1 (62→63)
+2026-03-05T15:12:37.616Z [DEBUG] [useDeferredValue] Messages deferred by 1 (62→63)
+2026-03-05T15:12:37.619Z [DEBUG] [useDeferredValue] Messages deferred by 1 (62→63)
+2026-03-05T15:12:37.631Z [WARN] Streaming completed with 1 stall(s), total stall time: 123.5s
+2026-03-05T15:12:37.633Z [DEBUG] [useDeferredValue] Messages deferred by 1 (62→63)
+2026-03-05T15:12:37.790Z [DEBUG] High write ratio: blit=7560, write=28217 (78.9% writes), screen=954x120
+2026-03-05T15:12:43.578Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-03-05T15:12:43.578Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:12:43.578Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-03-05T15:13:33.124Z [DEBUG] FileHistory: Tracked file modification for E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:13:33.444Z [DEBUG] Full reset (scrollback changes): scrollbackRows=925, firstChangeY=64
+  prev: "● Write(geo-seo-claude\scripts\geo_ollama.py)                                                                           "
+  next: "  Write(geo-seo-claude\scripts\geo_ollama.py)                                                                           "
+2026-03-05T15:13:33.454Z [DEBUG] [lspRecommendation] Looking for LSP plugins for .py
+2026-03-05T15:13:33.458Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:13:33.511Z [DEBUG] Writing to temp file: E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772723613511
+2026-03-05T15:13:33.512Z [DEBUG] Temp file written successfully, size: 29381 bytes
+2026-03-05T15:13:33.512Z [DEBUG] Renaming E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772723613511 to E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:13:33.512Z [DEBUG] File E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py written atomically
+2026-03-05T15:13:33.517Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-03-05T15:13:33.517Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:13:33.517Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2026-03-05T15:13:33.519Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:13:33.519Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:13:33.519Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:13:33.519Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:13:33.520Z [DEBUG] autocompact: tokens=58491 threshold=167000 effectiveWindow=180000
+2026-03-05T15:13:33.520Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:13:33.525Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:13:33.525Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:13:33.526Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:13:33.526Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:13:33.532Z [DEBUG] [useDeferredValue] Messages deferred by 3 (63→66)
+2026-03-05T15:13:33.617Z [DEBUG] [binaryCheck] Binary 'pyright-langserver' not found
+2026-03-05T15:13:33.617Z [DEBUG] [lspRecommendation] Skipping pyright-lsp@claude-plugins-official (binary 'pyright-langserver' not found)
+2026-03-05T15:13:35.780Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:13:36.949Z [DEBUG] [useDeferredValue] Messages deferred by 1 (66→67)
+2026-03-05T15:13:37.419Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:13:37.420Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:13:37.420Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:37.420Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:13:37.428Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 geo_ollama.py models"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:13:37.428Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:13:37.429Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:13:37.429Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:37.429Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:13:37.430Z [DEBUG] [useDeferredValue] Messages deferred by 1 (67→68)
+2026-03-05T15:13:37.451Z [DEBUG] High write ratio: blit=0, write=3428 (100.0% writes), screen=93x120
+2026-03-05T15:13:37.456Z [DEBUG] [useDeferredValue] Messages deferred by 1 (67→68)
+2026-03-05T15:13:37.462Z [DEBUG] [useDeferredValue] Messages deferred by 1 (67→68)
+2026-03-05T15:13:37.465Z [DEBUG] [useDeferredValue] Messages deferred by 1 (67→68)
+2026-03-05T15:13:37.473Z [DEBUG] [useDeferredValue] Messages deferred by 1 (67→68)
+2026-03-05T15:13:40.489Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:13:40.489Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:13:40.489Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:13:42.749Z [DEBUG] Bash tool error (2271ms): Shell command failed
+2026-03-05T15:13:42.751Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Bash
+2026-03-05T15:13:42.751Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:42.751Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:13:42.752Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:13:42.752Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:13:42.752Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:13:42.752Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:13:42.753Z [DEBUG] autocompact: tokens=59286 threshold=167000 effectiveWindow=180000
+2026-03-05T15:13:42.753Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:13:42.758Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:13:42.759Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:13:42.759Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:13:42.759Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:13:42.764Z [DEBUG] [useDeferredValue] Messages deferred by 1 (68→69)
+2026-03-05T15:13:44.094Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:13:46.558Z [DEBUG] [useDeferredValue] Messages deferred by 1 (69→70)
+2026-03-05T15:13:46.561Z [DEBUG] [useDeferredValue] Messages deferred by 1 (69→70)
+2026-03-05T15:13:46.951Z [DEBUG] [useDeferredValue] Messages deferred by 1 (70→71)
+2026-03-05T15:13:46.953Z [DEBUG] [useDeferredValue] Messages deferred by 1 (70→71)
+2026-03-05T15:13:46.959Z [DEBUG] [useDeferredValue] Messages deferred by 1 (70→71)
+2026-03-05T15:13:47.898Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-03-05T15:13:47.899Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-03-05T15:13:47.899Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:47.899Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-03-05T15:13:47.901Z [DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2026-03-05T15:13:47.901Z [DEBUG] executePermissionRequestHooks called for tool: Edit
+2026-03-05T15:13:47.902Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Edit
+2026-03-05T15:13:47.902Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:47.902Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-03-05T15:13:47.902Z [DEBUG] [useDeferredValue] Messages deferred by 1 (71→72)
+2026-03-05T15:13:47.906Z [DEBUG] Reading through symlink: E:/work 2026/Antigravity builds/claud code/geo-seo-claude/scripts/geo_ollama.py -> E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:13:47.919Z [DEBUG] High write ratio: blit=0, write=4907 (100.0% writes), screen=114x120
+2026-03-05T15:13:47.921Z [DEBUG] [useDeferredValue] Messages deferred by 1 (71→72)
+2026-03-05T15:13:47.922Z [DEBUG] [useDeferredValue] Messages deferred by 1 (71→72)
+2026-03-05T15:13:47.923Z [DEBUG] [useDeferredValue] Messages deferred by 1 (71→72)
+2026-03-05T15:13:53.933Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-03-05T15:13:53.933Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:53.933Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-03-05T15:13:57.053Z [DEBUG] Writing to temp file: E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772723637053
+2026-03-05T15:13:57.053Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:13:57.054Z [DEBUG] Temp file written successfully, size: 29382 bytes
+2026-03-05T15:13:57.054Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:13:57.054Z [DEBUG] Renaming E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772723637053 to E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:13:57.055Z [DEBUG] File E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py written atomically
+2026-03-05T15:13:57.057Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-03-05T15:13:57.057Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:13:57.057Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2026-03-05T15:13:57.058Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:13:57.058Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:13:57.058Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:13:57.058Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:13:57.058Z [DEBUG] autocompact: tokens=59880 threshold=167000 effectiveWindow=180000
+2026-03-05T15:13:57.059Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:13:57.062Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:13:57.062Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:13:57.062Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:13:57.062Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:13:57.067Z [DEBUG] [useDeferredValue] Messages deferred by 3 (72→75)
+2026-03-05T15:13:57.078Z [DEBUG] [useDeferredValue] Messages deferred by 3 (72→75)
+2026-03-05T15:13:57.079Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:13:58.450Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:13:59.414Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:13:59.414Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:13:59.414Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:59.414Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:13:59.420Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 geo_ollama.py models"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:13:59.420Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:13:59.422Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:13:59.422Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:13:59.422Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:13:59.423Z [DEBUG] [useDeferredValue] Messages deferred by 1 (75→76)
+2026-03-05T15:13:59.440Z [DEBUG] High write ratio: blit=0, write=4826 (100.0% writes), screen=119x120
+2026-03-05T15:13:59.443Z [DEBUG] [useDeferredValue] Messages deferred by 1 (75→76)
+2026-03-05T15:13:59.446Z [DEBUG] [useDeferredValue] Messages deferred by 1 (75→76)
+2026-03-05T15:13:59.461Z [DEBUG] [useDeferredValue] Messages deferred by 1 (75→76)
+2026-03-05T15:14:01.723Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:14:01.723Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:14:01.723Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:14:03.269Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:14:03.269Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:14:03.270Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:14:03.270Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:14:03.270Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:14:03.270Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:14:03.270Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:14:03.271Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:14:03.272Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:14:03.272Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:14:03.272Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:14:03.272Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:14:03.272Z [DEBUG] autocompact: tokens=60192 threshold=167000 effectiveWindow=180000
+2026-03-05T15:14:03.273Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:14:03.275Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:14:03.275Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:14:03.275Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:14:03.276Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:14:03.279Z [DEBUG] [useDeferredValue] Messages deferred by 1 (76→77)
+2026-03-05T15:14:04.186Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:14:04.937Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:14:05.794Z [DEBUG] [useDeferredValue] Messages deferred by 1 (77→78)
+2026-03-05T15:14:05.797Z [DEBUG] [useDeferredValue] Messages deferred by 1 (77→78)
+2026-03-05T15:14:05.805Z [DEBUG] [useDeferredValue] Messages deferred by 1 (77→78)
+2026-03-05T15:14:07.024Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:14:07.024Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:14:07.024Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:14:07.024Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:14:07.029Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 geo_ollama.py quick https://example.com --model llama3:latest"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:14:07.029Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:14:07.029Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:14:07.029Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:14:07.029Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:14:07.030Z [DEBUG] [useDeferredValue] Messages deferred by 1 (78→79)
+2026-03-05T15:14:07.041Z [DEBUG] High write ratio: blit=0, write=5260 (100.0% writes), screen=128x120
+2026-03-05T15:14:07.044Z [DEBUG] [useDeferredValue] Messages deferred by 1 (78→79)
+2026-03-05T15:14:07.046Z [DEBUG] [useDeferredValue] Messages deferred by 1 (78→79)
+2026-03-05T15:14:07.047Z [DEBUG] [useDeferredValue] Messages deferred by 1 (78→79)
+2026-03-05T15:14:11.166Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:14:11.166Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:14:11.166Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:14:13.003Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:14:13.003Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:14:13.004Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:14:13.004Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:14:13.004Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:14:13.005Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:14:13.005Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:14:13.005Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:14:13.006Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:14:13.006Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:14:13.006Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:14:13.006Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:14:13.007Z [DEBUG] autocompact: tokens=60615 threshold=167000 effectiveWindow=180000
+2026-03-05T15:14:13.007Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:14:13.010Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:14:13.010Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:14:13.010Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:14:13.010Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:14:13.014Z [DEBUG] [useDeferredValue] Messages deferred by 1 (79→80)
+2026-03-05T15:14:13.769Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:14:14.476Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:14:20.730Z [DEBUG] [useDeferredValue] Messages deferred by 1 (80→81)
+2026-03-05T15:14:20.733Z [DEBUG] [useDeferredValue] Messages deferred by 1 (80→81)
+2026-03-05T15:14:20.751Z [DEBUG] [useDeferredValue] Messages deferred by 1 (81→82)
+2026-03-05T15:14:23.695Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-03-05T15:14:23.696Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-03-05T15:14:23.696Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:14:23.696Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-03-05T15:14:23.697Z [DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2026-03-05T15:14:23.697Z [DEBUG] executePermissionRequestHooks called for tool: Edit
+2026-03-05T15:14:23.697Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Edit
+2026-03-05T15:14:23.697Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:14:23.697Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-03-05T15:14:23.698Z [DEBUG] [useDeferredValue] Messages deferred by 1 (82→83)
+2026-03-05T15:14:23.704Z [DEBUG] Reading through symlink: E:/work 2026/Antigravity builds/claud code/geo-seo-claude/scripts/geo_ollama.py -> E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:14:23.718Z [DEBUG] High write ratio: blit=0, write=7179 (100.0% writes), screen=148x120
+2026-03-05T15:14:23.722Z [DEBUG] [useDeferredValue] Messages deferred by 1 (82→83)
+2026-03-05T15:14:23.724Z [DEBUG] [useDeferredValue] Messages deferred by 1 (82→83)
+2026-03-05T15:14:23.734Z [DEBUG] [useDeferredValue] Messages deferred by 1 (82→83)
+2026-03-05T15:14:27.001Z [DEBUG] Writing to temp file: E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772723667001
+2026-03-05T15:14:27.001Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:14:27.002Z [DEBUG] Temp file written successfully, size: 29819 bytes
+2026-03-05T15:14:27.002Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:14:27.002Z [DEBUG] Renaming E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772723667001 to E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:14:27.003Z [DEBUG] File E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py written atomically
+2026-03-05T15:14:27.005Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-03-05T15:14:27.005Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:14:27.005Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2026-03-05T15:14:27.006Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:14:27.006Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:14:27.006Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:14:27.006Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:14:27.007Z [DEBUG] autocompact: tokens=61423 threshold=167000 effectiveWindow=180000
+2026-03-05T15:14:27.007Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:14:27.012Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:14:27.012Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:14:27.012Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:14:27.012Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:14:27.017Z [DEBUG] [useDeferredValue] Messages deferred by 4 (83→87)
+2026-03-05T15:14:27.031Z [DEBUG] [useDeferredValue] Messages deferred by 4 (83→87)
+2026-03-05T15:14:27.034Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:14:29.092Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:14:30.306Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:14:30.307Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:14:30.307Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:14:30.307Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:14:30.316Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 geo_ollama.py quick https://example.com --model llama3:latest"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:14:30.317Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:14:30.318Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:14:30.318Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:14:30.318Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:14:30.319Z [DEBUG] [useDeferredValue] Messages deferred by 1 (87→88)
+2026-03-05T15:14:30.342Z [DEBUG] High write ratio: blit=0, write=7091 (100.0% writes), screen=154x120
+2026-03-05T15:14:30.348Z [DEBUG] [useDeferredValue] Messages deferred by 1 (87→88)
+2026-03-05T15:14:30.350Z [DEBUG] [useDeferredValue] Messages deferred by 1 (87→88)
+2026-03-05T15:14:30.351Z [DEBUG] [useDeferredValue] Messages deferred by 1 (87→88)
+2026-03-05T15:14:31.886Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:14:31.887Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:14:31.887Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:14:34.948Z [DEBUG] [useDeferredValue] Messages deferred by 1 (88→89)
+2026-03-05T15:14:35.950Z [DEBUG] [useDeferredValue] Messages deferred by 1 (89→90)
+2026-03-05T15:14:36.962Z [DEBUG] [useDeferredValue] Messages deferred by 1 (90→91)
+2026-03-05T15:14:37.971Z [DEBUG] [useDeferredValue] Messages deferred by 1 (91→92)
+2026-03-05T15:14:38.974Z [DEBUG] [useDeferredValue] Messages deferred by 1 (92→93)
+2026-03-05T15:14:39.983Z [DEBUG] [useDeferredValue] Messages deferred by 1 (93→94)
+2026-03-05T15:14:40.986Z [DEBUG] [useDeferredValue] Messages deferred by 1 (94→95)
+2026-03-05T15:14:41.992Z [DEBUG] [useDeferredValue] Messages deferred by 1 (95→96)
+2026-03-05T15:14:43.002Z [DEBUG] [useDeferredValue] Messages deferred by 1 (96→97)
+2026-03-05T15:14:44.009Z [DEBUG] [useDeferredValue] Messages deferred by 1 (97→98)
+2026-03-05T15:14:45.015Z [DEBUG] [useDeferredValue] Messages deferred by 1 (98→99)
+2026-03-05T15:14:46.022Z [DEBUG] [useDeferredValue] Messages deferred by 1 (99→100)
+2026-03-05T15:14:47.028Z [DEBUG] [useDeferredValue] Messages deferred by 1 (100→101)
+2026-03-05T15:14:48.034Z [DEBUG] [useDeferredValue] Messages deferred by 1 (101→102)
+2026-03-05T15:14:49.046Z [DEBUG] [useDeferredValue] Messages deferred by 1 (102→103)
+2026-03-05T15:14:50.057Z [DEBUG] [useDeferredValue] Messages deferred by 1 (103→104)
+2026-03-05T15:14:51.057Z [DEBUG] [useDeferredValue] Messages deferred by 1 (104→105)
+2026-03-05T15:14:52.061Z [DEBUG] [useDeferredValue] Messages deferred by 1 (105→106)
+2026-03-05T15:14:53.066Z [DEBUG] [useDeferredValue] Messages deferred by 1 (106→107)
+2026-03-05T15:14:54.075Z [DEBUG] [useDeferredValue] Messages deferred by 1 (107→108)
+2026-03-05T15:14:55.082Z [DEBUG] [useDeferredValue] Messages deferred by 1 (108→109)
+2026-03-05T15:14:56.094Z [DEBUG] [useDeferredValue] Messages deferred by 1 (109→110)
+2026-03-05T15:14:57.106Z [DEBUG] [useDeferredValue] Messages deferred by 1 (110→111)
+2026-03-05T15:14:58.106Z [DEBUG] [useDeferredValue] Messages deferred by 1 (111→112)
+2026-03-05T15:14:59.108Z [DEBUG] [useDeferredValue] Messages deferred by 1 (112→113)
+2026-03-05T15:15:00.112Z [DEBUG] [useDeferredValue] Messages deferred by 1 (113→114)
+2026-03-05T15:15:01.119Z [DEBUG] [useDeferredValue] Messages deferred by 1 (114→115)
+2026-03-05T15:15:02.133Z [DEBUG] [useDeferredValue] Messages deferred by 1 (115→116)
+2026-03-05T15:15:03.136Z [DEBUG] [useDeferredValue] Messages deferred by 1 (116→117)
+2026-03-05T15:15:04.139Z [DEBUG] [useDeferredValue] Messages deferred by 1 (117→118)
+2026-03-05T15:15:05.148Z [DEBUG] [useDeferredValue] Messages deferred by 1 (118→119)
+2026-03-05T15:15:06.147Z [DEBUG] [useDeferredValue] Messages deferred by 1 (119→120)
+2026-03-05T15:15:07.151Z [DEBUG] [useDeferredValue] Messages deferred by 1 (120→121)
+2026-03-05T15:15:08.164Z [DEBUG] [useDeferredValue] Messages deferred by 1 (121→122)
+2026-03-05T15:15:09.158Z [DEBUG] [useDeferredValue] Messages deferred by 1 (122→123)
+2026-03-05T15:15:10.171Z [DEBUG] [useDeferredValue] Messages deferred by 1 (123→124)
+2026-03-05T15:15:11.176Z [DEBUG] [useDeferredValue] Messages deferred by 1 (124→125)
+2026-03-05T15:15:12.187Z [DEBUG] [useDeferredValue] Messages deferred by 1 (125→126)
+2026-03-05T15:15:13.203Z [DEBUG] [useDeferredValue] Messages deferred by 1 (126→127)
+2026-03-05T15:15:14.225Z [DEBUG] [useDeferredValue] Messages deferred by 1 (127→128)
+2026-03-05T15:15:15.223Z [DEBUG] [useDeferredValue] Messages deferred by 1 (128→129)
+2026-03-05T15:15:16.226Z [DEBUG] [useDeferredValue] Messages deferred by 1 (129→130)
+2026-03-05T15:15:17.238Z [DEBUG] [useDeferredValue] Messages deferred by 1 (130→131)
+2026-03-05T15:15:18.251Z [DEBUG] [useDeferredValue] Messages deferred by 1 (131→132)
+2026-03-05T15:15:19.257Z [DEBUG] [useDeferredValue] Messages deferred by 1 (132→133)
+2026-03-05T15:15:20.266Z [DEBUG] [useDeferredValue] Messages deferred by 1 (133→134)
+2026-03-05T15:15:21.268Z [DEBUG] [useDeferredValue] Messages deferred by 1 (134→135)
+2026-03-05T15:15:22.278Z [DEBUG] [useDeferredValue] Messages deferred by 1 (135→136)
+2026-03-05T15:15:23.287Z [DEBUG] [useDeferredValue] Messages deferred by 1 (136→137)
+2026-03-05T15:15:24.284Z [DEBUG] [useDeferredValue] Messages deferred by 1 (137→138)
+2026-03-05T15:15:25.293Z [DEBUG] [useDeferredValue] Messages deferred by 1 (138→139)
+2026-03-05T15:15:26.304Z [DEBUG] [useDeferredValue] Messages deferred by 1 (139→140)
+2026-03-05T15:15:27.310Z [DEBUG] [useDeferredValue] Messages deferred by 1 (140→141)
+2026-03-05T15:15:28.315Z [DEBUG] [useDeferredValue] Messages deferred by 1 (141→142)
+2026-03-05T15:15:29.331Z [DEBUG] [useDeferredValue] Messages deferred by 1 (142→143)
+2026-03-05T15:15:30.337Z [DEBUG] [useDeferredValue] Messages deferred by 1 (143→144)
+2026-03-05T15:15:31.340Z [DEBUG] [useDeferredValue] Messages deferred by 1 (144→145)
+2026-03-05T15:15:32.348Z [DEBUG] [useDeferredValue] Messages deferred by 1 (145→146)
+2026-03-05T15:15:33.355Z [DEBUG] [useDeferredValue] Messages deferred by 1 (146→147)
+2026-03-05T15:15:34.355Z [DEBUG] [useDeferredValue] Messages deferred by 1 (147→148)
+2026-03-05T15:15:35.357Z [DEBUG] [useDeferredValue] Messages deferred by 1 (148→149)
+2026-03-05T15:15:36.359Z [DEBUG] [useDeferredValue] Messages deferred by 1 (149→150)
+2026-03-05T15:15:37.362Z [DEBUG] [useDeferredValue] Messages deferred by 1 (150→151)
+2026-03-05T15:15:38.371Z [DEBUG] [useDeferredValue] Messages deferred by 1 (151→152)
+2026-03-05T15:15:39.375Z [DEBUG] [useDeferredValue] Messages deferred by 1 (152→153)
+2026-03-05T15:15:40.389Z [DEBUG] [useDeferredValue] Messages deferred by 1 (153→154)
+2026-03-05T15:15:41.396Z [DEBUG] [useDeferredValue] Messages deferred by 1 (154→155)
+2026-03-05T15:15:42.399Z [DEBUG] [useDeferredValue] Messages deferred by 1 (155→156)
+2026-03-05T15:15:43.403Z [DEBUG] [useDeferredValue] Messages deferred by 1 (156→157)
+2026-03-05T15:15:44.403Z [DEBUG] [useDeferredValue] Messages deferred by 1 (157→158)
+2026-03-05T15:15:45.413Z [DEBUG] [useDeferredValue] Messages deferred by 1 (158→159)
+2026-03-05T15:15:46.415Z [DEBUG] [useDeferredValue] Messages deferred by 1 (159→160)
+2026-03-05T15:15:47.414Z [DEBUG] [useDeferredValue] Messages deferred by 1 (160→161)
+2026-03-05T15:15:48.423Z [DEBUG] [useDeferredValue] Messages deferred by 1 (161→162)
+2026-03-05T15:15:49.431Z [DEBUG] [useDeferredValue] Messages deferred by 1 (162→163)
+2026-03-05T15:15:50.439Z [DEBUG] [useDeferredValue] Messages deferred by 1 (163→164)
+2026-03-05T15:15:51.451Z [DEBUG] [useDeferredValue] Messages deferred by 1 (164→165)
+2026-03-05T15:15:52.455Z [DEBUG] [useDeferredValue] Messages deferred by 1 (165→166)
+2026-03-05T15:15:53.462Z [DEBUG] [useDeferredValue] Messages deferred by 1 (166→167)
+2026-03-05T15:15:54.475Z [DEBUG] [useDeferredValue] Messages deferred by 1 (167→168)
+2026-03-05T15:15:55.473Z [DEBUG] [useDeferredValue] Messages deferred by 1 (168→169)
+2026-03-05T15:15:56.475Z [DEBUG] [useDeferredValue] Messages deferred by 1 (169→170)
+2026-03-05T15:15:57.481Z [DEBUG] [useDeferredValue] Messages deferred by 1 (170→171)
+2026-03-05T15:15:58.486Z [DEBUG] [useDeferredValue] Messages deferred by 1 (171→172)
+2026-03-05T15:15:59.488Z [DEBUG] [useDeferredValue] Messages deferred by 1 (172→173)
+2026-03-05T15:16:00.499Z [DEBUG] [useDeferredValue] Messages deferred by 1 (173→174)
+2026-03-05T15:16:01.511Z [DEBUG] [useDeferredValue] Messages deferred by 1 (174→175)
+2026-03-05T15:16:02.522Z [DEBUG] [useDeferredValue] Messages deferred by 1 (175→176)
+2026-03-05T15:16:03.524Z [DEBUG] [useDeferredValue] Messages deferred by 1 (176→177)
+2026-03-05T15:16:04.526Z [DEBUG] [useDeferredValue] Messages deferred by 1 (177→178)
+2026-03-05T15:16:05.542Z [DEBUG] [useDeferredValue] Messages deferred by 1 (178→179)
+2026-03-05T15:16:06.538Z [DEBUG] [useDeferredValue] Messages deferred by 1 (179→180)
+2026-03-05T15:16:07.546Z [DEBUG] [useDeferredValue] Messages deferred by 1 (180→181)
+2026-03-05T15:16:08.560Z [DEBUG] [useDeferredValue] Messages deferred by 1 (181→182)
+2026-03-05T15:16:09.556Z [DEBUG] [useDeferredValue] Messages deferred by 1 (182→183)
+2026-03-05T15:16:10.563Z [DEBUG] [useDeferredValue] Messages deferred by 1 (183→184)
+2026-03-05T15:16:11.570Z [DEBUG] [useDeferredValue] Messages deferred by 1 (184→185)
+2026-03-05T15:16:12.575Z [DEBUG] [useDeferredValue] Messages deferred by 1 (185→186)
+2026-03-05T15:16:13.587Z [DEBUG] [useDeferredValue] Messages deferred by 1 (186→187)
+2026-03-05T15:16:14.593Z [DEBUG] [useDeferredValue] Messages deferred by 1 (187→188)
+2026-03-05T15:16:15.610Z [DEBUG] [useDeferredValue] Messages deferred by 1 (188→189)
+2026-03-05T15:16:16.622Z [DEBUG] [useDeferredValue] Messages deferred by 1 (189→190)
+2026-03-05T15:16:17.631Z [DEBUG] [useDeferredValue] Messages deferred by 1 (190→191)
+2026-03-05T15:16:18.638Z [DEBUG] [useDeferredValue] Messages deferred by 1 (191→192)
+2026-03-05T15:16:19.651Z [DEBUG] [useDeferredValue] Messages deferred by 1 (192→193)
+2026-03-05T15:16:20.655Z [DEBUG] [useDeferredValue] Messages deferred by 1 (193→194)
+2026-03-05T15:16:21.671Z [DEBUG] [useDeferredValue] Messages deferred by 1 (194→195)
+2026-03-05T15:16:22.675Z [DEBUG] [useDeferredValue] Messages deferred by 1 (195→196)
+2026-03-05T15:16:23.673Z [DEBUG] [useDeferredValue] Messages deferred by 1 (196→197)
+2026-03-05T15:16:24.681Z [DEBUG] [useDeferredValue] Messages deferred by 1 (197→198)
+2026-03-05T15:16:25.681Z [DEBUG] [useDeferredValue] Messages deferred by 1 (198→199)
+2026-03-05T15:16:26.692Z [DEBUG] [useDeferredValue] Messages deferred by 1 (199→200)
+2026-03-05T15:16:27.698Z [DEBUG] [useDeferredValue] Messages deferred by 1 (200→201)
+2026-03-05T15:16:28.707Z [DEBUG] [useDeferredValue] Messages deferred by 1 (201→202)
+2026-03-05T15:16:29.715Z [DEBUG] [useDeferredValue] Messages deferred by 1 (202→203)
+2026-03-05T15:16:30.724Z [DEBUG] [useDeferredValue] Messages deferred by 1 (203→204)
+2026-03-05T15:16:31.723Z [DEBUG] [useDeferredValue] Messages deferred by 1 (204→205)
+2026-03-05T15:16:32.746Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:16:32.752Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:16:32.753Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:16:32.753Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:16:32.762Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:16:32.762Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:16:32.762Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:16:32.762Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:16:32.772Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:16:32.772Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:16:32.772Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:16:32.772Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:16:32.779Z [DEBUG] [useDeferredValue] Messages deferred by 1 (205→206)
+2026-03-05T15:16:32.830Z [DEBUG] High write ratio: blit=0, write=7018 (100.0% writes), screen=150x120
+2026-03-05T15:16:32.898Z [DEBUG] autocompact: tokens=61633 threshold=167000 effectiveWindow=180000
+2026-03-05T15:16:32.899Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:16:32.985Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:16:32.987Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:16:32.987Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:16:32.988Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:16:33.643Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:16:35.771Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:16:36.457Z [DEBUG] executePreToolHooks called for tool: TaskOutput
+2026-03-05T15:16:36.458Z [DEBUG] Getting matching hook commands for PreToolUse with query: TaskOutput
+2026-03-05T15:16:36.458Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:16:36.458Z [DEBUG] Matched 0 unique hooks for query "TaskOutput" (0 before deduplication)
+2026-03-05T15:16:36.462Z [DEBUG] [useDeferredValue] Messages deferred by 1 (206→207)
+2026-03-05T15:16:36.483Z [DEBUG] High write ratio: blit=0, write=7066 (100.0% writes), screen=151x120
+2026-03-05T15:16:36.499Z [DEBUG] [useDeferredValue] Messages deferred by 1 (207→208)
+2026-03-05T15:16:36.510Z [DEBUG] [useDeferredValue] Messages deferred by 1 (207→208)
+2026-03-05T15:16:44.026Z [DEBUG] BigQuery metrics exported successfully
+2026-03-05T15:16:44.026Z [DEBUG] BigQuery API Response: {
+  "accepted_count": 15,
+  "rejected_count": 0
+}
+2026-03-05T15:16:52.214Z [DEBUG] [onCancel] focusedInputDialog=undefined streamMode=tool-use
+2026-03-05T15:16:52.269Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: TaskOutput
+2026-03-05T15:16:52.269Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:16:52.269Z [DEBUG] Matched 0 unique hooks for query "TaskOutput" (0 before deduplication)
+2026-03-05T15:16:52.301Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723812301
+2026-03-05T15:16:52.302Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:16:52.304Z [DEBUG] Temp file written successfully, size: 4363 bytes
+2026-03-05T15:16:52.304Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:16:52.304Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723812301 to C:\Users\trade\.claude.json
+2026-03-05T15:16:52.306Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:16:52.322Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723812322
+2026-03-05T15:16:52.322Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:16:52.323Z [DEBUG] Temp file written successfully, size: 4388 bytes
+2026-03-05T15:16:52.324Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:16:52.324Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723812322 to C:\Users\trade\.claude.json
+2026-03-05T15:16:52.326Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:16:52.338Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723812338
+2026-03-05T15:16:52.338Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:16:52.340Z [DEBUG] Temp file written successfully, size: 4412 bytes
+2026-03-05T15:16:52.340Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:16:52.340Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723812338 to C:\Users\trade\.claude.json
+2026-03-05T15:16:52.343Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:16:52.366Z [DEBUG] [useDeferredValue] Messages deferred by 2 (208→210)
+2026-03-05T15:17:09.507Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723829506
+2026-03-05T15:17:09.507Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:17:09.507Z [DEBUG] Temp file written successfully, size: 4412 bytes
+2026-03-05T15:17:09.507Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:17:09.507Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723829506 to C:\Users\trade\.claude.json
+2026-03-05T15:17:09.508Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:17:09.522Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:17:09.522Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:17:09.522Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:17:09.522Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:17:09.528Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-03-05T15:17:09.528Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:09.528Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:17:09.534Z [DEBUG] [useDeferredValue] Messages deferred by 1 (210→211)
+2026-03-05T15:17:09.552Z [DEBUG] Loading skills from: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\trade\.claude\skills, project=[]
+2026-03-05T15:17:09.611Z [DEBUG] Loaded 12 unique skills (12 unconditional, 0 conditional, managed: 0, user: 12, project: 0, additional: 0, legacy commands: 0)
+2026-03-05T15:17:09.613Z [DEBUG] getSkills returning: 12 skill dir commands, 0 plugin skills, 3 bundled skills
+2026-03-05T15:17:09.629Z [DEBUG] autocompact: tokens=61956 threshold=167000 effectiveWindow=180000
+2026-03-05T15:17:09.630Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:17:09.636Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:17:09.637Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:17:09.637Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:17:09.637Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:17:12.077Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:17:12.782Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:17:12.783Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:17:12.783Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:12.783Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:17:12.793Z [DEBUG] [useDeferredValue] Messages deferred by 1 (211→212)
+2026-03-05T15:17:12.820Z [DEBUG] High write ratio: blit=0, write=7193 (100.0% writes), screen=157x120
+2026-03-05T15:17:12.823Z [DEBUG] [useDeferredValue] Messages deferred by 1 (211→212)
+2026-03-05T15:17:12.843Z [DEBUG] [useDeferredValue] Messages deferred by 1 (211→212)
+2026-03-05T15:17:12.866Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-03-05T15:17:12.866Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:17:12.866Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-03-05T15:17:12.868Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:17:12.868Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:17:12.868Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:17:12.868Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:17:12.871Z [DEBUG] autocompact: tokens=62956 threshold=167000 effectiveWindow=180000
+2026-03-05T15:17:12.871Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:17:12.879Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:17:12.880Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:17:12.880Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:17:12.881Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:17:12.891Z [DEBUG] [useDeferredValue] Messages deferred by 3 (212→215)
+2026-03-05T15:17:14.467Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:17:24.424Z [DEBUG] [useDeferredValue] Messages deferred by 1 (215→216)
+2026-03-05T15:17:24.533Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-03-05T15:17:24.533Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:24.533Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:17:24.533Z [DEBUG] autocompact: tokens=63748 threshold=167000 effectiveWindow=180000
+2026-03-05T15:17:24.535Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:17:24.541Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:17:24.541Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:17:24.541Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:17:24.542Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:17:24.560Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723844560
+2026-03-05T15:17:24.560Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:17:24.560Z [DEBUG] Temp file written successfully, size: 4434 bytes
+2026-03-05T15:17:24.561Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:17:24.561Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723844560 to C:\Users\trade\.claude.json
+2026-03-05T15:17:24.562Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:17:24.566Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723844566
+2026-03-05T15:17:24.566Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:17:24.567Z [DEBUG] Temp file written successfully, size: 4471 bytes
+2026-03-05T15:17:24.567Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:17:24.567Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723844566 to C:\Users\trade\.claude.json
+2026-03-05T15:17:24.568Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:17:26.106Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:17:26.383Z [DEBUG] Forked agent [prompt_suggestion] received message: type=assistant
+2026-03-05T15:17:26.401Z [DEBUG] Getting matching hook commands for SubagentStop with query:
+2026-03-05T15:17:26.401Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:26.401Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:17:26.401Z [DEBUG] Forked agent [prompt_suggestion] finished: 1 messages, types=[assistant], totalUsage: input=295 output=9 cacheRead=62953 cacheCreate=517
+2026-03-05T15:17:26.403Z [DEBUG] [Speculation] enabled=false
+2026-03-05T15:17:33.306Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:17:33.306Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:17:33.306Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:17:33.306Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:17:33.308Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-03-05T15:17:33.308Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:33.308Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:17:33.309Z [DEBUG] FileHistory: Making snapshot for message 5803137c-a324-459d-bff5-fdb3877f718a
+2026-03-05T15:17:33.315Z [DEBUG] FileHistory: Added snapshot for 5803137c-a324-459d-bff5-fdb3877f718a, tracking 1 files
+2026-03-05T15:17:33.317Z [DEBUG] [useDeferredValue] Messages deferred by 1 (216→217)
+2026-03-05T15:17:33.333Z [DEBUG] autocompact: tokens=63473 threshold=167000 effectiveWindow=180000
+2026-03-05T15:17:33.334Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:17:33.337Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:17:33.337Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:17:33.337Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:17:33.337Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:17:33.342Z [DEBUG] [useDeferredValue] Messages deferred by 1 (216→217)
+2026-03-05T15:17:33.372Z [DEBUG] High write ratio: blit=0, write=8703 (100.0% writes), screen=199x120
+2026-03-05T15:17:35.141Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:17:45.715Z [DEBUG] [useDeferredValue] Messages deferred by 1 (217→218)
+2026-03-05T15:17:47.869Z [DEBUG] executePreToolHooks called for tool: AskUserQuestion
+2026-03-05T15:17:47.869Z [DEBUG] Getting matching hook commands for PreToolUse with query: AskUserQuestion
+2026-03-05T15:17:47.869Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:47.869Z [DEBUG] Matched 0 unique hooks for query "AskUserQuestion" (0 before deduplication)
+2026-03-05T15:17:47.870Z [DEBUG] executePermissionRequestHooks called for tool: AskUserQuestion
+2026-03-05T15:17:47.870Z [DEBUG] Getting matching hook commands for PermissionRequest with query: AskUserQuestion
+2026-03-05T15:17:47.870Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:47.870Z [DEBUG] Matched 0 unique hooks for query "AskUserQuestion" (0 before deduplication)
+2026-03-05T15:17:47.870Z [DEBUG] [useDeferredValue] Messages deferred by 1 (218→219)
+2026-03-05T15:17:47.894Z [DEBUG] High write ratio: blit=0, write=8996 (100.0% writes), screen=207x120
+2026-03-05T15:17:47.898Z [DEBUG] [useDeferredValue] Messages deferred by 1 (218→219)
+2026-03-05T15:17:47.900Z [DEBUG] [useDeferredValue] Messages deferred by 1 (218→219)
+2026-03-05T15:17:53.915Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-03-05T15:17:53.915Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:17:53.915Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-03-05T15:18:14.713Z [DEBUG] Getting matching hook commands for PostToolUse with query: AskUserQuestion
+2026-03-05T15:18:14.713Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:18:14.713Z [DEBUG] Matched 0 unique hooks for query "AskUserQuestion" (0 before deduplication)
+2026-03-05T15:18:14.715Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:18:14.715Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:18:14.715Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:18:14.715Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:18:14.717Z [DEBUG] autocompact: tokens=64216 threshold=167000 effectiveWindow=180000
+2026-03-05T15:18:14.718Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:18:14.724Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:18:14.724Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:18:14.724Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:18:14.725Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:18:14.734Z [DEBUG] [useDeferredValue] Messages deferred by 1 (219→220)
+2026-03-05T15:18:14.758Z [DEBUG] [useDeferredValue] Messages deferred by 1 (219→220)
+2026-03-05T15:18:14.760Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:18:16.739Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:18:20.307Z [DEBUG] [useDeferredValue] Messages deferred by 1 (220→221)
+2026-03-05T15:18:20.310Z [DEBUG] [useDeferredValue] Messages deferred by 1 (220→221)
+2026-03-05T15:18:20.356Z [DEBUG] [useDeferredValue] Messages deferred by 1 (221→222)
+2026-03-05T15:18:20.372Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-03-05T15:18:20.372Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:18:20.372Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:18:20.372Z [DEBUG] autocompact: tokens=64726 threshold=167000 effectiveWindow=180000
+2026-03-05T15:18:20.373Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:18:20.376Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:18:20.376Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:18:20.376Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:18:20.377Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:18:20.394Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723900394
+2026-03-05T15:18:20.394Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:18:20.395Z [DEBUG] Temp file written successfully, size: 4491 bytes
+2026-03-05T15:18:20.395Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:18:20.395Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723900394 to C:\Users\trade\.claude.json
+2026-03-05T15:18:20.395Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:18:20.400Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723900400
+2026-03-05T15:18:20.400Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:18:20.400Z [DEBUG] Temp file written successfully, size: 4520 bytes
+2026-03-05T15:18:20.400Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:18:20.400Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723900400 to C:\Users\trade\.claude.json
+2026-03-05T15:18:20.401Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:18:22.171Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:18:22.485Z [DEBUG] Forked agent [prompt_suggestion] received message: type=assistant
+2026-03-05T15:18:22.489Z [DEBUG] Getting matching hook commands for SubagentStop with query:
+2026-03-05T15:18:22.489Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:18:22.489Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:18:22.489Z [DEBUG] Forked agent [prompt_suggestion] finished: 1 messages, types=[assistant], totalUsage: input=295 output=13 cacheRead=64220 cacheCreate=226
+2026-03-05T15:18:22.489Z [DEBUG] [Speculation] enabled=false
+2026-03-05T15:18:25.018Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:18:25.018Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:18:25.018Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:18:25.018Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:18:25.019Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-03-05T15:18:25.019Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:18:25.019Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:18:25.020Z [DEBUG] FileHistory: Making snapshot for message cbc567d0-eb9d-41d9-b9d8-58b052a0de33
+2026-03-05T15:18:25.020Z [DEBUG] FileHistory: Added snapshot for cbc567d0-eb9d-41d9-b9d8-58b052a0de33, tracking 1 files
+2026-03-05T15:18:25.021Z [DEBUG] [useDeferredValue] Messages deferred by 1 (222→223)
+2026-03-05T15:18:25.038Z [DEBUG] autocompact: tokens=64459 threshold=167000 effectiveWindow=180000
+2026-03-05T15:18:25.039Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:18:25.043Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:18:25.043Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:18:25.043Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:18:25.043Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:18:25.050Z [DEBUG] [useDeferredValue] Messages deferred by 1 (222→223)
+2026-03-05T15:18:25.108Z [DEBUG] High write ratio: blit=0, write=8967 (100.0% writes), screen=206x120
+2026-03-05T15:18:26.723Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:18:29.986Z [DEBUG] [useDeferredValue] Messages deferred by 1 (223→224)
+2026-03-05T15:18:32.156Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-03-05T15:18:32.157Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-03-05T15:18:32.157Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:18:32.157Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:18:32.175Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python3 geo_ollama.py audit https://inplayitnow.netlify.app/ --model qwen3-coder:480b-cloud"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-03-05T15:18:32.175Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-03-05T15:18:32.176Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-03-05T15:18:32.176Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:18:32.176Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:18:32.176Z [DEBUG] [useDeferredValue] Messages deferred by 1 (224→225)
+2026-03-05T15:18:32.208Z [DEBUG] High write ratio: blit=0, write=9261 (100.0% writes), screen=213x120
+2026-03-05T15:18:32.211Z [DEBUG] [useDeferredValue] Messages deferred by 1 (224→225)
+2026-03-05T15:18:32.216Z [DEBUG] [useDeferredValue] Messages deferred by 1 (224→225)
+2026-03-05T15:18:32.219Z [DEBUG] [useDeferredValue] Messages deferred by 1 (224→225)
+2026-03-05T15:18:32.224Z [DEBUG] [useDeferredValue] Messages deferred by 1 (224→225)
+2026-03-05T15:18:35.547Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:18:35.547Z [DEBUG] Session environment not yet supported on Windows
+2026-03-05T15:18:35.547Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-03-05T15:18:35.613Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-03-05T15:18:35.614Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.f92; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:18:35.614Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:18:35.614Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:18:35.616Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-03-05T15:18:35.616Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:18:35.616Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-03-05T15:18:35.616Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:18:35.620Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:18:35.620Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:18:35.621Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:18:35.621Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:18:35.623Z [DEBUG] [useDeferredValue] Messages deferred by 1 (225→226)
+2026-03-05T15:18:35.645Z [DEBUG] autocompact: tokens=64884 threshold=167000 effectiveWindow=180000
+2026-03-05T15:18:35.645Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:18:35.653Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:18:35.654Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:18:35.654Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:18:35.654Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:18:36.184Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:18:36.427Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:18:36.427Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:18:36.427Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:18:37.224Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:18:38.951Z [DEBUG] [useDeferredValue] Messages deferred by 1 (226→227)
+2026-03-05T15:18:38.954Z [DEBUG] [useDeferredValue] Messages deferred by 1 (226→227)
+2026-03-05T15:18:38.960Z [DEBUG] [useDeferredValue] Messages deferred by 1 (226→227)
+2026-03-05T15:18:39.575Z [DEBUG] executePreToolHooks called for tool: TaskOutput
+2026-03-05T15:18:39.576Z [DEBUG] Getting matching hook commands for PreToolUse with query: TaskOutput
+2026-03-05T15:18:39.576Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:18:39.576Z [DEBUG] Matched 0 unique hooks for query "TaskOutput" (0 before deduplication)
+2026-03-05T15:18:39.578Z [DEBUG] [useDeferredValue] Messages deferred by 1 (227→228)
+2026-03-05T15:18:39.623Z [DEBUG] High write ratio: blit=0, write=9427 (100.0% writes), screen=213x120
+2026-03-05T15:18:39.626Z [DEBUG] [useDeferredValue] Messages deferred by 2 (227→229)
+2026-03-05T15:18:39.628Z [DEBUG] [useDeferredValue] Messages deferred by 2 (227→229)
+2026-03-05T15:18:39.647Z [DEBUG] [useDeferredValue] Messages deferred by 2 (227→229)
+2026-03-05T15:19:08.386Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772723948386
+2026-03-05T15:19:08.386Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:19:08.387Z [DEBUG] Temp file written successfully, size: 4548 bytes
+2026-03-05T15:19:08.387Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:19:08.387Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772723948386 to C:\Users\trade\.claude.json
+2026-03-05T15:19:08.389Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:21:43.930Z [DEBUG] BigQuery metrics exported successfully
+2026-03-05T15:21:43.930Z [DEBUG] BigQuery API Response: {
+  "accepted_count": 11,
+  "rejected_count": 0
+}
+2026-03-05T15:22:47.425Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772724167425
+2026-03-05T15:22:47.425Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:22:47.425Z [DEBUG] Temp file written successfully, size: 4548 bytes
+2026-03-05T15:22:47.425Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:22:47.425Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772724167425 to C:\Users\trade\.claude.json
+2026-03-05T15:22:47.425Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:22:47.489Z [DEBUG] Getting matching hook commands for PostToolUse with query: TaskOutput
+2026-03-05T15:22:47.489Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:22:47.489Z [DEBUG] Matched 0 unique hooks for query "TaskOutput" (0 before deduplication)
+2026-03-05T15:22:47.490Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:22:47.490Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:22:47.490Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:22:47.490Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:22:47.500Z [DEBUG] autocompact: tokens=65831 threshold=167000 effectiveWindow=180000
+2026-03-05T15:22:47.500Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:22:47.504Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:22:47.504Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:22:47.504Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:22:47.504Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:22:47.507Z [DEBUG] [useDeferredValue] Messages deferred by 2 (229→231)
+2026-03-05T15:22:50.098Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:22:53.009Z [DEBUG] [useDeferredValue] Messages deferred by 1 (231→232)
+2026-03-05T15:22:53.013Z [DEBUG] [useDeferredValue] Messages deferred by 1 (231→232)
+2026-03-05T15:22:53.809Z [DEBUG] [useDeferredValue] Messages deferred by 1 (232→233)
+2026-03-05T15:22:54.727Z [DEBUG] executePreToolHooks called for tool: Read
+2026-03-05T15:22:54.728Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-03-05T15:22:54.728Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:22:54.728Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-03-05T15:22:54.731Z [DEBUG] [useDeferredValue] Messages deferred by 1 (233→234)
+2026-03-05T15:22:54.756Z [DEBUG] High write ratio: blit=0, write=9823 (100.0% writes), screen=224x120
+2026-03-05T15:22:54.758Z [DEBUG] [useDeferredValue] Messages deferred by 1 (233→234)
+2026-03-05T15:22:54.766Z [DEBUG] [useDeferredValue] Messages deferred by 1 (233→234)
+2026-03-05T15:22:54.780Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-03-05T15:22:54.780Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:22:54.780Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-03-05T15:22:54.966Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.973Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.975Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.977Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.983Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.986Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.988Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.989Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.991Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.992Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:54.996Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:55.001Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:55.004Z [DEBUG] [useDeferredValue] Messages deferred by 3 (234→237)
+2026-03-05T15:22:56.703Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-03-05T15:22:56.704Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-03-05T15:22:56.704Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:22:56.704Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-03-05T15:22:56.705Z [DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+2026-03-05T15:22:56.705Z [DEBUG] executePermissionRequestHooks called for tool: Edit
+2026-03-05T15:22:56.706Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Edit
+2026-03-05T15:22:56.706Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:22:56.706Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-03-05T15:22:56.707Z [DEBUG] [useDeferredValue] Messages deferred by 1 (237→238)
+2026-03-05T15:22:56.714Z [DEBUG] Reading through symlink: E:/work 2026/Antigravity builds/claud code/geo-seo-claude/scripts/geo_ollama.py -> E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:22:56.736Z [DEBUG] High write ratio: blit=0, write=11454 (100.0% writes), screen=243x120
+2026-03-05T15:22:56.740Z [DEBUG] [useDeferredValue] Messages deferred by 1 (237→238)
+2026-03-05T15:22:56.742Z [DEBUG] [useDeferredValue] Messages deferred by 1 (237→238)
+2026-03-05T15:22:56.742Z [DEBUG] [useDeferredValue] Messages deferred by 1 (237→238)
+2026-03-05T15:22:56.754Z [DEBUG] [useDeferredValue] Messages deferred by 1 (237→238)
+2026-03-05T15:23:02.756Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-03-05T15:23:02.756Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:23:02.756Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-03-05T15:24:38.170Z [DEBUG] Writing to temp file: E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772724278170
+2026-03-05T15:24:38.170Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:24:38.171Z [DEBUG] Temp file written successfully, size: 30085 bytes
+2026-03-05T15:24:38.171Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:24:38.171Z [DEBUG] Renaming E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py.tmp.23256.1772724278170 to E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py
+2026-03-05T15:24:38.173Z [DEBUG] File E:\work 2026\Antigravity builds\claud code\geo-seo-claude\scripts\geo_ollama.py written atomically
+2026-03-05T15:24:38.177Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-03-05T15:24:38.177Z [DEBUG] Found 5 hook matchers in settings
+2026-03-05T15:24:38.177Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2026-03-05T15:24:38.178Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-03-05T15:24:38.178Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-03-05T15:24:38.178Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-03-05T15:24:38.178Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-03-05T15:24:38.179Z [DEBUG] autocompact: tokens=68887 threshold=167000 effectiveWindow=180000
+2026-03-05T15:24:38.180Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:24:38.185Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:24:38.185Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:24:38.185Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:24:38.186Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:24:38.190Z [DEBUG] [useDeferredValue] Messages deferred by 4 (238→242)
+2026-03-05T15:24:38.204Z [DEBUG] [useDeferredValue] Messages deferred by 4 (238→242)
+2026-03-05T15:24:38.205Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-03-05T15:24:40.551Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:24:48.771Z [DEBUG] [useDeferredValue] Messages deferred by 1 (242→243)
+2026-03-05T15:24:48.824Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-03-05T15:24:48.824Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:24:48.824Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:24:48.824Z [DEBUG] autocompact: tokens=69983 threshold=167000 effectiveWindow=180000
+2026-03-05T15:24:48.825Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-03-05T15:24:48.833Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.62.023; cc_entrypoint=cli; cch=00000;
+2026-03-05T15:24:48.833Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-05T15:24:48.833Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-05T15:24:48.834Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-05T15:24:48.845Z [DEBUG] [useDeferredValue] Messages deferred by 1 (243→244)
+2026-03-05T15:24:48.880Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772724288880
+2026-03-05T15:24:48.880Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:24:48.880Z [DEBUG] Temp file written successfully, size: 4576 bytes
+2026-03-05T15:24:48.881Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:24:48.881Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772724288880 to C:\Users\trade\.claude.json
+2026-03-05T15:24:48.882Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:24:48.888Z [DEBUG] Writing to temp file: C:\Users\trade\.claude.json.tmp.23256.1772724288888
+2026-03-05T15:24:48.888Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T15:24:48.889Z [DEBUG] Temp file written successfully, size: 4607 bytes
+2026-03-05T15:24:48.890Z [DEBUG] Applied original permissions to temp file
+2026-03-05T15:24:48.890Z [DEBUG] Renaming C:\Users\trade\.claude.json.tmp.23256.1772724288888 to C:\Users\trade\.claude.json
+2026-03-05T15:24:48.893Z [DEBUG] File C:\Users\trade\.claude.json written atomically
+2026-03-05T15:24:48.896Z [DEBUG] [useDeferredValue] Messages deferred by 1 (243→244)
+2026-03-05T15:24:50.657Z [DEBUG] Stream started - received first chunk
+2026-03-05T15:24:51.108Z [DEBUG] Forked agent [prompt_suggestion] received message: type=assistant
+2026-03-05T15:24:51.143Z [DEBUG] Getting matching hook commands for SubagentStop with query:
+2026-03-05T15:24:51.143Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:24:51.143Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-03-05T15:24:51.144Z [DEBUG] Forked agent [prompt_suggestion] finished: 1 messages, types=[assistant], totalUsage: input=295 output=10 cacheRead=69339 cacheCreate=366
+2026-03-05T15:24:51.145Z [DEBUG] [Speculation] enabled=false
+2026-03-05T15:25:48.880Z [DEBUG] Getting matching hook commands for Notification with query: idle_prompt
+2026-03-05T15:25:48.880Z [DEBUG] Found 0 hook matchers in settings
+2026-03-05T15:25:48.880Z [DEBUG] Matched 0 unique hooks for query "idle_prompt" (0 before deduplication)
+2026-03-05T15:26:43.938Z [DEBUG] BigQuery metrics exported successfully
+2026-03-05T15:26:43.938Z [DEBUG] BigQuery API Response: {
+  "accepted_count": 9,
+  "rejected_count": 0
+}
+2026-03-05T15:36:42.817Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T16:06:42.848Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T16:06:44.115Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T16:06:44.677Z [DEBUG] Policy limits: Fetched successfully
+2026-03-05T16:06:44.691Z [DEBUG] Writing to temp file: C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772726804683
+2026-03-05T16:06:44.695Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T16:06:44.697Z [DEBUG] Temp file written successfully, size: 86 bytes
+2026-03-05T16:06:44.698Z [DEBUG] Applied original permissions to temp file
+2026-03-05T16:06:44.698Z [DEBUG] Renaming C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772726804683 to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T16:06:44.700Z [DEBUG] File C:\Users\trade\.claude\policy-limits.json written atomically
+2026-03-05T16:06:44.700Z [DEBUG] Policy limits: Saved to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T16:06:44.700Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-03-05T16:06:44.705Z [DEBUG] Remote settings: No settings found (404)
+2026-03-05T16:24:43.425Z [DEBUG] npm view failed with code 1
+2026-03-05T16:24:43.426Z [DEBUG] npm stderr: (empty)
+2026-03-05T16:36:43.440Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T17:06:43.447Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T17:06:44.136Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T17:06:44.715Z [DEBUG] Policy limits: Fetched successfully
+2026-03-05T17:06:44.727Z [DEBUG] Writing to temp file: C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772730404726
+2026-03-05T17:06:44.731Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T17:06:44.733Z [DEBUG] Temp file written successfully, size: 86 bytes
+2026-03-05T17:06:44.734Z [DEBUG] Applied original permissions to temp file
+2026-03-05T17:06:44.734Z [DEBUG] Renaming C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772730404726 to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T17:06:44.737Z [DEBUG] File C:\Users\trade\.claude\policy-limits.json written atomically
+2026-03-05T17:06:44.737Z [DEBUG] Policy limits: Saved to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T17:06:44.737Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-03-05T17:06:44.739Z [DEBUG] Remote settings: No settings found (404)
+2026-03-05T17:24:43.466Z [DEBUG] npm view failed with code 1
+2026-03-05T17:24:43.467Z [DEBUG] npm stderr: (empty)
+2026-03-05T17:36:43.471Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T18:06:43.260Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T18:06:44.137Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T18:06:44.526Z [DEBUG] Policy limits: Fetched successfully
+2026-03-05T18:06:44.537Z [DEBUG] Writing to temp file: C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772734004537
+2026-03-05T18:06:44.541Z [DEBUG] Preserving file permissions: 100666
+2026-03-05T18:06:44.542Z [DEBUG] Temp file written successfully, size: 86 bytes
+2026-03-05T18:06:44.543Z [DEBUG] Applied original permissions to temp file
+2026-03-05T18:06:44.543Z [DEBUG] Renaming C:\Users\trade\.claude\policy-limits.json.tmp.23256.1772734004537 to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T18:06:44.545Z [DEBUG] File C:\Users\trade\.claude\policy-limits.json written atomically
+2026-03-05T18:06:44.545Z [DEBUG] Policy limits: Saved to C:\Users\trade\.claude\policy-limits.json
+2026-03-05T18:06:44.545Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-03-05T18:06:44.583Z [DEBUG] Remote settings: No settings found (404)

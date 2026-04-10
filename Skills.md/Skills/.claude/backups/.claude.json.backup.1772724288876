@@ -1,0 +1,142 @@
+{
+  "numStartups": 2,
+  "installMethod": "global",
+  "autoUpdates": false,
+  "hasSeenTasksHint": true,
+  "customApiKeyResponses": {
+    "approved": [
+      "Zeex3oLdGMA-_LpkygAA"
+    ],
+    "rejected": []
+  },
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "plan-mode-for-complex-tasks": 1,
+    "memory-command": 2,
+    "theme-command": 2,
+    "status-line": 2,
+    "enter-to-steer-in-relatime": 2,
+    "todo-list": 2,
+    "install-github-app": 2
+  },
+  "promptQueueUseCount": 7,
+  "cachedStatsigGates": {
+    "tengu_disable_bypass_permissions_mode": false,
+    "tengu_tool_pear": false
+  },
+  "cachedGrowthBookFeatures": {
+    "tengu_mcp_tool_search": true,
+    "tengu_scratch": false,
+    "tengu_1p_event_batch_config": {
+      "scheduledDelayMillis": 10000,
+      "maxExportBatchSize": 400,
+      "maxQueueSize": 8192
+    },
+    "tengu_event_sampling_config": {},
+    "tengu_log_segment_events": false,
+    "tengu_log_datadog_events": true,
+    "tengu_marble_anvil": true,
+    "tengu_tool_pear": false,
+    "tengu_scarf_coffee": false,
+    "tengu_keybinding_customization_release": true,
+    "tengu_slate_nexus": true,
+    "tengu_penguins_enabled": true,
+    "tengu_thinkback": false,
+    "tengu_pid_based_version_locking": true,
+    "tengu_chomp_inflection": false,
+    "tengu_marble_sandcastle": true,
+    "tengu_streaming_text": false,
+    "tengu_silver_lantern": false,
+    "tengu-top-of-feed-tip": {
+      "tip": "",
+      "color": ""
+    },
+    "tengu_pr_status_cli": true,
+    "tengu_ccr_bridge": false,
+    "tengu_mcp_elicitation": false,
+    "tengu_post_compact_survey": false,
+    "tengu_copper_lantern": false,
+    "tengu_claudeai_mcp_connectors": true,
+    "tengu_pebble_leaf_prune": false,
+    "enhanced_telemetry_beta": false,
+    "tengu_birch_mist": true,
+    "tengu_tool_search_unsupported_models": [
+      "haiku"
+    ],
+    "tengu_system_prompt_global_cache": true,
+    "tengu_attribution_header": true,
+    "tengu_mulberry_fog": false,
+    "tengu_coral_fern": false,
+    "tengu_bergotte_lantern": false,
+    "tengu_swann_brevity": "focused",
+    "tengu_moth_copse": false,
+    "tengu_cache_plum_violet": true,
+    "tengu_streaming_tool_execution2": true,
+    "tengu_coral_whistle": false,
+    "tengu_fgts": false,
+    "tengu_plan_mode_interview_phase": false,
+    "tengu_session_memory": false,
+    "tengu_plum_vx3": true,
+    "tengu_disable_streaming_to_non_streaming_fallback": false,
+    "tengu_oak_drum": false,
+    "tengu_tool_input_aliasing": false,
+    "tengu_amber_quartz": false,
+    "tengu_permission_explainer": true,
+    "tengu_destructive_command_warning": false,
+    "tengu_amber_prism": false
+  },
+  "firstStartTime": "2025-10-18T18:42:33.063Z",
+  "userID": "f4d94da9ec00434cd4810ac5ea3c3191cc767fe8e2c5bc3b2e57a5a795c4f1bd",
+  "sonnet45MigrationComplete": true,
+  "changelogLastFetched": 1772181653047,
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "cachedChromeExtensionInstalled": false,
+  "autoUpdatesProtectedForNative": true,
+  "clientDataCache": {
+    "data": null,
+    "timestamp": 1772181251536
+  },
+  "oauthAccount": {
+    "accountUuid": "8d8e4a02-2f42-4452-b0d5-befe122305c0",
+    "emailAddress": "digitaldoctors.sales@gmail.com",
+    "organizationUuid": "76c2c3db-f75b-4e43-9749-6c3cb8be2522",
+    "hasExtraUsageEnabled": false,
+    "accountCreatedAt": "2024-06-19T06:24:19.594161Z",
+    "displayName": "Ayondeep",
+    "organizationRole": "admin",
+    "workspaceRole": null,
+    "organizationName": "Ayondeep‘s Individual Org"
+  },
+  "primaryApiKey": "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",
+  "shiftEnterKeyBindingInstalled": true,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.62",
+  "projects": {
+    "E:/work 2026/Antigravity builds/claud code": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false
+    }
+  },
+  "lastReleaseNotesSeen": "2.1.62",
+  "hasShownOpus46Notice": {
+    "76c2c3db-f75b-4e43-9749-6c3cb8be2522": true
+  },
+  "penguinModeOrgEnabled": true,
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "skillUsage": {
+    "geo-audit": {
+      "usageCount": 1,
+      "lastUsedAt": 1772181703026
+    }
+  },
+  "showSpinnerTree": false
+}

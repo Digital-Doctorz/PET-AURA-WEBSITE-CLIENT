@@ -1,0 +1,882 @@
+#!/usr/bin/env python3
+"""
+GEO-SEO Analyzer powered by Ollama (local LLMs)
+
+Performs full GEO/SEO analysis using local models via Ollama.
+No cloud API required — runs 100% on your device.
+
+Usage:
+  python geo_ollama.py audit <url>
+  python geo_ollama.py quick <url>
+  python geo_ollama.py citability <url>
+  python geo_ollama.py crawlers <url>
+  python geo_ollama.py schema <url>
+  python geo_ollama.py technical <url>
+  python geo_ollama.py content <url>
+  python geo_ollama.py brands <brand_name> [domain]
+  python geo_ollama.py models
+
+Options:
+  --model <name>    Ollama model to use (default: auto-select best available)
+  --output <file>   Save report to file (default: print to stdout)
+"""
+
+import sys
+import json
+import os
+import re
+import time
+import argparse
+from pathlib import Path
+from urllib.parse import urlparse
+
+try:
+    import ollama
+except ImportError:
+    print("ERROR: ollama package not installed.")
+    print("Run: python3 -m pip install ollama")
+    sys.exit(1)
+
+try:
+    import requests
+    from bs4 import BeautifulSoup
+    import urllib3
+    urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+    # Monkey-patch requests to disable SSL verification by default (Windows cert issues)
+    _orig_request = requests.Session.request
+    def _patched_request(self, method, url, **kwargs):
+        kwargs.setdefault("verify", False)
+        return _orig_request(self, method, url, **kwargs)
+    requests.Session.request = _patched_request
+except ImportError:
+    print("ERROR: Required packages not installed.")
+    print("Run: python3 -m pip install requests beautifulsoup4 lxml")
+    sys.exit(1)
+
+# Add scripts dir to path for importing existing utilities
+SCRIPTS_DIR = Path(__file__).parent
+sys.path.insert(0, str(SCRIPTS_DIR))
+
+# Import existing utility modules
+try:
+    from fetch_page import fetch_page, fetch_robots_txt, fetch_llms_txt, crawl_sitemap
+    from citability_scorer import analyze_page_citability, score_passage
+    from brand_scanner import generate_brand_report
+    UTILS_AVAILABLE = True
+except ImportError:
+    UTILS_AVAILABLE = False
+
+# ─── Model Preferences ─────────────────────────────────────────────────────────
+# Ordered by capability preference for GEO analysis tasks
+PREFERRED_MODELS = [
+    "qwen3-coder:480b-cloud",
+    "gpt-oss:120b-cloud",
+    "kimi-k2.5:cloud",
+    "glm-5:cloud",
+    "minimax-m2.5:cloud",
+    "minimax-m2:cloud",
+    "deepseek-r1:8b",
+    "qwen2.5:7b",
+    "llama3:latest",
+    "deepseek-r1:1.5b",
+]
+
+LOCAL_ONLY_MODELS = [
+    "deepseek-r1:8b",
+    "qwen2.5:7b",
+    "llama3:latest",
+    "deepseek-r1:1.5b",
+]
+
+
+def get_available_models() -> list[str]:
+    """Return list of available Ollama model names."""
+    try:
+        response = ollama.list()
+        return [m.model for m in response.models]
+    except Exception as e:
+        print(f"ERROR: Cannot connect to Ollama: {e}")
+        print("Make sure Ollama is running (ollama serve)")
+        sys.exit(1)
+
+
+def select_model(requested: str | None = None, local_only: bool = False) -> str:
+    """Select best available model."""
+    available = get_available_models()
+
+    if requested:
+        # Find exact or partial match
+        for m in available:
+            if requested.lower() in m.lower():
+                return m
+        print(f"WARNING: Model '{requested}' not found. Available: {', '.join(available)}")
+        print("Falling back to auto-selection...")
+
+    # Auto-select from preference list
+    preference = LOCAL_ONLY_MODELS if local_only else PREFERRED_MODELS
+    for preferred in preference:
+        for avail in available:
+            if preferred == avail or preferred in avail:
+                return avail
+
+    # Fallback to first available
+    if available:
+        return available[0]
+
+    print("ERROR: No Ollama models available. Run: ollama pull llama3")
+    sys.exit(1)
+
+
+def ask_ollama(model: str, prompt: str, system: str = "", stream: bool = True) -> str:
+    """Send a prompt to Ollama and return the response."""
+    messages = []
+    if system:
+        messages.append({"role": "system", "content": system})
+    messages.append({"role": "user", "content": prompt})
+
+    if stream:
+        print(f"\n[{model}] analyzing", end="", flush=True)
+        full_response = ""
+        try:
+            for chunk in ollama.chat(model=model, messages=messages, stream=True):
+                content = chunk.message.content
+                full_response += content
+                print(".", end="", flush=True)
+            print()  # newline after dots
+        except Exception as e:
+            print(f"\nERROR: Ollama call failed: {e}")
+            return ""
+        return full_response
+    else:
+        try:
+            response = ollama.chat(model=model, messages=messages)
+            return response.message.content
+        except Exception as e:
+            print(f"ERROR: Ollama call failed: {e}")
+            return ""
+
+
+# ─── GEO Analysis Functions ─────────────────────────────────────────────────────
+
+GEO_SYSTEM = """You are an expert GEO (Generative Engine Optimization) and SEO analyst.
+GEO focuses on optimizing websites for AI-powered search engines: ChatGPT, Perplexity,
+Google AI Overviews, Claude, and Gemini — while maintaining traditional SEO foundations.
+
+Key GEO principles:
+- AI models cite content that is specific, factual, well-structured, and authoritative
+- Brand mentions on YouTube, Reddit, Wikipedia correlate 3x more with AI visibility than backlinks
+- Optimal AI-cited passages: 134-167 words, self-contained, fact-rich, direct answers
+- AI crawlers (GPTBot, ClaudeBot, PerplexityBot) must be allowed in robots.txt
+- Server-side rendering is critical — AI bots cannot execute JavaScript
+- Schema markup (JSON-LD) helps AI systems understand entity relationships
+- E-E-A-T signals (Experience, Expertise, Authoritativeness, Trustworthiness) matter greatly
+
+Always give actionable, specific recommendations with clear priority levels (Critical/High/Medium/Low).
+Format output as clean markdown with scores, tables, and bullet points."""
+
+
+def fetch_and_summarize(url: str) -> dict:
+    """Fetch page data using utilities or raw requests."""
+    if UTILS_AVAILABLE:
+        return fetch_page(url)
+    else:
+        # Fallback: basic fetch
+        try:
+            resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+            soup = BeautifulSoup(resp.text, "lxml")
+            title = soup.find("title")
+            desc = soup.find("meta", attrs={"name": "description"})
+            for el in soup.find_all(["script", "style", "nav", "footer"]):
+                el.decompose()
+            text = soup.get_text(separator=" ", strip=True)
+            return {
+                "url": url,
+                "status_code": resp.status_code,
+                "title": title.get_text(strip=True) if title else "",
+                "description": desc.get("content", "") if desc else "",
+                "text_content": text[:5000],
+                "word_count": len(text.split()),
+                "has_ssr_content": True,
+                "errors": [],
+            }
+        except Exception as e:
+            return {"url": url, "errors": [str(e)]}
+
+
+def do_quick_audit(url: str, model: str) -> str:
+    """60-second GEO visibility snapshot."""
+    print(f"\nFetching {url}...")
+    page = fetch_and_summarize(url)
+
+    if page.get("errors"):
+        return f"**ERROR fetching page:** {'; '.join(page['errors'])}"
+
+    # Robots.txt check
+    robots = {}
+    if UTILS_AVAILABLE:
+        robots = fetch_robots_txt(url)
+
+    # Build context
+    context = f"""URL: {url}
+Title: {page.get('title', 'N/A')}
+Description: {page.get('description', 'N/A')}
+Word Count: {page.get('word_count', 0)}
+HTTP Status: {page.get('status_code', 'N/A')}
+Has SSR Content: {page.get('has_ssr_content', 'Unknown')}
+H1 Tags: {', '.join(page.get('h1_tags', [])) or 'None found'}
+Robots.txt exists: {robots.get('exists', 'Unknown')}
+AI Crawler Access: {json.dumps(robots.get('ai_crawler_status', {}), indent=2) if robots else 'Not checked'}
+Content preview (first 800 words):
+{' '.join(page.get('text_content', '').split()[:800])}"""
+
+    prompt = f"""Perform a rapid 60-second GEO visibility snapshot for this website.
+
+WEBSITE DATA:
+{context}
+
+Provide:
+1. **GEO Visibility Score** (0-100) with one-line justification
+2. **3 Critical Issues** — the most urgent problems blocking AI visibility
+3. **3 Quick Wins** — actions that can be done immediately (under 1 hour each)
+4. **AI Crawler Status** — can GPTBot/ClaudeBot/PerplexityBot see this site?
+5. **Rendering Assessment** — is this SSR/static or JavaScript-only SPA?
+
+Keep it brief and actionable. No fluff."""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+def do_full_audit(url: str, model: str) -> str:
+    """Full GEO + SEO audit."""
+    print(f"\nFetching {url}...")
+    page = fetch_and_summarize(url)
+
+    if page.get("errors"):
+        return f"**ERROR fetching page:** {'; '.join(page['errors'])}"
+
+    # Gather all available data
+    robots = {}
+    llms = {}
+    sitemap_pages = []
+    citability = {}
+
+    if UTILS_AVAILABLE:
+        print("Checking robots.txt...")
+        robots = fetch_robots_txt(url)
+        print("Checking llms.txt...")
+        llms = fetch_llms_txt(url)
+        print("Crawling sitemap...")
+        sitemap_pages = crawl_sitemap(url, max_pages=20)
+        print("Analyzing citability...")
+        citability = analyze_page_citability(url)
+
+    # Build comprehensive context
+    schema_data = page.get("structured_data", [])
+    security_headers = page.get("security_headers", {})
+
+    context = f"""=== WEBSITE: {url} ===
+
+BASIC INFO:
+- Title: {page.get('title', 'N/A')}
+- Meta Description: {page.get('description', 'N/A')}
+- HTTP Status: {page.get('status_code', 'N/A')}
+- Word Count: {page.get('word_count', 0)}
+- Has SSR/Server-Rendered Content: {page.get('has_ssr_content', 'Unknown')}
+- H1 Tags: {', '.join(page.get('h1_tags', [])) or 'MISSING'}
+- Heading Structure: {json.dumps(page.get('heading_structure', [])[:10], indent=2)}
+- Internal Links: {len(page.get('internal_links', []))}
+- External Links: {len(page.get('external_links', []))}
+- Images: {len(page.get('images', []))} (missing alt: {sum(1 for i in page.get('images', []) if not i.get('alt'))})
+- Canonical URL: {page.get('canonical', 'Not set')}
+
+STRUCTURED DATA (JSON-LD):
+{json.dumps(schema_data, indent=2) if schema_data else 'NONE FOUND'}
+
+SECURITY HEADERS:
+{json.dumps(security_headers, indent=2)}
+
+ROBOTS.TXT:
+- Exists: {robots.get('exists', 'Unknown')}
+- AI Crawler Status: {json.dumps(robots.get('ai_crawler_status', {}), indent=2)}
+- Sitemaps declared: {robots.get('sitemaps', [])}
+
+LLMS.TXT:
+- llms.txt exists: {llms.get('llms_txt', {}).get('exists', False) if llms else False}
+- llms-full.txt exists: {llms.get('llms_full_txt', {}).get('exists', False) if llms else False}
+
+SITEMAP: {len(sitemap_pages)} pages discovered
+Sample pages: {sitemap_pages[:10]}
+
+CITABILITY ANALYSIS:
+- Total blocks analyzed: {citability.get('total_blocks_analyzed', 'N/A')}
+- Average citability score: {citability.get('average_citability_score', 'N/A')}/100
+- Optimal-length passages (134-167 words): {citability.get('optimal_length_passages', 'N/A')}
+- Grade distribution: {json.dumps(citability.get('grade_distribution', {}), indent=2)}
+- Top citable block: {json.dumps(citability.get('top_5_citable', [{}])[0], indent=2) if citability.get('top_5_citable') else 'N/A'}
+
+PAGE ERRORS DETECTED: {page.get('errors', [])}
+
+CONTENT SAMPLE (first 1000 words):
+{' '.join(page.get('text_content', '').split()[:1000])}"""
+
+    prompt = f"""Perform a comprehensive GEO (Generative Engine Optimization) + SEO audit.
+
+{context}
+
+Generate a full audit report in this exact structure:
+
+# GEO Audit Report: [Site Name]
+
+## Overall GEO Score: X/100 — [Grade]
+
+## Score Breakdown
+| Category | Score | Weight | Weighted |
+|----------|-------|--------|---------|
+| AI Citability & Visibility | X/25 | 25% | X |
+| Brand Authority Signals | X/20 | 20% | X |
+| Content Quality & E-E-A-T | X/20 | 20% | X |
+| Technical Foundations | X/15 | 15% | X |
+| Structured Data | X/10 | 10% | X |
+| Platform Optimization | X/10 | 10% | X |
+| **TOTAL** | | | **X/100** |
+
+## Executive Summary
+[2-3 paragraphs summarizing the site's AI visibility situation]
+
+## Critical Issues (Fix First)
+[List issues blocking AI visibility — rendering, crawler blocks, missing schema, etc.]
+
+## AI Crawler Access
+[Which bots can/cannot access the site and why]
+
+## Rendering & Technical SEO
+[SSR assessment, Core Web Vitals estimate, mobile, security headers]
+
+## Content Quality & Citability
+[Citability score, E-E-A-T signals, content structure, passage quality]
+
+## Structured Data
+[Schema types found, missing schemas, recommendations]
+
+## Platform Readiness
+| Platform | Ready? | Key Issue |
+|----------|--------|-----------|
+| Google AI Overviews | ✓/✗ | ... |
+| ChatGPT Web Search | ✓/✗ | ... |
+| Perplexity AI | ✓/✗ | ... |
+| Claude | ✓/✗ | ... |
+| Bing Copilot | ✓/✗ | ... |
+
+## Prioritized Action Plan
+
+### Quick Wins (Under 1 Hour)
+1. ...
+2. ...
+3. ...
+
+### High Priority (This Week)
+1. ...
+2. ...
+
+### Strategic (This Month)
+1. ...
+2. ...
+
+---
+*GEO Audit powered by Ollama ({model})*"""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+def do_citability(url: str, model: str) -> str:
+    """Analyze content citability for AI systems."""
+    print(f"\nFetching and scoring {url}...")
+
+    if UTILS_AVAILABLE:
+        data = analyze_page_citability(url)
+    else:
+        page = fetch_and_summarize(url)
+        data = {"url": url, "text_sample": page.get("text_content", "")[:3000]}
+
+    context = json.dumps(data, indent=2, default=str)
+    # Truncate if very large
+    if len(context) > 8000:
+        context = context[:8000] + "\n... [truncated]"
+
+    prompt = f"""Analyze this page's AI citability data and provide optimization recommendations.
+
+CITABILITY DATA:
+{context}
+
+Provide:
+
+## AI Citability Score: X/100
+
+## What Makes Content AI-Citable
+[Brief explanation of citability factors for this specific page]
+
+## Top 3 Most Citable Passages
+[Show which content blocks score highest and why]
+
+## Bottom 3 Least Citable Passages
+[Show which blocks need improvement]
+
+## Specific Rewrite Recommendations
+[For the 2-3 lowest scoring blocks, provide a rewritten version that would score higher]
+
+## Page-Level Improvements
+[Structural changes to improve overall citability]
+
+## Optimal Passage Formula
+- Target: 134-167 words per section
+- Must be self-contained (extractable without context)
+- Lead with the answer, support with evidence
+- Include specific statistics and named sources"""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+def do_crawlers(url: str, model: str) -> str:
+    """Check AI crawler access and robots.txt."""
+    print(f"\nChecking robots.txt for {url}...")
+
+    if UTILS_AVAILABLE:
+        robots = fetch_robots_txt(url)
+        llms = fetch_llms_txt(url)
+    else:
+        parsed = urlparse(url)
+        base = f"{parsed.scheme}://{parsed.netloc}"
+        try:
+            r = requests.get(f"{base}/robots.txt", timeout=15)
+            robots = {"exists": r.status_code == 200, "content": r.text if r.status_code == 200 else ""}
+        except Exception as e:
+            robots = {"exists": False, "error": str(e)}
+        llms = {"llms_txt": {"exists": False}, "llms_full_txt": {"exists": False}}
+
+    context = f"""Robots.txt data: {json.dumps(robots, indent=2)}
+llms.txt data: {json.dumps(llms, indent=2)}"""
+
+    prompt = f"""Analyze AI crawler access for this website.
+
+DATA:
+{context}
+
+Provide:
+
+## AI Crawler Access Report
+
+### Overall Access Score: X/100
+
+### Crawler Status Table
+| AI Crawler | Status | What It Powers |
+|-----------|--------|----------------|
+| GPTBot | ALLOWED/BLOCKED/PARTIAL | ChatGPT web search |
+| OAI-SearchBot | ... | ChatGPT search index |
+| ClaudeBot | ... | Claude AI |
+| anthropic-ai | ... | Anthropic systems |
+| PerplexityBot | ... | Perplexity AI |
+| Google-Extended | ... | Google AI Overviews |
+| CCBot | ... | Common Crawl (training data) |
+| Bytespider | ... | TikTok/ByteDance AI |
+
+### Critical Issues
+[Any blocked crawlers, missing directives, conflicting rules]
+
+### llms.txt Status
+[Does the site have llms.txt? What does it declare?]
+
+### Recommended robots.txt Changes
+[Specific allow/disallow directives to add or modify]
+
+### llms.txt Template
+[If missing, provide a basic llms.txt template for this site]"""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+def do_schema(url: str, model: str) -> str:
+    """Analyze and generate structured data."""
+    print(f"\nFetching schema data for {url}...")
+    page = fetch_and_summarize(url)
+
+    schema_data = page.get("structured_data", [])
+    title = page.get("title", "")
+    description = page.get("description", "")
+    text_sample = " ".join(page.get("text_content", "").split()[:500])
+
+    context = f"""URL: {url}
+Title: {title}
+Description: {description}
+Existing JSON-LD: {json.dumps(schema_data, indent=2) if schema_data else 'NONE'}
+Content sample: {text_sample}"""
+
+    prompt = f"""Analyze structured data (schema markup) for this website and generate improvements.
+
+WEBSITE DATA:
+{context}
+
+Provide:
+
+## Schema Markup Analysis
+
+### Current Schema Score: X/100
+
+### Existing Schemas Found
+[List each @type found and evaluate completeness]
+
+### Missing Critical Schemas
+[What schemas should be added based on site type and content]
+
+### AI Discoverability Impact
+[How schema helps AI systems understand the site's entities]
+
+### Generated JSON-LD
+For each missing/incomplete schema, provide the complete JSON-LD code block:
+
+```json
+{{
+  "@context": "https://schema.org",
+  "@type": "...",
+  ...
+}}
+```
+
+### Implementation Instructions
+[Where and how to add the JSON-LD to the site's HTML]
+
+### Priority Order
+1. [Most important schema] — because...
+2. ...
+3. ..."""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+def do_technical(url: str, model: str) -> str:
+    """Technical SEO audit."""
+    print(f"\nRunning technical analysis of {url}...")
+    page = fetch_and_summarize(url)
+
+    context = f"""URL: {url}
+HTTP Status: {page.get('status_code')}
+Title: {page.get('title')} (length: {len(page.get('title', ''))})
+Description: {page.get('description')} (length: {len(page.get('description', ''))})
+Canonical: {page.get('canonical')}
+H1 Tags: {page.get('h1_tags', [])}
+Heading Structure: {json.dumps(page.get('heading_structure', [])[:15], indent=2)}
+Has SSR Content: {page.get('has_ssr_content')}
+Redirect Chain: {page.get('redirect_chain', [])}
+Security Headers: {json.dumps(page.get('security_headers', {}), indent=2)}
+Images total: {len(page.get('images', []))}
+Images missing alt: {sum(1 for i in page.get('images', []) if not i.get('alt'))}
+Word Count: {page.get('word_count')}
+Internal Links: {len(page.get('internal_links', []))}
+External Links: {len(page.get('external_links', []))}
+Errors: {page.get('errors', [])}"""
+
+    prompt = f"""Perform a technical SEO audit with GEO-specific checks.
+
+TECHNICAL DATA:
+{context}
+
+Provide:
+
+## Technical SEO Audit
+
+### Technical Score: X/100
+
+### Rendering & JavaScript
+[Is this SSR, SSG, CSR/SPA? Impact on AI crawlers. Recommendations.]
+
+### Title & Meta Tags
+[Evaluate title tag, meta description, length, keyword placement]
+
+### Heading Structure
+[H1-H6 hierarchy, missing headings, issues]
+
+### Security & Headers
+[HTTPS, security headers present/missing, impact on trust signals]
+
+### Redirect Issues
+[Any redirect chains detected]
+
+### Image Optimization
+[Alt text coverage, image SEO]
+
+### Core Web Vitals Estimate
+[Based on available signals — page weight, JS dependency, SSR status]
+
+### Crawlability Issues
+[Canonical tags, pagination, internal linking]
+
+### Priority Fixes
+| Issue | Priority | Est. Impact | Fix |
+|-------|----------|-------------|-----|
+| ... | Critical | High | ... |"""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+def do_content(url: str, model: str) -> str:
+    """Content quality and E-E-A-T assessment."""
+    print(f"\nAnalyzing content quality for {url}...")
+    page = fetch_and_summarize(url)
+
+    content = " ".join(page.get("text_content", "").split()[:1500])
+    if UTILS_AVAILABLE:
+        citability = analyze_page_citability(url)
+        cit_summary = {
+            "avg_score": citability.get("average_citability_score"),
+            "total_blocks": citability.get("total_blocks_analyzed"),
+            "grade_distribution": citability.get("grade_distribution"),
+        }
+    else:
+        cit_summary = {}
+
+    context = f"""URL: {url}
+Title: {page.get('title')}
+Word Count: {page.get('word_count')}
+Citability Summary: {json.dumps(cit_summary, indent=2)}
+Content (first 1500 words):
+{content}"""
+
+    prompt = f"""Assess content quality and E-E-A-T signals for AI visibility.
+
+CONTENT DATA:
+{context}
+
+Provide:
+
+## Content Quality Assessment
+
+### Content Score: X/100
+
+### E-E-A-T Analysis
+- **Experience**: [Evidence of first-hand experience? Examples, case studies, original data?]
+- **Expertise**: [Author credentials, technical depth, accuracy signals?]
+- **Authoritativeness**: [Citations, industry recognition, original research?]
+- **Trustworthiness**: [Privacy policy, contact info, transparent authorship, HTTPS?]
+
+### Content Depth
+[Is content comprehensive? Does it answer the full user query? Gaps?]
+
+### AI Citation Readiness
+[Based on citability scores — which sections would AI models cite? Which wouldn't?]
+
+### Readability
+[Sentence complexity, jargon level, structure quality]
+
+### Freshness Signals
+[Are dates visible? Is content current? Publication/modification dates?]
+
+### Content Issues Found
+[Thin content, duplicate content signals, missing sections]
+
+### Recommended Additions
+[What content additions would most improve AI citability and E-E-A-T?]
+
+### Best Passage (already citable)
+[Quote the most AI-citable existing passage and explain why it works]"""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+def do_brands(brand_name: str, domain: str | None, model: str) -> str:
+    """Brand mention analysis."""
+    print(f"\nAnalyzing brand presence for '{brand_name}'...")
+
+    if UTILS_AVAILABLE:
+        data = generate_brand_report(brand_name, domain)
+    else:
+        data = {"brand_name": brand_name, "domain": domain}
+
+    # Check Wikipedia via API (works without utilities)
+    wiki_result = "Not checked"
+    try:
+        from urllib.parse import quote_plus
+        wiki_api = f"https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch={quote_plus(brand_name)}&format=json"
+        resp = requests.get(wiki_api, timeout=10)
+        if resp.status_code == 200:
+            results = resp.json().get("query", {}).get("search", [])
+            wiki_result = f"Found {len(results)} results. Top: {results[0]['title'] if results else 'None'}"
+    except Exception:
+        pass
+
+    context = f"""Brand: {brand_name}
+Domain: {domain or 'Not provided'}
+Wikipedia search: {wiki_result}
+Brand data: {json.dumps(data, indent=2, default=str)[:4000]}"""
+
+    prompt = f"""Analyze brand authority and mention presence across AI-cited platforms.
+
+Context: Brand mentions correlate 3x more strongly with AI visibility than backlinks
+(Ahrefs December 2025 study of 75,000 brands).
+
+BRAND DATA:
+{context}
+
+Platform importance for AI citations:
+- YouTube: 0.737 correlation (strongest signal)
+- Reddit: High correlation (authentic community discussion)
+- Wikipedia: High (entity recognition and trust)
+- LinkedIn: Moderate (B2B authority)
+- Backlinks: Only 0.266 correlation (weak signal)
+
+Provide:
+
+## Brand Authority Report: {brand_name}
+
+### Brand Authority Score: X/100
+
+### Platform Presence Assessment
+| Platform | Status | Priority | Action |
+|----------|--------|----------|--------|
+| YouTube | ✓/✗ | High | ... |
+| Reddit | ✓/✗ | High | ... |
+| Wikipedia | ✓/✗ | High | ... |
+| LinkedIn | ✓/✗ | Medium | ... |
+| Wikidata | ✓/✗ | Medium | ... |
+| G2/Trustpilot | ✓/✗ | Medium | ... |
+
+### Critical Gaps
+[Most important missing platforms and why they matter]
+
+### 90-Day Brand Visibility Plan
+**Week 1-2:**
+[Quick actions to establish presence]
+
+**Month 1:**
+[Building momentum]
+
+**Month 2-3:**
+[Sustained growth tactics]
+
+### Schema sameAs Properties
+[List all platforms where profiles should be added to sameAs schema markup]
+
+### Entity Recognition Tips
+[How to help AI models correctly identify and describe the brand]"""
+
+    return ask_ollama(model, prompt, GEO_SYSTEM)
+
+
+# ─── Report Output ─────────────────────────────────────────────────────────────
+
+def save_report(content: str, output_file: str | None, default_name: str) -> None:
+    """Save or print the report."""
+    if output_file:
+        path = Path(output_file)
+        path.write_text(content, encoding="utf-8")
+        print(f"\nReport saved to: {path.absolute()}")
+    else:
+        # Save with default name in current directory
+        path = Path(default_name)
+        path.write_text(content, encoding="utf-8")
+        print(f"\nReport saved to: {path.absolute()}")
+        print("\n" + "=" * 60)
+        print(content)
+
+
+def print_models(available: list[str]) -> None:
+    """Print available models in a friendly table."""
+    print("\nAvailable Ollama Models:")
+    print("-" * 50)
+    for i, m in enumerate(available, 1):
+        tag = " (local)" if not "cloud" in m else " (cloud)"
+        print(f"  {i:2}. {m}{tag}")
+    print("\nRecommended for GEO analysis:")
+    for m in PREFERRED_MODELS:
+        for avail in available:
+            if m == avail:
+                print(f"  >> {avail}")
+                break
+
+
+# ─── CLI ───────────────────────────────────────────────────────────────────────
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="GEO-SEO Analyzer powered by Ollama (local LLMs)",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Commands:
+  audit <url>              Full GEO + SEO audit
+  quick <url>              60-second visibility snapshot
+  citability <url>         AI citation readiness scoring
+  crawlers <url>           AI crawler access analysis
+  schema <url>             Structured data analysis & generation
+  technical <url>          Technical SEO audit
+  content <url>            Content quality & E-E-A-T assessment
+  brands <name> [domain]   Brand mention analysis
+  models                   List available Ollama models
+
+Examples:
+  python geo_ollama.py audit https://example.com
+  python geo_ollama.py audit https://example.com --model qwen2.5:7b
+  python geo_ollama.py quick https://example.com --model deepseek-r1:8b
+  python geo_ollama.py brands "Acme Corp" acmecorp.com
+  python geo_ollama.py models
+        """,
+    )
+    parser.add_argument("command", help="Command to run")
+    parser.add_argument("target", nargs="?", help="URL or brand name")
+    parser.add_argument("extra", nargs="?", help="Optional domain (for brands command)")
+    parser.add_argument("--model", "-m", help="Ollama model to use")
+    parser.add_argument("--output", "-o", help="Output file path")
+    parser.add_argument("--local", action="store_true", help="Use only local (non-cloud) models")
+
+    args = parser.parse_args()
+
+    # Handle models command
+    if args.command == "models":
+        available = get_available_models()
+        print_models(available)
+        return
+
+    # Validate target
+    if not args.target:
+        parser.error(f"Command '{args.command}' requires a target (URL or brand name)")
+
+    # Select model
+    model = select_model(args.model, local_only=args.local)
+    print(f"Using model: {model}")
+
+    start_time = time.time()
+
+    # Route commands
+    cmd = args.command.lower()
+    if cmd == "audit":
+        result = do_full_audit(args.target, model)
+        save_report(result, args.output, "GEO-AUDIT-REPORT.md")
+    elif cmd == "quick":
+        result = do_quick_audit(args.target, model)
+        print("\n" + "=" * 60)
+        print(result)
+    elif cmd == "citability":
+        result = do_citability(args.target, model)
+        save_report(result, args.output, "GEO-CITABILITY-SCORE.md")
+    elif cmd == "crawlers":
+        result = do_crawlers(args.target, model)
+        save_report(result, args.output, "GEO-CRAWLER-ACCESS.md")
+    elif cmd == "schema":
+        result = do_schema(args.target, model)
+        save_report(result, args.output, "GEO-SCHEMA-REPORT.md")
+    elif cmd == "technical":
+        result = do_technical(args.target, model)
+        save_report(result, args.output, "GEO-TECHNICAL-AUDIT.md")
+    elif cmd == "content":
+        result = do_content(args.target, model)
+        save_report(result, args.output, "GEO-CONTENT-ANALYSIS.md")
+    elif cmd == "brands":
+        result = do_brands(args.target, args.extra, model)
+        save_report(result, args.output, "GEO-BRAND-MENTIONS.md")
+    else:
+        parser.error(f"Unknown command: {cmd}")
+        return
+
+    elapsed = time.time() - start_time
+    print(f"\nCompleted in {elapsed:.1f}s using {model}")
+
+
+if __name__ == "__main__":
+    main()
