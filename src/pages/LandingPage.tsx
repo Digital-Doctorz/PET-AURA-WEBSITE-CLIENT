@@ -16,10 +16,16 @@ export default function LandingPage() {
   const rightPupilRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
+    const movePupil = (eye: HTMLElement | null, pupil: HTMLElement | null, offsetX: number, offsetY: number) => {
+      if (!eye || !pupil) return
+      pupil.style.transform = `translate(calc(-50% + ${offsetX}px), calc(-50% + ${offsetY}px))`
+    }
+
     const handleMouseMove = (e: MouseEvent) => {
-      const movePupil = (eye: HTMLElement | null, pupil: HTMLElement | null) => {
-        if (!eye || !pupil) return
-        
+      if (window.innerWidth <= 768) return; // Skip on mobile
+      
+      const calcOffset = (eye: HTMLElement | null) => {
+        if (!eye) return { x: 0, y: 0 }
         const rect = eye.getBoundingClientRect()
         const eyeX = rect.left + rect.width / 2
         const eyeY = rect.top + rect.height / 2
@@ -29,19 +35,47 @@ export default function LandingPage() {
           Math.hypot(e.clientX - eyeX, e.clientY - eyeY) / 15,
           rect.width / 4
         )
-        
-        const x = Math.cos(angle) * distance
-        const y = Math.sin(angle) * distance
-        
-        pupil.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`
+        return { x: Math.cos(angle) * distance, y: Math.sin(angle) * distance }
       }
 
-      movePupil(leftEyeRef.current, leftPupilRef.current)
-      movePupil(rightEyeRef.current, rightPupilRef.current)
+      const leftOffset = calcOffset(leftEyeRef.current)
+      const rightOffset = calcOffset(rightEyeRef.current)
+
+      movePupil(leftEyeRef.current, leftPupilRef.current, leftOffset.x, leftOffset.y)
+      movePupil(rightEyeRef.current, rightPupilRef.current, rightOffset.x, rightOffset.y)
+    }
+
+    const handleScroll = () => {
+      if (window.innerWidth > 768) return; // Skip on desktop
+      
+      const eyeElement = leftEyeRef.current
+      if (!eyeElement) return
+
+      // Max pixels the pupil can move vertically inside the eye
+      const maxMove = eyeElement.getBoundingClientRect().height / 3.5;
+      const scrollY = window.scrollY;
+
+      // When the user scrolls down (scrollY increases), the page content moves UP.
+      // If we want the dog to "watch" the content scrolling by, the eyes should roll UP.
+      // E.g., offsetY becomes negative.
+      let offsetY = -(scrollY * 0.12);
+      
+      // Clamp the movement to stay within the eyeball
+      offsetY = Math.max(-maxMove, Math.min(maxMove, offsetY));
+      
+      movePupil(leftEyeRef.current, leftPupilRef.current, 0, offsetY)
+      movePupil(rightEyeRef.current, rightPupilRef.current, 0, offsetY)
     }
 
     window.addEventListener('mousemove', handleMouseMove)
-    return () => window.removeEventListener('mousemove', handleMouseMove)
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    
+    handleScroll() // Init for mobile on load
+    
+    return () => {
+      window.removeEventListener('mousemove', handleMouseMove)
+      window.removeEventListener('scroll', handleScroll)
+    }
   }, [])
 
   return (

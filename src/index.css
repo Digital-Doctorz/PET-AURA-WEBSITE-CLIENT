@@ -312,6 +312,14 @@ section {
   .hero-content h1 {
     font-size: 3rem;
   }
+  .content-lock {
+    width: max(100vw, calc(100vh * 2.1)) !important;
+    height: max(100vh, calc(100vw / 2.1)) !important;
+    left: 50% !important;
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translate(-45%, -50%) !important; /* Slide focal point without losing background fill */
+  }
 }
 
 @media (max-width: 768px) {
@@ -326,7 +334,7 @@ section {
 
   .hero-content {
     position: absolute;
-    top: 90px !important;  /* Higher up to clear face */
+    top: 170px !important;  /* Shift text far enough down to clear floating nav entirely */
     left: 50%;
     transform: translateX(-50%) translateY(0);
     width: 90%;
@@ -337,13 +345,14 @@ section {
     flex-direction: column;
     align-items: center;
     z-index: 50;
-    gap: 10px;
+    gap: 8px; /* Tighter gap so it fits above dog */
   }
   
   .hero-content h1 {
     font-size: 2.2rem;
     line-height: 1.1;
     margin-top: 4px;
+    text-shadow: 0 4px 15px rgba(255,255,255,1);
   }
 
   .hero-content .subtitle {
@@ -360,11 +369,12 @@ section {
   }
 
   .content-lock {
-    height: 85vh !important; /* Shrunk height slightly */
-    width: calc(85vh * 2.1) !important;
+    width: max(100vw, calc(100vh * 2.1)) !important;
+    height: max(100vh, calc(100vw / 2.1)) !important;
     left: 50% !important;
-    top: 55% !important; /* Pushed dog lower */
-    transform: translate(-50%, -50%) !important;
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translate(-58.8%, -50%) !important;
     opacity: 1;
   }
 
