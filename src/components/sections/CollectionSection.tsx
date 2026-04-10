@@ -41,12 +41,12 @@ export default function CollectionSection() {
   return (
     <section id="collections" className="py-32 bg-white overflow-hidden">
       <div className="max-w-[1400px] mx-auto px-8">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
-          <div className="space-y-6">
+        <div className="flex flex-col lg:flex-row justify-between items-center lg:items-end mb-16 lg:mb-20 gap-8 text-center lg:text-left">
+          <div className="space-y-4 md:space-y-6 flex flex-col items-center lg:items-start">
             <span className="inline-block px-4 py-1 bg-[#1A1A1A]/5 text-[#1A1A1A]/40 font-black text-xs tracking-[4px] rounded-full uppercase">
               Curated Collections
             </span>
-            <h2 className="text-5xl md:text-7xl font-black text-[#1A1A1A] leading-[0.9] uppercase font-['Outfit']">
+            <h2 className="text-5xl md:text-7xl font-black text-[#1A1A1A] leading-[0.9] uppercase font-['Outfit'] text-center lg:text-left">
               Featured <br /> <span className="text-[var(--primary)]">Essentials.</span>
             </h2>
           </div>
