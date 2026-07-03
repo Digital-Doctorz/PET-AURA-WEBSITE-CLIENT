@@ -1,4 +1,5 @@
 import { useParams, Link } from 'react-router-dom'
+import { useState } from 'react'
 import { Star, StarHalf, ShoppingBag, Heart, Share2, Leaf, WashingMachine, ArrowRight, UserCircle } from 'lucide-react'
 import FloatingNav from '../components/ui/floating-nav'
 import { HoverFooter } from '../components/ui/hover-footer'
@@ -7,7 +8,7 @@ const productsDatabase = {
   '1': {
     title: 'DryBath',
     brand: 'Copet Essentials',
-    price: '₹280.00',
+    price: '$24.99',
     description: 'Our DryBath formula is a revolutionary germicidal pet cleaner that deodorises and sanitises without the need for water. Perfect for quick clean-ups and maintaining coat health between full baths.',
     images: {
       main: '/products/drybath-main.png',
@@ -20,7 +21,7 @@ const productsDatabase = {
   '2': {
     title: 'BioClin - Pet-Safe Shelter Cleaner',
     brand: 'Home Hygiene',
-    price: '₹215.00',
+    price: '$18.99',
     description: 'BIOCLIN is a powerful pet-safe shelter cleaner designed to disinfect animal shelters and enclosures. Its anti-flu germicidal formula is ideal for kennels, catteries, and all pet housing spaces, ensuring a hygienic environment for your best friends.',
     images: {
       main: '/products/bioclin-main.png',
@@ -33,7 +34,7 @@ const productsDatabase = {
   '3': {
     title: 'Yummy Yummy',
     brand: 'Copet Treats',
-    price: '₹275.00',
+    price: '$22.50',
     description: 'Oven-fresh digestive biscuits crafted for easier digestion and happier tummies. These treats boost saliva production, promote dental health, and aid digestion using key ingredients like wheat flour, pumpkin, and ripe banana.',
     images: {
       main: '/products/yummyyummy-main.png',
@@ -46,7 +47,7 @@ const productsDatabase = {
   '4': {
     title: 'Sorbent',
     brand: 'Pure Care',
-    price: '₹270.00',
+    price: '$19.99',
     description: 'Sorbent is a premium pet skincare solution designed to absorb excess moisture and soothe irritated skin. Ideal for pets with sensitive skin or those prone to dampness-related issues.',
     images: {
       main: '/products/sorbent-main.png',
@@ -59,7 +60,7 @@ const productsDatabase = {
   '5': {
     title: 'CornGel',
     brand: 'Nature Tech',
-    price: '₹400.00',
+    price: '$29.99',
     description: 'A revolutionary corn-based gel litter that offers superior odor control and instant clumping. Eco-friendly, biodegradable, and gentle on paws.',
     images: {
       main: '/products/corngel-main.png',
@@ -72,7 +73,7 @@ const productsDatabase = {
   '6': {
     title: 'PeeOff',
     brand: 'Express Neutralizer',
-    price: '₹499.00',
+    price: '$35.00',
     description: 'Say goodbye to tough pet stains and odors with PeeOff. Our rapid-action formula neutralizes odors at the source without using harsh chemicals.',
     images: {
       main: '/products/peeoff-main.png',
@@ -85,7 +86,7 @@ const productsDatabase = {
   '7': {
     title: 'DEOPET',
     brand: 'Fragrance Care',
-    price: '₹370.00',
+    price: '$25.00',
     description: 'Infuse your pet\'s coat with a long-lasting, refreshing fragrance. DEOPET is formulated with natural extracts to keep your pets smelling fresh and floral.',
     images: {
       main: '/products/deopet-main.png',
@@ -94,15 +95,55 @@ const productsDatabase = {
     },
     tag: 'Luxury Fragrance',
     reviews: '88'
+  },
+  '8': {
+    title: 'Minty Fresh Dental Chews',
+    brand: 'Copet Treats',
+    price: '$15.99',
+    description: 'Keep your dog\'s teeth clean and breath fresh with our Minty Fresh Dental Chews. Made with natural mint and parsley to fight plaque and tartar buildup while providing a satisfying chew.',
+    images: {
+      main: '/products/yummyyummy-main.png',
+      lifestyle: '/products/yummyyummy-lifestyle.png',
+      label: '/products/yummyyummy-label.png'
+    },
+    tag: '✨ New',
+    reviews: '34'
+  },
+  '9': {
+    title: 'Travel Pet Water Bottle',
+    brand: 'Copet Essentials',
+    price: '$21.99',
+    description: 'Hydrate your pet on the go! Our leak-proof, BPA-free Travel Pet Water Bottle features a built-in bowl, making it easy to dispense water with just a push of a button during walks or road trips.',
+    images: {
+      main: '/products/bioclin-main.png',
+      lifestyle: '/products/bioclin-lifestyle.png',
+      label: '/products/bioclin-label.png'
+    },
+    tag: 'Travel Essential',
+    reviews: '156'
+  },
+  '10': {
+    title: 'Soothing Oatmeal Shampoo',
+    brand: 'Home Hygiene',
+    price: '$19.50',
+    description: 'Gently cleanse and relieve dry, itchy skin with our Soothing Oatmeal Shampoo. Enriched with natural colloidal oatmeal and aloe vera, it leaves your pet\'s coat soft, shiny, and smelling great.',
+    images: {
+      main: '/products/drybath-main.png',
+      lifestyle: '/products/drybath-lifestyle.png',
+      label: '/products/drybath-label.png'
+    },
+    tag: 'Gentle Care',
+    reviews: '280'
   }
 }
 
 export default function ProductDetailsPage() {
   const { id } = useParams()
   const product = productsDatabase[id as keyof typeof productsDatabase] || productsDatabase['1']
+  const [activeTab, setActiveTab] = useState('features')
 
   return (
-    <div className="min-h-screen bg-[var(--beige)] font-['Plus_Jakarta_Sans'] text-[#1A1A1A]">
+    <div className="min-h-screen bg-[#FAFAFA] font-['Plus_Jakarta_Sans'] text-[#1A1A1A]">
       <FloatingNav />
       {/* Search Header for Store */}
       <div className="fixed top-8 right-8 z-[110] hidden lg:flex items-center gap-6">
@@ -117,7 +158,7 @@ export default function ProductDetailsPage() {
 
           {/* Gallery: Organic Asymmetric Layout */}
           <div className="lg:col-span-7 grid grid-cols-2 gap-4">
-            <div className="col-span-2 relative group overflow-hidden rounded-[2.5rem] bg-white border border-black/5 aspect-[4/3] shadow-sm">
+            <div className="col-span-2 relative group overflow-hidden rounded-[3rem] bg-white border border-black/5 aspect-[4/3] shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,0,0,0.12)] transition-shadow duration-500">
               <img
                 alt={product.title}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -194,7 +235,7 @@ export default function ProductDetailsPage() {
 
             {/* CTA & Social */}
             <div className="flex flex-col gap-4 mt-6">
-              <button className="w-full bg-[#1A1A1A] hover:bg-[#FF6B6B] text-white py-5 rounded-2xl font-black text-xs tracking-widest uppercase transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-3">
+              <button className="w-full bg-[#1A1A1A] hover:bg-[#FF6B6B] text-white py-5 rounded-2xl font-black text-xs tracking-widest uppercase transition-all duration-300 shadow-[0_8px_20px_rgba(26,26,26,0.3)] hover:shadow-[0_15px_30px_rgba(255,107,107,0.4)] hover:-translate-y-1 flex items-center justify-center gap-3">
                 <ShoppingBag size={20} />
                 Add to Cart
               </button>
@@ -215,44 +256,121 @@ export default function ProductDetailsPage() {
           <div className="flex flex-col gap-12 max-w-4xl">
             {/* Tab Headers */}
             <div className="flex flex-wrap gap-6 md:gap-10 border-b border-black/5 font-black text-sm uppercase tracking-wider">
-              <button className="pb-6 border-b-2 border-[#1A1A1A] text-[#1A1A1A]">Features</button>
-              <button className="pb-6 text-gray-400 hover:text-[#1A1A1A] transition-colors">Reviews (128)</button>
-              <button className="pb-6 text-gray-400 hover:text-[#1A1A1A] transition-colors">Shipping</button>
+              <button 
+                onClick={() => setActiveTab('features')}
+                className={`pb-6 transition-colors ${activeTab === 'features' ? 'border-b-2 border-[#1A1A1A] text-[#1A1A1A]' : 'text-gray-400 hover:text-[#1A1A1A]'}`}>Features</button>
+              <button 
+                onClick={() => setActiveTab('ingredients')}
+                className={`pb-6 transition-colors ${activeTab === 'ingredients' ? 'border-b-2 border-[#1A1A1A] text-[#1A1A1A]' : 'text-gray-400 hover:text-[#1A1A1A]'}`}>Ingredients</button>
+              <button 
+                onClick={() => setActiveTab('how-to-use')}
+                className={`pb-6 transition-colors ${activeTab === 'how-to-use' ? 'border-b-2 border-[#1A1A1A] text-[#1A1A1A]' : 'text-gray-400 hover:text-[#1A1A1A]'}`}>How to Use</button>
+              <button 
+                onClick={() => setActiveTab('faq')}
+                className={`pb-6 transition-colors ${activeTab === 'faq' ? 'border-b-2 border-[#1A1A1A] text-[#1A1A1A]' : 'text-gray-400 hover:text-[#1A1A1A]'}`}>FAQ</button>
             </div>
 
-            {/* Tab Content: Bento Grid Style */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="p-10 rounded-[2.5rem] bg-white border border-black/5 flex flex-col gap-4 shadow-sm">
-                <div className="w-12 h-12 rounded-2xl bg-[#F0F1EE] text-[#FF6B6B] flex items-center justify-center">
-                  <Leaf size={24} />
+            {/* Tab Content */}
+            {activeTab === 'features' && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
+                <div className="p-10 rounded-[2.5rem] bg-white border border-black/5 flex flex-col gap-4 shadow-sm hover:shadow-md transition-shadow">
+                  <div className="w-12 h-12 rounded-2xl bg-[#F0F1EE] text-[#FF6B6B] flex items-center justify-center">
+                    <Leaf size={24} />
+                  </div>
+                  <h3 className="font-black text-xl text-[#1A1A1A] uppercase tracking-wider">Aloe Enriched</h3>
+                  <p className="text-gray-500 leading-relaxed font-medium">Formulated with natural Aloe extracts to soothe the skin while keeping the coat shiny and soft without irritation.</p>
                 </div>
-                <h3 className="font-black text-xl text-[#1A1A1A] uppercase tracking-wider">Aloe Enriched</h3>
-                <p className="text-gray-500 leading-relaxed font-medium">Formulated with natural Aloe extracts to soothe the skin while keeping the coat shiny and soft without irritation.</p>
-              </div>
 
-              <div className="p-10 rounded-[2.5rem] bg-[#1A1A1A] text-white flex flex-col gap-4 shadow-lg">
-                <div className="w-12 h-12 rounded-2xl bg-white/10 text-white flex items-center justify-center">
-                  <WashingMachine size={24} />
+                <div className="p-10 rounded-[2.5rem] bg-[#1A1A1A] text-white flex flex-col gap-4 shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="w-12 h-12 rounded-2xl bg-white/10 text-white flex items-center justify-center">
+                    <WashingMachine size={24} />
+                  </div>
+                  <h3 className="font-black text-xl uppercase tracking-wider">Germicidal Formula</h3>
+                  <p className="text-gray-300 leading-relaxed font-medium">Our advanced formula actively kills germs and bacteria, ensuring your pet stays hygienic even between deep cleaning sessions.</p>
                 </div>
-                <h3 className="font-black text-xl uppercase tracking-wider">Germicidal Formula</h3>
-                <p className="text-gray-300 leading-relaxed font-medium">Our advanced formula actively kills germs and bacteria, ensuring your pet stays hygienic even between deep cleaning sessions.</p>
-              </div>
 
-              <div className="col-span-1 md:col-span-2 p-10 rounded-[2.5rem] bg-white border border-black/5 shadow-sm grid md:grid-cols-3 gap-8">
-                <div>
-                  <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide">No Water Needed</h4>
-                  <p className="text-sm text-gray-500 font-medium">Simply spray and wipe. Ideal for pets who dislike water or for quick freshening up on the go.</p>
-                </div>
-                <div>
-                  <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide">Deodorizing Action</h4>
-                  <p className="text-sm text-gray-500 font-medium">Neutralizes odors at the source instead of just masking them with heavy perfumes.</p>
-                </div>
-                <div>
-                  <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide">Safe for Daily Use</h4>
-                  <p className="text-sm text-gray-500 font-medium">PH-balanced formula that won't strip natural oils from your pet's fur or irritate sensitive skin.</p>
+                <div className="col-span-1 md:col-span-2 p-10 rounded-[2.5rem] bg-white border border-black/5 shadow-sm grid md:grid-cols-3 gap-8">
+                  <div>
+                    <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide">No Water Needed</h4>
+                    <p className="text-sm text-gray-500 font-medium">Simply spray and wipe. Ideal for pets who dislike water or for quick freshening up on the go.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide">Deodorizing Action</h4>
+                    <p className="text-sm text-gray-500 font-medium">Neutralizes odors at the source instead of just masking them with heavy perfumes.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide">Safe for Daily Use</h4>
+                    <p className="text-sm text-gray-500 font-medium">PH-balanced formula that won't strip natural oils from your pet's fur or irritate sensitive skin.</p>
+                  </div>
                 </div>
               </div>
-            </div>
+            )}
+
+            {activeTab === 'ingredients' && (
+              <div className="p-10 rounded-[2.5rem] bg-white border border-black/5 shadow-sm flex flex-col gap-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
+                 <h3 className="font-black text-2xl text-[#1A1A1A] uppercase tracking-wider mb-2">Premium Ingredients</h3>
+                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div className="bg-gray-50 p-6 rounded-3xl">
+                      <h4 className="font-black text-[#1A1A1A] mb-1 uppercase tracking-wide">Colloidal Oatmeal</h4>
+                      <p className="text-sm text-gray-500 font-medium">Relieves itching and soothes dry, irritated skin naturally.</p>
+                    </div>
+                    <div className="bg-gray-50 p-6 rounded-3xl">
+                      <h4 className="font-black text-[#1A1A1A] mb-1 uppercase tracking-wide">Aloe Vera Extract</h4>
+                      <p className="text-sm text-gray-500 font-medium">Provides deep hydration and promotes a shiny, healthy coat.</p>
+                    </div>
+                    <div className="bg-gray-50 p-6 rounded-3xl">
+                      <h4 className="font-black text-[#1A1A1A] mb-1 uppercase tracking-wide">Natural Essential Oils</h4>
+                      <p className="text-sm text-gray-500 font-medium">Leaves a subtle, fresh scent without overwhelming perfumes.</p>
+                    </div>
+                    <div className="bg-gray-50 p-6 rounded-3xl">
+                      <h4 className="font-black text-[#1A1A1A] mb-1 uppercase tracking-wide">Coconut-Based Cleansers</h4>
+                      <p className="text-sm text-gray-500 font-medium">Gentle cleaning agents that won't strip natural oils.</p>
+                    </div>
+                 </div>
+              </div>
+            )}
+
+            {activeTab === 'how-to-use' && (
+              <div className="p-10 rounded-[2.5rem] bg-white border border-black/5 shadow-sm flex flex-col gap-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
+                 <h3 className="font-black text-2xl text-[#1A1A1A] uppercase tracking-wider mb-2">How to Apply</h3>
+                 <div className="flex flex-col gap-6">
+                   <div className="flex gap-6 items-start bg-gray-50 p-6 rounded-3xl">
+                     <div className="w-10 h-10 rounded-2xl bg-[#1A1A1A] text-white flex items-center justify-center font-black flex-shrink-0 text-xl shadow-md">1</div>
+                     <p className="text-gray-700 font-bold pt-2">Wet your pet's coat thoroughly with warm water.</p>
+                   </div>
+                   <div className="flex gap-6 items-start bg-gray-50 p-6 rounded-3xl">
+                     <div className="w-10 h-10 rounded-2xl bg-[#1A1A1A] text-white flex items-center justify-center font-black flex-shrink-0 text-xl shadow-md">2</div>
+                     <p className="text-gray-700 font-bold pt-2">Apply a generous amount of product and massage gently from head to tail, avoiding eyes.</p>
+                   </div>
+                   <div className="flex gap-6 items-start bg-gray-50 p-6 rounded-3xl">
+                     <div className="w-10 h-10 rounded-2xl bg-[#1A1A1A] text-white flex items-center justify-center font-black flex-shrink-0 text-xl shadow-md">3</div>
+                     <p className="text-gray-700 font-bold pt-2">Leave on for 3-5 minutes for maximum soothing effect, then rinse completely.</p>
+                   </div>
+                 </div>
+              </div>
+            )}
+
+            {activeTab === 'faq' && (
+              <div className="p-10 rounded-[2.5rem] bg-white border border-black/5 shadow-sm flex flex-col gap-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
+                 <h3 className="font-black text-2xl text-[#1A1A1A] uppercase tracking-wider mb-2">Frequently Asked Questions</h3>
+                 <div className="flex flex-col gap-6">
+                   <div className="group">
+                     <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide group-hover:text-[#FF6B6B] transition-colors">Is it safe for puppies and kittens?</h4>
+                     <p className="text-sm text-gray-500 font-medium">Yes, our formulas are gentle enough for pets over 12 weeks of age.</p>
+                   </div>
+                   <div className="w-full h-px bg-black/5"></div>
+                   <div className="group">
+                     <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide group-hover:text-[#FF6B6B] transition-colors">How often can I use this product?</h4>
+                     <p className="text-sm text-gray-500 font-medium">It is safe for daily use, but we recommend 1-2 times a week or as needed.</p>
+                   </div>
+                   <div className="w-full h-px bg-black/5"></div>
+                   <div className="group">
+                     <h4 className="font-black text-[#1A1A1A] mb-2 uppercase tracking-wide group-hover:text-[#FF6B6B] transition-colors">Does it contain artificial fragrances?</h4>
+                     <p className="text-sm text-gray-500 font-medium">No, we use only natural essential oils for a subtle, fresh scent.</p>
+                   </div>
+                 </div>
+              </div>
+            )}
           </div>
         </section>
 
@@ -331,31 +449,31 @@ export default function ProductDetailsPage() {
             {[
               {
                 title: 'BioClin - Pet-Safe Shelter Cleaner',
-                price: '₹215.00',
+                price: '$18.99',
                 img: '/products/bioclin-main.png',
                 brand: 'BioClin'
               },
               {
                 title: 'Yummy Yummy',
-                price: '₹275.00',
+                price: '$22.50',
                 img: '/products/yummyyummy-main.png',
                 brand: 'Yummy'
               },
               {
-                title: 'Sorbent',
-                price: '₹270.00',
-                img: '/products/sorbent-main.png',
-                brand: 'Sorbent'
+                title: 'Minty Fresh Dental Chews',
+                price: '$15.99',
+                img: '/products/yummyyummy-main.png',
+                brand: 'Copet Treats'
               },
               {
-                title: 'CornGel',
-                price: '₹400.00',
-                img: '/products/corngel-main.png',
-                brand: 'CornGel'
+                title: 'Travel Pet Water Bottle',
+                price: '$21.99',
+                img: '/products/bioclin-main.png',
+                brand: 'Copet Essentials'
               }
             ].map((item, idx) => (
               <Link to={`/product/${idx + 2}`} key={idx} className="min-w-[280px] sm:min-w-[300px] w-[280px] sm:w-[300px] group cursor-pointer snap-start">
-                <div className="relative aspect-[4/5] rounded-[2rem] overflow-hidden bg-white mb-6 shadow-sm group-hover:shadow-xl transition-all duration-500 border border-black/5">
+                <div className="relative aspect-[4/5] rounded-[2.5rem] overflow-hidden bg-white mb-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.12)] group-hover:-translate-y-2 transition-all duration-500 border border-black/5">
                   <img
                     alt={item.title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
