@@ -58,8 +58,8 @@ export default function WallOfLoveSection() {
             Wall <br /> <span className="text-[var(--primary)] italic">Of Love.</span>
           </h2>
           <p className="text-xl text-gray-500 max-w-xl mx-auto font-medium">
-            Join thousands of pet parents who have transformed their 
-            companion's lives with COPET.
+            Join thousands of pet parents who have transformed their
+            companion's lives with Pet Aura.
           </p>
         </div>
 

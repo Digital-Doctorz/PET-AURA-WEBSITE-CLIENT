@@ -19,12 +19,12 @@ export default function WhyCopetSection() {
     <section id="whycopet" className="bg-[var(--beige)] overflow-hidden relative" style={{ '--beige': '#dfd2bc' } as React.CSSProperties}>
       <div className="max-w-[1500px] mx-auto px-8">
         <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-20">
-          
+
           {/* Left Narrative Column */}
           <div className="w-full lg:w-[45%] space-y-10 relative z-10 text-center lg:text-left">
             <div className="space-y-6">
               <span className="inline-block px-4 py-1 bg-[#FF6B6B]/10 text-[#FF6B6B] font-extrabold text-xs tracking-[4px] rounded-full uppercase">
-                Why Use Copet?
+                Why Use Pet Aura?
               </span>
               <h2 className="text-4xl md:text-6xl font-black text-[#1A1A1A] leading-[1] tracking-tight">
                 The Invisible Threat in Their <span className="text-[#FF6B6B]">Daily Routine.</span>
@@ -67,7 +67,7 @@ export default function WhyCopetSection() {
 
           {/* Right Comparison Column (3D Interactive) */}
           <div className="w-full lg:w-[55%] relative min-h-[500px] lg:h-[800px] flex items-center justify-center py-10 lg:py-0">
-            
+
             {/* Background Decorative Rings */}
             <div className="absolute inset-0 flex items-center justify-center opacity-20 pointer-events-none">
               <div className="w-[120%] aspect-square border-2 border-black/5 rounded-full" />
@@ -76,9 +76,9 @@ export default function WhyCopetSection() {
 
             {/* Comparison Cards Wrapper */}
             <div className="relative w-full flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-8 scale-90 sm:scale-100">
-              
+
               {/* Generic Card */}
-              <motion.div 
+              <motion.div
                 style={{ y: typeof window !== 'undefined' && window.innerWidth > 1024 ? y1 : 0, rotate: typeof window !== 'undefined' && window.innerWidth > 1024 ? rotate1 : -5 }}
                 className="w-full max-w-[260px] aspect-[1/1.5] bg-white rounded-[3rem] shadow-xl p-8 border border-black/5 relative overflow-hidden"
               >
@@ -87,13 +87,13 @@ export default function WhyCopetSection() {
                     <span className="text-[10px] font-black text-gray-400 tracking-[3px] uppercase">Generic Brands</span>
                     <AlertCircle className="text-red-400" size={18} />
                   </div>
-                  
+
                   <div className="space-y-6 py-4">
                     <div className="space-y-3 opacity-20">
                       <div className="h-2 w-full bg-gray-200 rounded-full" />
                       <div className="h-2 w-2/3 bg-gray-200 rounded-full" />
                     </div>
-                    
+
                     <div className="space-y-4">
                       {[1, 2, 3].map((i) => (
                         <div key={i} className="flex items-center gap-3">
@@ -108,16 +108,16 @@ export default function WhyCopetSection() {
                 </div>
               </motion.div>
 
-              {/* Copet Pure Card */}
-              <motion.div 
+              {/* Pet Aura Pure Card */}
+              <motion.div
                 style={{ y: typeof window !== 'undefined' && window.innerWidth > 1024 ? y2 : 0, rotate: typeof window !== 'undefined' && window.innerWidth > 1024 ? rotate2 : 5 }}
                 className="w-full max-w-[300px] aspect-[1/1.5] bg-[#1A1A1A] rounded-[3.5rem] shadow-2xl p-10 border border-white/5 relative overflow-hidden z-20"
               >
                 <div className="absolute top-0 left-0 w-full h-2 bg-[#FF6B6B]" />
-                
+
                 <div className="space-y-8">
                   <div className="flex justify-between items-center">
-                    <span className="text-[10px] font-black text-[#FF6B6B] tracking-[4px] uppercase">Copet Pure</span>
+                    <span className="text-[10px] font-black text-[#FF6B6B] tracking-[4px] uppercase">Pet Aura Pure</span>
                     <Sparkles className="text-[#FFE66D]" size={20} />
                   </div>
 

@@ -44,18 +44,21 @@ export interface ChatResponse {
 export function generateResponse(query: string): ChatResponse {
   const normalizedQuery = normalizeText(query)
 
-  if (normalizedQuery.match(/^(hi|hello|hey|namaste|namaskar|hola|good morning|good evening|good afternoon)\b/)) {
+  // Greeting detection in multiple languages
+  const greetingWords = ['hi', 'hello', 'hey', 'namaste', 'namaskar', 'hola', 'good morning', 'good evening', 'good afternoon', 'namaskara', 'vanakkam']
+  if (greetingWords.some(word => normalizedQuery.match(new RegExp(`\\b${word}\\b`)))) {
     const greeting = GREETING_MESSAGES[Math.floor(Math.random() * GREETING_MESSAGES.length)]
     return { content: greeting }
   }
 
+  // Navigation patterns for Pet Aura website sections
   const navigationPatterns: Record<string, { keywords: string[]; page: string; response: string }> = {
-    store: { keywords: ['go to store', 'show store', 'open store', 'shop page', 'store page', 'take me to store'], page: '/store', response: 'Woof! Let me take you to our store! Here are all our premium organic pet products!' },
-    home: { keywords: ['go home', 'home page', 'main page', 'go to home', 'back to home', 'landing page'], page: '/', response: 'Taking you back to the COPET homepage!' },
-    story: { keywords: ['your story', 'copet story', 'story page', 'about story'], page: '/#story', response: 'Let me show you the COPET story!' },
-    ingredients: { keywords: ['ingredients page', 'show ingredients', 'ingredient section'], page: '/#ingredients', response: 'Let me take you to our ingredients section!' },
-    community: { keywords: ['community', 'wall of love', 'testimonials page', 'reviews page'], page: '/#community', response: 'Taking you to our Wall of Love!' },
-    why: { keywords: ['why copet', 'why use', 'comparison page'], page: '/#whycopet', response: 'Let me show you why COPET is the best choice!' },
+    store: { keywords: ['go to store', 'show store', 'open store', 'shop page', 'store page', 'take me to store', 'services page', 'grooming services'], page: '/store', response: 'Woof! Let me take you to our services page! Here are all our professional pet grooming services!' },
+    home: { keywords: ['go home', 'home page', 'main page', 'go to home', 'back to home', 'landing page'], page: '/', response: 'Taking you back to the Pet Aura homepage!' },
+    about: { keywords: ['about us', 'about page', 'team', 'groomer', 'our story'], page: '/#about', response: 'Let me show you our About Us section!' },
+    services: { keywords: ['services', 'grooming services', 'service page', 'show services'], page: '/#services', response: 'Let me take you to our grooming services section!' },
+    contact: { keywords: ['contact us', 'contact page', 'location', 'address', 'book appointment', 'book'], page: '/#contact', response: 'Taking you to our Contact Us section!' },
+    testimonials: { keywords: ['testimonials', 'reviews', 'wall of love', 'customer stories'], page: '/#testimonials', response: 'Taking you to our testimonials section!' },
   }
 
   for (const nav of Object.values(navigationPatterns)) {
@@ -63,14 +66,6 @@ export function generateResponse(query: string): ChatResponse {
       if (normalizedQuery.includes(kw)) {
         return { content: nav.response, action: `navigate:${nav.page}` }
       }
-    }
-  }
-
-  const productNav = normalizedQuery.match(/(?:show|open|go to|view|take me to|navigate to)?\s*(?:product\s*)?(\d+)/)
-  if (productNav) {
-    const id = productNav[1]
-    if (parseInt(id) >= 1 && parseInt(id) <= 7) {
-      return { content: `Woof! Let me take you to product ${id}!`, action: `navigate:/product/${id}` }
     }
   }
 

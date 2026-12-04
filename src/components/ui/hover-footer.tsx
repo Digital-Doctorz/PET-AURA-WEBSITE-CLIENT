@@ -9,7 +9,6 @@ import {
   MessageSquare,
   Share2,
   Globe,
-  PawPrint,
   Heart,
   ArrowUpRight,
   Send
@@ -48,7 +47,7 @@ export const TextHoverEffect = ({
       ref={svgRef}
       width="100%"
       height="100%"
-      viewBox="0 0 300 100"
+      viewBox="0 0 480 100"
       xmlns="http://www.w3.org/2000/svg"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
@@ -97,7 +96,7 @@ export const TextHoverEffect = ({
         x="50%" y="50%"
         textAnchor="middle" dominantBaseline="middle"
         strokeWidth="1"
-        className="fill-transparent stroke-[#FF6B6B]/80 font-black text-[75px] tracking-widest"
+        className="fill-transparent stroke-[#FF6B6B]/80 font-black text-[68px] tracking-widest"
         style={{ 
           filter: "url(#glowEffect)", 
           opacity: hovered ? 1 : 0.5, 
@@ -112,7 +111,7 @@ export const TextHoverEffect = ({
         x="50%" y="50%"
         textAnchor="middle" dominantBaseline="middle"
         strokeWidth="1.5"
-        className="fill-transparent stroke-[#FFE66D] font-black text-[75px] tracking-widest"
+        className="fill-transparent stroke-[#FFE66D] font-black text-[68px] tracking-widest"
         style={{ filter: "url(#glowEffect)" }}
         initial={{ strokeDashoffset: 1000, strokeDasharray: 1000 }}
         animate={{ strokeDashoffset: 0, strokeDasharray: 1000 }}
@@ -128,7 +127,7 @@ export const TextHoverEffect = ({
         stroke="url(#textGradient)"
         strokeWidth="1.5"
         mask="url(#textMask)"
-        className="fill-transparent font-black text-[75px] tracking-widest"
+        className="fill-transparent font-black text-[68px] tracking-widest"
       >
         {text}
       </text>
@@ -159,23 +158,30 @@ export function HoverFooter() {
     }
   }, [location.pathname, navigate]);
 
-  const footerLinks = [
+  const footerLinks: {
+    title: string;
+    links: { label: string; href: string; pulse?: boolean }[];
+  }[] = [
     {
       title: "Navigation",
       links: [
         { label: "Home", href: "/" },
-        { label: "Shop Store", href: "/store" },
-        { label: "Collections", href: "/#collections" },
-        { label: "Our Story", href: "/#story" },
+        { label: "About", href: "/#about" },
+        { label: "Services", href: "/#services" },
+        { label: "Contact us", href: "/#contact" },
+        { label: "Terms & Conditions", href: "/#terms" },
+        { label: "Privacy Policy", href: "/#privacy" },
+        { label: "Refund Policy", href: "/#refund" },
+        { label: "Accessibility Statement", href: "/#accessibility" },
       ],
     },
     {
-      title: "Pet Care",
+      title: "Legal",
       links: [
-        { label: "Care Guide", href: "/#ingredients" },
-        { label: "Natural Ingredients", href: "/#ingredients" },
-        { label: "Live Vet Chat", href: "/#community", pulse: true },
-        { label: "Loyalty Program", href: "/store" },
+        { label: "Terms & Conditions", href: "/#terms" },
+        { label: "Privacy Policy", href: "/#privacy" },
+        { label: "Refund Policy", href: "/#refund" },
+        { label: "Accessibility Statement", href: "/#accessibility" },
       ],
     },
   ];
@@ -183,17 +189,17 @@ export function HoverFooter() {
   const contactInfo = [
     {
       icon: <Mail size={16} className="text-[#FF6B6B]" />,
-      text: "care@copet.com",
-      href: "mailto:care@copet.com",
+      text: "contact@petaura.care",
+      href: "mailto:contact@petaura.care",
     },
     {
       icon: <Phone size={16} className="text-[#FF6B6B]" />,
-      text: "+919-9555-9555-95",
-      href: "tel:+9199555955595",
+      text: "+91 861 840 6311",
+      href: "tel:+918618406311",
     },
     {
       icon: <MapPin size={16} className="text-[#FF6B6B]" />,
-      text: "Brooklyn, New York",
+      text: "HM World City Rd, Royal LakeFront Phase-3 North, JP Nagar 9th Phase, J. P. Nagar, Bengaluru, Kothnur, Karnataka 560108",
     },
   ];
 
@@ -241,18 +247,24 @@ export function HoverFooter() {
 
           {/* Brand column */}
           <div className="col-span-2 sm:col-span-2 md:col-span-1 space-y-6">
-            <Link to="/" className="inline-flex items-center space-x-3 group no-underline">
-              <div className="w-11 h-11 bg-[#FF6B6B] rounded-xl flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300 shadow-lg shadow-[#FF6B6B]/20">
-                <PawPrint className="text-white" size={22} />
-              </div>
-              <span className="text-white text-2xl font-black tracking-tighter">COPET</span>
+            <Link to="/" className="inline-flex items-center gap-3 group no-underline" aria-label="Pet Aura Home">
+              <img
+                src="/logo-dark.png"
+                alt="Pet Aura Emblem"
+                className="w-11 h-11 object-contain transform group-hover:rotate-6 transition-transform duration-300"
+              />
+              <img
+                src="/pet-aura-wordmark-dark.png"
+                alt="Pet Aura"
+                className="h-7 w-auto object-contain"
+              />
             </Link>
             <p className="text-white/40 text-sm leading-relaxed font-medium max-w-[260px]">
-              Elevating pet care with premium organic products and a community that treats every companion like family.
+              Professional pet grooming services in Bengaluru. Expert, stress-free grooming that keeps pets clean, healthy, and well-groomed.
             </p>
             <div className="flex items-center space-x-2 text-[#FF6B6B] text-[10px] font-bold uppercase tracking-[0.2em]">
               <Heart size={12} fill="currentColor" />
-              <span>Made with love for animals</span>
+              <span>Compassionate Care for Your Beloved Pets</span>
             </div>
           </div>
 
@@ -336,7 +348,7 @@ export function HoverFooter() {
             {/* Copyright */}
             <div className="flex flex-col items-center sm:items-end gap-1.5">
               <p className="text-white/30 font-semibold tracking-tight text-xs text-center sm:text-right">
-                &copy; {new Date().getFullYear()} COPET. Purely Natural. Purely Animal.
+                &copy; {new Date().getFullYear()} Pet Aura. Compassionate Care for Your Beloved Pets.
               </p>
               <p className="text-white/20 font-bold tracking-widest text-[9px] uppercase text-center sm:text-right">
                 designed by Digital Doctors.
@@ -349,7 +361,7 @@ export function HoverFooter() {
       {/* ── Decorative text hover effect (desktop only) ── */}
       <div className="hidden lg:flex relative z-0 w-full pointer-events-none select-none justify-center items-center pb-8 pt-4">
         <div className="w-full max-w-[90%] md:max-w-5xl pointer-events-auto transition-opacity duration-500">
-          <TextHoverEffect text="COPET" className="z-10" />
+          <TextHoverEffect text="PET AURA" className="z-10" />
         </div>
       </div>
 

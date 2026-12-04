@@ -6,7 +6,7 @@ const products = [
   {
     id: 1,
     name: 'DryBath',
-    category: 'Copet Essentials',
+    category: 'Pet Aura Essentials',
     price: '₹280.00',
     image: '/products/drybath-main.png',
     color: '#FF6B6B'
@@ -22,7 +22,7 @@ const products = [
   {
     id: 3,
     name: 'Yummy Yummy',
-    category: 'Copet Treats',
+    category: 'Pet Aura Treats',
     price: '₹275.00',
     image: '/products/yummyyummy-main.png',
     color: '#FFE66D'

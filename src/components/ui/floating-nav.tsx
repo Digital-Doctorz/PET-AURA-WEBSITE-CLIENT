@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ShoppingBag, Menu, X } from 'lucide-react'
+import { CalendarCheck, Menu, X } from 'lucide-react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 
 export default function FloatingNav() {
@@ -55,57 +55,61 @@ export default function FloatingNav() {
   }, [location.pathname, navigate])
 
   const navItems = [
-    { name: 'Collections', path: '/store' },
-    { name: 'Ingredients', path: '/#ingredients' },
-    { name: 'Story', path: '/#story' },
-    { name: 'Community', path: '/#community' }
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/#about' },
+    { name: 'Services', path: '/#services' },
+    { name: 'Contact us', path: '/#contact' }
   ]
 
   return (
-    <nav className="fixed top-8 left-1/2 -translate-x-1/2 z-[100] w-full max-w-[1400px] px-8 transition-all duration-500">
-      <div 
-        className={`w-full h-16 md:h-20 rounded-2xl md:rounded-3xl flex items-center justify-between px-4 md:px-10 transition-all duration-500 border ${
-          scrolled 
-            ? 'glass shadow-2xl border-white/20' 
-            : 'bg-transparent border-transparent'
-        }`}
+    <nav className="fixed top-4 md:top-7 left-1/2 -translate-x-1/2 z-[100] w-full max-w-[1400px] px-4 md:px-8 transition-all duration-500">
+      <div
+        className={`w-full h-14 md:h-20 rounded-2xl md:rounded-3xl flex items-center justify-between px-4 md:px-10 transition-all duration-500 border ${scrolled
+          ? 'glass shadow-2xl border-white/20'
+          : 'bg-white/60 md:bg-transparent backdrop-blur-md md:backdrop-blur-none border-white/40 md:border-transparent shadow-sm md:shadow-none'
+          }`}
       >
         {/* Left Side Navigation */}
         <div className="hidden lg:flex items-center gap-10">
           {navItems.map((item) => (
-              <Link 
-                key={item.name}
-                to={item.path}
-                onClick={(e) => handleNavClick(e, item.path)}
-                className="text-xs font-black tracking-widest uppercase transition-all duration-300 hover:text-[#FF6B6B] text-[#1A1A1A]"
-              >
-                {item.name}
-              </Link>
+            <Link
+              key={item.name}
+              to={item.path}
+              onClick={(e) => handleNavClick(e, item.path)}
+              className="text-xs font-black tracking-widest uppercase transition-all duration-300 hover:text-[#FF6B6B] text-[#1A1A1A]"
+            >
+              {item.name}
+            </Link>
           ))}
         </div>
 
         {/* Center Logo */}
         <div className="flex items-center">
-          <Link to="/" className="flex items-center gap-2">
-            <img src="/logo.png" alt="Logo" className="w-8 h-8 md:w-10 md:h-10 object-contain" />
-            <span className="text-sm md:text-xl font-black tracking-wider text-[#1A1A1A]">COPET</span>
+          <Link to="/" className="flex items-center gap-2.5" aria-label="Pet Aura Home">
+            <img src="/logo.png" alt="Pet Aura Emblem" className="w-9 h-9 md:w-11 md:h-11 object-contain" />
+            <img src="/pet-aura-wordmark.png" alt="Pet Aura" className="h-5 md:h-7 w-auto object-contain" />
           </Link>
         </div>
 
         {/* Right Side Buttons */}
-        <div className="flex items-center gap-3 md:gap-6">
-          <Link to="/store" className="relative group flex items-center justify-center w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#1A1A1A] text-white hover:bg-[#FF6B6B] transition-all">
-            <ShoppingBag size={18} />
-            <span className="absolute -top-1 -right-1 w-5 h-5 bg-[#FF6B6B] text-white text-[8px] font-black rounded-full flex items-center justify-center border-2 border-white shadow-lg">0</span>
-          </Link>
-          
-          <Link to="/store" className="hidden lg:flex items-center gap-3 px-8 h-12 rounded-2xl text-white font-black text-xs tracking-widest uppercase transition-all bg-[#FF6B6B] hover:scale-105 shadow-lg no-underline">
-            Join The Pack
+        <div className="flex items-center gap-2.5 md:gap-4">
+          <Link
+            to="/store"
+            aria-label="View grooming packages"
+            className="lg:hidden relative flex items-center justify-center w-10 h-10 rounded-xl bg-[#FF6B6B] text-white shadow-md hover:bg-[#ff5252] transition-all"
+          >
+            <CalendarCheck size={18} />
           </Link>
 
-          <button 
+          <Link to="/store" className="hidden lg:flex items-center gap-2.5 px-7 h-12 rounded-2xl text-white font-black text-xs tracking-widest uppercase transition-all bg-[#FF6B6B] hover:bg-[#ff5252] hover:scale-105 shadow-lg no-underline">
+            <CalendarCheck size={16} />
+            Book Appointment
+          </Link>
+
+          <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden w-10 h-10 rounded-xl bg-white border border-black/5 flex items-center justify-center text-[#1A1A1A] shadow-lg"
+            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+            className="lg:hidden w-10 h-10 rounded-xl bg-white border border-black/5 flex items-center justify-center text-[#1A1A1A] shadow-sm"
           >
             {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
@@ -119,11 +123,11 @@ export default function FloatingNav() {
             initial={{ opacity: 0, y: -20, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -20, scale: 0.95 }}
-            className="absolute top-24 left-8 right-8 bg-white/95 backdrop-blur-2xl rounded-3xl p-10 shadow-2xl border border-black/5 lg:hidden z-[110]"
+            className="absolute top-20 left-4 right-4 bg-white/95 backdrop-blur-2xl rounded-3xl p-8 shadow-2xl border border-black/5 lg:hidden z-[110]"
           >
             <div className="flex flex-col gap-8 text-center">
               {[...navItems, { name: 'Join The Pack', path: '/store' }].map((item) => (
-                <Link 
+                <Link
                   key={item.name}
                   to={item.path}
                   onClick={(e) => {

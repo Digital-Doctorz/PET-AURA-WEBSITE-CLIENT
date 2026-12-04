@@ -2,31 +2,31 @@ import { motion } from 'framer-motion'
 
 const ingredients = [
   {
-    name: 'Turmeric Root',
-    title: 'Natural Anti-Inflammatory',
-    desc: 'Reduces joint pain and boosts cognitive health in aging companions.',
-    src: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&q=80&w=600',
-    color: '#FFE66D'
-  },
-  {
-    name: 'Alaskan Salmon',
-    title: 'Omega-3 Rich Purity',
-    desc: 'Enhances coat shine and supports heart health with clean fatty acids.',
-    src: 'https://images.unsplash.com/photo-1598514982205-f36b96d1e831?auto=format&fit=crop&q=80&w=600',
+    name: 'Certified Stylists',
+    title: 'Professional Grooming Experts',
+    desc: 'Certified professionals who combine skill, care, and a true love for animals.',
+    src: 'https://images.unsplash.com/photo-1552053738261-2105067597d7?auto=format&fit=crop&q=80&w=600',
     color: '#FF6B6B'
   },
   {
-    name: 'Dandelion Leaf',
-    title: 'Holistic Detox Support',
-    desc: 'Supports liver function and naturally flushes toxins from the system.',
-    src: 'https://images.unsplash.com/photo-1593121925328-369ec2374e50?auto=format&fit=crop&q=80&w=600',
+    name: 'Hypoallergenic Products',
+    title: 'Premium, Safe Products',
+    desc: 'Premium, hypoallergenic shampoos and gentle products for your pet\'s skin and coat.',
+    src: 'https://images.unsplash.com/photo-1596695505730-3602d9739761?auto=format&fit=crop&q=80&w=600',
     color: '#4ECDC4'
   },
   {
-    name: 'Kelp Extract',
-    title: 'Mineral Density',
-    desc: 'Rich in iodine and trace minerals for optimal thyroid function.',
-    src: 'https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&q=80&w=600',
+    name: '1-on-1 Attention',
+    title: 'Personalized Care',
+    desc: 'No cages or crowded salons—your pet gets calm, personalized care from start to finish.',
+    src: 'https://images.unsplash.com/photo-1583511655458-319e0701237d?auto=format&fit=crop&q=80&w=600',
+    color: '#FFE66D'
+  },
+  {
+    name: 'Stress-Free Environment',
+    title: 'Safe & Welcoming Space',
+    desc: 'A safe and welcoming environment where your furry friends receive top-notch care.',
+    src: 'https://images.unsplash.com/photo-1551963753-eb9937e96537?auto=format&fit=crop&q=80&w=600',
     color: '#1A1A1A'
   }
 ]
@@ -38,14 +38,14 @@ export default function IngredientsSection() {
         <div className="flex flex-col lg:flex-row justify-between items-center lg:items-end gap-10 md:gap-12">
           <div className="space-y-6 text-center lg:text-left">
             <span className="inline-block px-4 py-1 bg-white/10 text-white font-extrabold text-[10px] tracking-[4px] rounded-full uppercase">
-              The Pure Blend
+              Our Commitment
             </span>
             <h2 className="text-4xl md:text-8xl font-black leading-[0.9] uppercase font-['Outfit']">
-              Transparency <br /> <span className="text-[var(--primary)]">In Every Grain.</span>
+              Expert <br /> <span className="text-[#FF6B6B]">Pet Care.</span>
             </h2>
           </div>
           <p className="text-base md:text-xl text-white/50 max-w-md font-medium leading-relaxed text-center lg:text-left">
-            We believe in the power of whole, earth-grown ingredients that are as pure as your pet's love.
+            We believe every pet deserves expert, stress-free grooming that keeps them clean, healthy, and happy.
           </p>
         </div>
       </div>

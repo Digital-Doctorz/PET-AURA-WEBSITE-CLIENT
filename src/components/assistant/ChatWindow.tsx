@@ -82,7 +82,7 @@ export default function ChatWindow({
           </div>
           <div>
             <h3 className="chat-header-title">Barkley</h3>
-            <span className="chat-header-subtitle">COPET Assistant</span>
+            <span className="chat-header-subtitle">Pet Aura Assistant</span>
           </div>
         </div>
         <div className="chat-header-actions">
