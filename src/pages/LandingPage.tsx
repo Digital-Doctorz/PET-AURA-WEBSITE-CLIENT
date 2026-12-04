@@ -79,7 +79,7 @@ export default function LandingPage() {
       <header className="hero">
         <div className="content-lock">
           <img
-            src="/hero-section-pic.png"
+            src={`${import.meta.env.BASE_URL}hero-section-pic.png`}
             alt="Pet Background"
             className="hero-img"
           />

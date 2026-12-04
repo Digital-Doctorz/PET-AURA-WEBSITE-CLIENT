@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Star, ShoppingCart } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { pexelsUrl } from '../../lib/services'
 
 const products = [
   {
@@ -8,7 +9,7 @@ const products = [
     name: 'DryBath',
     category: 'Pet Aura Essentials',
     price: '₹280.00',
-    image: '/products/drybath-main.png',
+    image: pexelsUrl(8498543, 700, 875),
     color: '#FF6B6B'
   },
   {
@@ -16,7 +17,7 @@ const products = [
     name: 'BioClin - Pet-Safe Shelter Cleaner',
     category: 'Home Hygiene',
     price: '₹215.00',
-    image: '/products/bioclin-main.png',
+    image: pexelsUrl(19145883, 700, 875),
     color: '#4ECDC4'
   },
   {
@@ -24,7 +25,7 @@ const products = [
     name: 'Yummy Yummy',
     category: 'Pet Aura Treats',
     price: '₹275.00',
-    image: '/products/yummyyummy-main.png',
+    image: pexelsUrl(9986352, 700, 875),
     color: '#FFE66D'
   },
   {
@@ -32,7 +33,7 @@ const products = [
     name: 'Sorbent',
     category: 'Pure Care',
     price: '₹270.00',
-    image: '/products/sorbent-main.png',
+    image: pexelsUrl(7474576, 700, 875),
     color: '#1A1A1A'
   }
 ]
