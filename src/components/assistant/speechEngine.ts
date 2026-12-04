@@ -1,4 +1,4 @@
-import { useCallback, useRef } from 'react'
+import { useCallback, useRef, useEffect, useState } from 'react'
 import type { AssistantState } from './types'
 import { LANGUAGES } from './knowledgeBase'
 
@@ -12,37 +12,93 @@ export function useSpeechEngine({ language, onStateChange, onTranscript }: Speec
   const recognitionRef = useRef<any>(null)
   const synthRef = useRef<SpeechSynthesis | null>(null)
   const currentUtteranceRef = useRef<SpeechSynthesisUtterance | null>(null)
+  const [voicesLoaded, setVoicesLoaded] = useState(false)
+  const [availableVoices, setAvailableVoices] = useState<SpeechSynthesisVoice[]>([])
+
+  // Load available voices when speech synthesis is ready
+  useEffect(() => {
+    if (!window.speechSynthesis) return
+
+    const loadVoices = () => {
+      const voices = window.speechSynthesis.getVoices()
+      setAvailableVoices(voices)
+      setVoicesLoaded(true)
+    }
+
+    // Chrome fires 'voiceschanged' event
+    window.speechSynthesis.onvoiceschanged = loadVoices
+    loadVoices()
+
+    return () => {
+      window.speechSynthesis.onvoiceschanged = null
+    }
+  }, [])
 
   const getLangConfig = useCallback(() => {
     return LANGUAGES.find(l => l.code === language) || LANGUAGES[0]
   }, [language])
 
-  const speak = useCallback((text: string) => {
-    if (!window.speechSynthesis) return
+  const findBestVoice = useCallback(
+    (langCode: string): SpeechSynthesisVoice | undefined => {
+      if (availableVoices.length === 0) return undefined
 
-    window.speechSynthesis.cancel()
+      // Try to find an exact match for the language
+      const exactMatch = availableVoices.find(v => v.lang.startsWith(langCode.split('-')[0]))
+      if (exactMatch) return exactMatch
 
-    const langConfig = getLangConfig()
-    const utterance = new SpeechSynthesisUtterance(text)
-    utterance.lang = langConfig.ttsCode
-    utterance.rate = 1
-    utterance.pitch = 1.2
-    utterance.volume = 1
+      // Try broader match (e.g., 'en' for 'en-IN')
+      const baseCode = langCode.split('-')[0]
+      const broadMatch = availableVoices.find(v => v.lang.startsWith(baseCode))
+      if (broadMatch) return broadMatch
 
-    const voices = window.speechSynthesis.getVoices()
-    const matchedVoice = voices.find(v => v.lang.startsWith(langConfig.code))
-    if (matchedVoice) {
-      utterance.voice = matchedVoice
-    }
+      return undefined
+    },
+    [availableVoices]
+  )
 
-    utterance.onstart = () => onStateChange('talking')
-    utterance.onend = () => onStateChange('idle')
-    utterance.onerror = () => onStateChange('idle')
+  const speak = useCallback(
+    (text: string) => {
+      if (!window.speechSynthesis) {
+        console.warn('Speech synthesis not supported')
+        onStateChange('idle')
+        return
+      }
 
-    currentUtteranceRef.current = utterance
-    synthRef.current = window.speechSynthesis
-    window.speechSynthesis.speak(utterance)
-  }, [getLangConfig, onStateChange])
+      window.speechSynthesis.cancel()
+
+      const langConfig = getLangConfig()
+      const utterance = new SpeechSynthesisUtterance(text)
+      utterance.lang = langConfig.ttsCode
+      utterance.rate = 0.95
+      utterance.pitch = 1.1
+      utterance.volume = 1
+
+      // Try to find and set a voice for the selected language
+      const bestVoice = findBestVoice(langConfig.ttsCode)
+      if (bestVoice) {
+        utterance.voice = bestVoice
+        console.log(`Using voice: ${bestVoice.name} (${bestVoice.lang})`)
+      } else {
+        console.warn(`No voice found for ${langConfig.ttsCode}, using default`)
+      }
+
+      utterance.onstart = () => {
+        onStateChange('talking')
+      }
+      utterance.onend = () => {
+        onStateChange('idle')
+      }
+      utterance.onerror = (event) => {
+        console.error('Speech synthesis error:', event.error)
+        onStateChange('idle')
+      }
+
+      currentUtteranceRef.current = utterance
+      synthRef.current = window.speechSynthesis
+      window.speechSynthesis.speak(utterance)
+    },
+    [getLangConfig, findBestVoice, onStateChange]
+  )
 
   const stopSpeaking = useCallback(() => {
     if (window.speechSynthesis) {
@@ -106,5 +162,5 @@ export function useSpeechEngine({ language, onStateChange, onTranscript }: Speec
     }
   }, [onStateChange])
 
-  return { speak, stopSpeaking, startListening, stopListening }
+  return { speak, stopSpeaking, startListening, stopListening, voicesLoaded }
 }

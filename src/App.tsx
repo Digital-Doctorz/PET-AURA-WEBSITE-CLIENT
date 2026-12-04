@@ -11,6 +11,7 @@ export default function App() {
         <Route path="/" element={<LandingPage />} />
         <Route path="/store" element={<StorePage />} />
         <Route path="/product/:id" element={<ProductDetailsPage />} />
+        <Route path="/service/:id" element={<ProductDetailsPage />} />
       </Routes>
       <DogAssistant />
     </Router>
