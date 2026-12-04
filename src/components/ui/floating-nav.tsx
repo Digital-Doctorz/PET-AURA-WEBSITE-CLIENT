@@ -86,8 +86,8 @@ export default function FloatingNav() {
         {/* Center Logo */}
         <div className="flex items-center">
           <Link to="/" className="flex items-center gap-2.5" aria-label="Pet Aura Home">
-            <img src="/logo.png" alt="Pet Aura Emblem" className="w-9 h-9 md:w-11 md:h-11 object-contain" />
-            <img src="/pet-aura-wordmark.png" alt="Pet Aura" className="h-5 md:h-7 w-auto object-contain" />
+            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Pet Aura Emblem" className="w-9 h-9 md:w-11 md:h-11 object-contain" />
+            <img src={`${import.meta.env.BASE_URL}pet-aura-wordmark.png`} alt="Pet Aura" className="h-5 md:h-7 w-auto object-contain" />
           </Link>
         </div>
 

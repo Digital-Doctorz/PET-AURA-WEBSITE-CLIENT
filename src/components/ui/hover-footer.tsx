@@ -251,12 +251,12 @@ export function HoverFooter() {
           <div className="col-span-2 sm:col-span-2 md:col-span-1 space-y-6">
             <Link to="/" className="inline-flex items-center gap-3 group no-underline" aria-label="Pet Aura Home">
               <img
-                src="/logo-dark.png"
+                src={`${import.meta.env.BASE_URL}logo-dark.png`}
                 alt="Pet Aura Emblem"
                 className="w-11 h-11 object-contain transform group-hover:rotate-6 transition-transform duration-300"
               />
               <img
-                src="/pet-aura-wordmark-dark.png"
+                src={`${import.meta.env.BASE_URL}pet-aura-wordmark-dark.png`}
                 alt="Pet Aura"
                 className="h-7 w-auto object-contain"
               />
